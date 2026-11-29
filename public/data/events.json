@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T02:40:33.028130Z",
+  "generatedAt": "2026-11-29T08:52:43.071862Z",
   "retentionDays": 90,
   "events": [
     {
@@ -2328,8 +2328,8 @@
       "name": "Kubernetes",
       "url": "https://api.github.com/repos/kubernetes/kubernetes/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-11-29T02:40:27.906809Z",
-      "lastSuccess": "2026-11-29T02:40:28.303380Z",
+      "lastAttempt": "2026-11-29T08:52:37.555011Z",
+      "lastSuccess": "2026-11-29T08:52:37.977009Z",
       "count": 7,
       "status": "ok"
     },
@@ -2338,8 +2338,8 @@
       "name": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-11-29T02:40:28.453509Z",
-      "lastSuccess": "2026-11-29T02:40:29.043652Z",
+      "lastAttempt": "2026-11-29T08:52:38.127101Z",
+      "lastSuccess": "2026-11-29T08:52:38.790613Z",
       "count": 10,
       "status": "ok"
     },
@@ -2348,8 +2348,8 @@
       "name": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-11-29T02:40:29.193772Z",
-      "lastSuccess": "2026-11-29T02:40:29.741882Z",
+      "lastAttempt": "2026-11-29T08:52:38.940704Z",
+      "lastSuccess": "2026-11-29T08:52:39.545680Z",
       "count": 10,
       "status": "ok"
     },
@@ -2358,8 +2358,8 @@
       "name": "VS Code",
       "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-11-29T02:40:29.891994Z",
-      "lastSuccess": "2026-11-29T02:40:30.276150Z",
+      "lastAttempt": "2026-11-29T08:52:39.695769Z",
+      "lastSuccess": "2026-11-29T08:52:40.086856Z",
       "count": 10,
       "status": "ok"
     },
@@ -2368,8 +2368,8 @@
       "name": "Rust",
       "url": "https://api.github.com/repos/rust-lang/rust/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-11-29T02:40:30.426287Z",
-      "lastSuccess": "2026-11-29T02:40:30.860532Z",
+      "lastAttempt": "2026-11-29T08:52:40.236940Z",
+      "lastSuccess": "2026-11-29T08:52:40.664178Z",
       "count": 10,
       "status": "ok"
     },
@@ -2378,8 +2378,8 @@
       "name": "DuckDB",
       "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-11-29T02:40:31.010647Z",
-      "lastSuccess": "2026-11-29T02:40:31.643480Z",
+      "lastAttempt": "2026-11-29T08:52:40.814259Z",
+      "lastSuccess": "2026-11-29T08:52:41.390588Z",
       "count": 10,
       "status": "ok"
     },
@@ -2388,8 +2388,8 @@
       "name": "OpenSSF",
       "url": "https://openssf.org/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-11-29T02:40:31.793609Z",
-      "lastSuccess": "2026-11-29T02:40:32.019730Z",
+      "lastAttempt": "2026-11-29T08:52:41.540674Z",
+      "lastSuccess": "2026-11-29T08:52:42.074204Z",
       "count": 10,
       "status": "ok"
     },
@@ -2398,8 +2398,8 @@
       "name": "CNCF",
       "url": "https://www.cncf.io/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-11-29T02:40:32.169835Z",
-      "lastSuccess": "2026-11-29T02:40:32.423632Z",
+      "lastAttempt": "2026-11-29T08:52:42.224279Z",
+      "lastSuccess": "2026-11-29T08:52:42.464557Z",
       "count": 10,
       "status": "ok"
     },
@@ -2408,8 +2408,8 @@
       "name": "OpenDipper 编辑录入",
       "url": "https://api.github.com/repos/X-lab2017/open-dipper/issues?labels=event-approved&state=open&per_page=100",
       "kind": "github-issues",
-      "lastAttempt": "2026-11-29T02:40:32.573754Z",
-      "lastSuccess": "2026-11-29T02:40:32.877572Z",
+      "lastAttempt": "2026-11-29T08:52:42.614641Z",
+      "lastSuccess": "2026-11-29T08:52:42.921440Z",
       "count": 0,
       "status": "ok"
     }
