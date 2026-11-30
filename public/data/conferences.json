@@ -5,8 +5,8 @@
       "id": "ccf",
       "name": "Conference Partner",
       "url": "https://www.myhuiban.com/conferences/ccf",
-      "sourceUpdatedAt": "2026-11-28T14:28:33+00:00",
-      "capturedAt": "2026-11-29",
+      "sourceUpdatedAt": "2026-11-29T14:30:09+00:00",
+      "capturedAt": "2026-11-30",
       "count": 392
     },
     {
@@ -30,10 +30,10 @@
       "count": 264
     }
   ],
-  "sourceUpdatedAt": "2026-11-28T14:28:33+00:00",
-  "capturedAt": "2026-11-29",
-  "sourceCommit": "751ade18021f4954eb12588cd606997908130583",
-  "sourceSha256": "247bbcb135753ea8f4465adf011342c12b5698664cc2707fa06c19b0d2ca03d4",
+  "sourceUpdatedAt": "2026-11-29T14:30:09+00:00",
+  "capturedAt": "2026-11-30",
+  "sourceCommit": "56356a70eafaf1ccecc1456814635f0428573e66",
+  "sourceSha256": "ac78afd98d134820a9d580666b7848380d1c8fcfdccf2f26ab6e3a7c7ae47b3a",
   "geographySource": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_populated_places_simple.geojson",
   "rankSource": "https://www.ccf.org.cn/Academic_Evaluation/By_category/",
   "rankVerification": "Third-party labels; not independently reconciled against the full CCF seventh edition.",
