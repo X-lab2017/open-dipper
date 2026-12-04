@@ -1,8 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T08:38:21.274651Z",
+  "generatedAt": "2026-12-04T17:27:08.419215Z",
   "retentionDays": 90,
   "events": [
+    {
+      "id": "8d9f8a38918d8ba635c4",
+      "title": "CRI-O ended support for container-level restore",
+      "summary": "TL;DR Background: Checkpoint and restore in CRI-O CRI-O is a container runtime that Kubernetes uses to run containers on each node. Normally, starting a container launches its application from the beginning. With container-level restore enabled, CRI-O...",
+      "category": "research",
+      "severity": "info",
+      "occurredAt": "2026-12-04T12:30:00Z",
+      "collectedAt": "2026-12-04T17:27:07.730551Z",
+      "source": "CNCF",
+      "sourceId": "cncf",
+      "sourceUrl": "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "CNCF"
+      ]
+    },
     {
       "id": "7018b83241dadd03724e",
       "title": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC",
@@ -2461,8 +2480,8 @@
       "name": "Kubernetes",
       "url": "https://api.github.com/repos/kubernetes/kubernetes/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-04T08:38:15.782217Z",
-      "lastSuccess": "2026-12-04T08:38:16.225052Z",
+      "lastAttempt": "2026-12-04T17:27:01.899862Z",
+      "lastSuccess": "2026-12-04T17:27:02.398585Z",
       "count": 7,
       "status": "ok"
     },
@@ -2471,8 +2490,8 @@
       "name": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-04T08:38:16.375200Z",
-      "lastSuccess": "2026-12-04T08:38:16.966067Z",
+      "lastAttempt": "2026-12-04T17:27:02.548715Z",
+      "lastSuccess": "2026-12-04T17:27:03.378710Z",
       "count": 10,
       "status": "ok"
     },
@@ -2481,8 +2500,8 @@
       "name": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-04T08:38:17.116192Z",
-      "lastSuccess": "2026-12-04T08:38:17.684216Z",
+      "lastAttempt": "2026-12-04T17:27:03.528856Z",
+      "lastSuccess": "2026-12-04T17:27:04.237870Z",
       "count": 10,
       "status": "ok"
     },
@@ -2491,8 +2510,8 @@
       "name": "VS Code",
       "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-04T08:38:17.834390Z",
-      "lastSuccess": "2026-12-04T08:38:18.231411Z",
+      "lastAttempt": "2026-12-04T17:27:04.387981Z",
+      "lastSuccess": "2026-12-04T17:27:04.839234Z",
       "count": 10,
       "status": "ok"
     },
@@ -2501,8 +2520,8 @@
       "name": "Rust",
       "url": "https://api.github.com/repos/rust-lang/rust/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-04T08:38:18.381563Z",
-      "lastSuccess": "2026-12-04T08:38:18.799261Z",
+      "lastAttempt": "2026-12-04T17:27:04.989354Z",
+      "lastSuccess": "2026-12-04T17:27:05.480339Z",
       "count": 10,
       "status": "ok"
     },
@@ -2511,8 +2530,8 @@
       "name": "DuckDB",
       "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-04T08:38:18.949396Z",
-      "lastSuccess": "2026-12-04T08:38:19.553870Z",
+      "lastAttempt": "2026-12-04T17:27:05.630460Z",
+      "lastSuccess": "2026-12-04T17:27:06.408027Z",
       "count": 10,
       "status": "ok"
     },
@@ -2521,8 +2540,8 @@
       "name": "OpenSSF",
       "url": "https://openssf.org/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-04T08:38:19.703997Z",
-      "lastSuccess": "2026-12-04T08:38:20.279484Z",
+      "lastAttempt": "2026-12-04T17:27:06.558129Z",
+      "lastSuccess": "2026-12-04T17:27:07.328692Z",
       "count": 10,
       "status": "ok"
     },
@@ -2531,8 +2550,8 @@
       "name": "CNCF",
       "url": "https://www.cncf.io/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-04T08:38:20.429611Z",
-      "lastSuccess": "2026-12-04T08:38:20.689402Z",
+      "lastAttempt": "2026-12-04T17:27:07.478876Z",
+      "lastSuccess": "2026-12-04T17:27:07.730886Z",
       "count": 10,
       "status": "ok"
     },
@@ -2541,8 +2560,8 @@
       "name": "OpenDipper 编辑录入",
       "url": "https://api.github.com/repos/X-lab2017/open-dipper/issues?labels=event-approved&state=open&per_page=100",
       "kind": "github-issues",
-      "lastAttempt": "2026-12-04T08:38:20.839543Z",
-      "lastSuccess": "2026-12-04T08:38:21.123993Z",
+      "lastAttempt": "2026-12-04T17:27:07.881011Z",
+      "lastSuccess": "2026-12-04T17:27:08.268601Z",
       "count": 0,
       "status": "ok"
     }
