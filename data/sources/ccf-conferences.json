@@ -2,7 +2,7 @@
   "title": "CCF-ranked conferences",
   "note": "Every conference carrying a CCF rank, whether or not a call is open. CORE and QUALIS ranks are on the same row where the venue has them.",
   "source": "https://www.myhuiban.com/api/conferences",
-  "generated_at": "2026-12-03T05:31:12+00:00",
+  "generated_at": "2026-12-04T06:18:03+00:00",
   "count": 392,
   "attribution": "Conference Partner (myhuiban.com). CCF / CORE / QUALIS values are reproduced as published; cite those bodies for them. cp_index is computed by Conference Partner - cite https://www.myhuiban.com/ranking and the algorithm version on the row, and keep the score with its rank or confidence.",
   "conferences": [
@@ -31,7 +31,7 @@
           "recognition": 100,
           "selectivity": 89.6,
           "longevity": 100,
-          "community": 99.02,
+          "community": 99.04,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -88,8 +88,8 @@
       "updated_at": "2026-11-19",
       "cp_index": {
         "score": 59.46,
-        "rank": 646,
-        "percentile": 88.9,
+        "rank": 647,
+        "percentile": 88.88,
         "confidence": 0.8,
         "factors": {
           "recognition": 100,
@@ -362,7 +362,7 @@
           "recognition": 100,
           "selectivity": 85.4,
           "longevity": 93.33,
-          "community": 92.41,
+          "community": 92.47,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -784,7 +784,7 @@
       "is_extended": false,
       "updated_at": "2026-11-12",
       "cp_index": {
-        "score": 95.68,
+        "score": 95.7,
         "rank": 18,
         "percentile": 99.71,
         "confidence": 1,
@@ -792,7 +792,7 @@
           "recognition": 100,
           "selectivity": 84.11,
           "longevity": 100,
-          "community": 88.61,
+          "community": 88.78,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -1181,7 +1181,7 @@
       "is_extended": false,
       "updated_at": "2026-04-10",
       "cp_index": {
-        "score": 92.59,
+        "score": 92.6,
         "rank": 49,
         "percentile": 99.17,
         "confidence": 1,
@@ -1189,7 +1189,7 @@
           "recognition": 100,
           "selectivity": 83.64,
           "longevity": 100,
-          "community": 88.61,
+          "community": 88.7,
           "openness": 80
         },
         "algorithm": "1.2",
@@ -1479,7 +1479,7 @@
       "is_extended": false,
       "updated_at": "2026-10-20",
       "cp_index": {
-        "score": 97.07,
+        "score": 97.09,
         "rank": 8,
         "percentile": 99.88,
         "confidence": 1,
@@ -1487,7 +1487,7 @@
           "recognition": 100,
           "selectivity": 94.92,
           "longevity": 100,
-          "community": 80.82,
+          "community": 81.02,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -1545,7 +1545,7 @@
       "is_extended": false,
       "updated_at": "2026-10-09",
       "cp_index": {
-        "score": 96.26,
+        "score": 96.29,
         "rank": 13,
         "percentile": 99.79,
         "confidence": 1,
@@ -1553,7 +1553,7 @@
           "recognition": 100,
           "selectivity": 88.3,
           "longevity": 100,
-          "community": 85.98,
+          "community": 86.34,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -1777,7 +1777,7 @@
       "is_extended": false,
       "updated_at": "2026-06-03",
       "cp_index": {
-        "score": 93.7,
+        "score": 93.72,
         "rank": 30,
         "percentile": 99.5,
         "confidence": 1,
@@ -1785,7 +1785,7 @@
           "recognition": 100,
           "selectivity": 93.81,
           "longevity": 97.24,
-          "community": 84.92,
+          "community": 85.06,
           "openness": 80
         },
         "algorithm": "1.2",
@@ -2008,8 +2008,8 @@
       "updated_at": "2026-05-15",
       "cp_index": {
         "score": 92.96,
-        "rank": 44,
-        "percentile": 99.26,
+        "rank": 45,
+        "percentile": 99.24,
         "confidence": 1,
         "factors": {
           "recognition": 100,
@@ -2204,15 +2204,15 @@
       "is_extended": false,
       "updated_at": "2026-11-25",
       "cp_index": {
-        "score": 82.19,
-        "rank": 175,
-        "percentile": 97.01,
+        "score": 82.24,
+        "rank": 174,
+        "percentile": 97.02,
         "confidence": 1,
         "factors": {
           "recognition": 88,
           "selectivity": 69.63,
           "longevity": 100,
-          "community": 47.12,
+          "community": 47.63,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -2500,15 +2500,15 @@
       "is_extended": false,
       "updated_at": "2026-10-27",
       "cp_index": {
-        "score": 92.98,
-        "rank": 43,
-        "percentile": 99.28,
+        "score": 93.01,
+        "rank": 42,
+        "percentile": 99.29,
         "confidence": 1,
         "factors": {
           "recognition": 100,
           "selectivity": 79.08,
           "longevity": 100,
-          "community": 71.67,
+          "community": 71.91,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -2597,15 +2597,15 @@
       "is_extended": false,
       "updated_at": "2026-09-08",
       "cp_index": {
-        "score": 85.34,
-        "rank": 134,
-        "percentile": 97.71,
+        "score": 85.4,
+        "rank": 133,
+        "percentile": 97.73,
         "confidence": 1,
         "factors": {
           "recognition": 88,
           "selectivity": 74.91,
           "longevity": 100,
-          "community": 68.08,
+          "community": 68.72,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -2763,8 +2763,8 @@
       "updated_at": "2026-07-06",
       "cp_index": {
         "score": 61.12,
-        "rank": 593,
-        "percentile": 89.81,
+        "rank": 595,
+        "percentile": 89.78,
         "confidence": 0.8,
         "factors": {
           "recognition": 92,
@@ -2928,15 +2928,15 @@
       "is_extended": false,
       "updated_at": "2026-07-04",
       "cp_index": {
-        "score": 92.95,
-        "rank": 45,
-        "percentile": 99.24,
+        "score": 92.99,
+        "rank": 44,
+        "percentile": 99.26,
         "confidence": 1,
         "factors": {
           "recognition": 100,
           "selectivity": 86.94,
           "longevity": 100,
-          "community": 55.66,
+          "community": 55.99,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -3228,8 +3228,8 @@
       "updated_at": "2026-05-11",
       "cp_index": {
         "score": 61.22,
-        "rank": 587,
-        "percentile": 89.91,
+        "rank": 589,
+        "percentile": 89.88,
         "confidence": 0.8,
         "factors": {
           "recognition": 82,
@@ -3642,7 +3642,7 @@
       "is_extended": false,
       "updated_at": "2026-09-11",
       "cp_index": {
-        "score": 90.07,
+        "score": 90.08,
         "rank": 77,
         "percentile": 98.69,
         "confidence": 1,
@@ -3650,7 +3650,7 @@
           "recognition": 100,
           "selectivity": 74.32,
           "longevity": 97.95,
-          "community": 78.69,
+          "community": 78.77,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -3684,7 +3684,7 @@
           "recognition": 100,
           "selectivity": 58.2,
           "longevity": 100,
-          "community": 96.36,
+          "community": 96.39,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -3709,15 +3709,15 @@
       "is_extended": false,
       "updated_at": "2026-02-15",
       "cp_index": {
-        "score": 90.65,
-        "rank": 73,
-        "percentile": 98.76,
+        "score": 90.68,
+        "rank": 72,
+        "percentile": 98.78,
         "confidence": 1,
         "factors": {
           "recognition": 100,
           "selectivity": 82.71,
           "longevity": 100,
-          "community": 71.1,
+          "community": 71.42,
           "openness": 80
         },
         "algorithm": "1.2",
@@ -3808,7 +3808,7 @@
       "is_extended": false,
       "updated_at": "2026-11-20",
       "cp_index": {
-        "score": 95.32,
+        "score": 95.34,
         "rank": 20,
         "percentile": 99.67,
         "confidence": 1,
@@ -3816,7 +3816,7 @@
           "recognition": 100,
           "selectivity": 95.98,
           "longevity": 100,
-          "community": 83.74,
+          "community": 83.91,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -3971,7 +3971,7 @@
       "is_extended": false,
       "updated_at": "2026-11-05",
       "cp_index": {
-        "score": 75.69,
+        "score": 75.72,
         "rank": 260,
         "percentile": 95.54,
         "confidence": 0.8,
@@ -3979,7 +3979,7 @@
           "recognition": 92,
           "selectivity": null,
           "longevity": 77.83,
-          "community": 74.28,
+          "community": 74.54,
           "openness": 70
         },
         "algorithm": "1.2",
@@ -4203,8 +4203,8 @@
       "updated_at": "2026-04-07",
       "cp_index": {
         "score": 85.34,
-        "rank": 134,
-        "percentile": 97.71,
+        "rank": 135,
+        "percentile": 97.69,
         "confidence": 1,
         "factors": {
           "recognition": 92,
@@ -4268,7 +4268,7 @@
       "is_extended": false,
       "updated_at": "2026-07-06",
       "cp_index": {
-        "score": 71.73,
+        "score": 71.75,
         "rank": 317,
         "percentile": 94.56,
         "confidence": 0.8,
@@ -4276,7 +4276,7 @@
           "recognition": 88,
           "selectivity": null,
           "longevity": 83.24,
-          "community": 60.35,
+          "community": 60.52,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -4369,8 +4369,8 @@
       "updated_at": "2026-08-06",
       "cp_index": {
         "score": 93,
-        "rank": 42,
-        "percentile": 99.29,
+        "rank": 43,
+        "percentile": 99.28,
         "confidence": 1,
         "factors": {
           "recognition": 100,
@@ -4699,7 +4699,7 @@
       "is_extended": false,
       "updated_at": "2026-10-12",
       "cp_index": {
-        "score": 81.26,
+        "score": 81.29,
         "rank": 191,
         "percentile": 96.73,
         "confidence": 1,
@@ -4707,7 +4707,7 @@
           "recognition": 88,
           "selectivity": 52.82,
           "longevity": 92.47,
-          "community": 64.04,
+          "community": 64.31,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -5093,7 +5093,7 @@
       "is_extended": false,
       "updated_at": "2026-10-06",
       "cp_index": {
-        "score": 84.03,
+        "score": 84.08,
         "rank": 154,
         "percentile": 97.37,
         "confidence": 1,
@@ -5101,7 +5101,7 @@
           "recognition": 92,
           "selectivity": 67.73,
           "longevity": 97.95,
-          "community": 59.43,
+          "community": 59.89,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -5226,7 +5226,7 @@
       "is_extended": false,
       "updated_at": "2026-04-05",
       "cp_index": {
-        "score": 80.1,
+        "score": 80.11,
         "rank": 210,
         "percentile": 96.4,
         "confidence": 0.8,
@@ -5234,7 +5234,7 @@
           "recognition": 100,
           "selectivity": null,
           "longevity": 100,
-          "community": 76,
+          "community": 76.14,
           "openness": 50
         },
         "algorithm": "1.2",
@@ -5422,15 +5422,15 @@
       "is_extended": false,
       "updated_at": "2026-10-13",
       "cp_index": {
-        "score": 90.73,
-        "rank": 70,
-        "percentile": 98.81,
+        "score": 90.77,
+        "rank": 69,
+        "percentile": 98.83,
         "confidence": 1,
         "factors": {
           "recognition": 100,
           "selectivity": 90.08,
           "longevity": 96.5,
-          "community": 56.64,
+          "community": 57.03,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -5616,7 +5616,7 @@
       "is_extended": false,
       "updated_at": "2026-11-20",
       "cp_index": {
-        "score": 80.13,
+        "score": 80.23,
         "rank": 208,
         "percentile": 96.44,
         "confidence": 1,
@@ -5624,7 +5624,7 @@
           "recognition": 88,
           "selectivity": 70.74,
           "longevity": 92.47,
-          "community": 39.33,
+          "community": 40.33,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -5715,7 +5715,7 @@
       "is_extended": false,
       "updated_at": "2026-08-18",
       "cp_index": {
-        "score": 83.09,
+        "score": 83.1,
         "rank": 163,
         "percentile": 97.21,
         "confidence": 1,
@@ -5723,7 +5723,7 @@
           "recognition": 82,
           "selectivity": 82.4,
           "longevity": 85.58,
-          "community": 80.41,
+          "community": 80.5,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -5780,7 +5780,7 @@
       "is_extended": false,
       "updated_at": "2026-06-14",
       "cp_index": {
-        "score": 96.79,
+        "score": 96.83,
         "rank": 9,
         "percentile": 99.86,
         "confidence": 1,
@@ -5788,7 +5788,7 @@
           "recognition": 100,
           "selectivity": 94.9,
           "longevity": 100,
-          "community": 78.12,
+          "community": 78.46,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -5846,15 +5846,15 @@
       "is_extended": false,
       "updated_at": "2026-09-08",
       "cp_index": {
-        "score": 79.47,
-        "rank": 217,
-        "percentile": 96.28,
+        "score": 79.52,
+        "rank": 216,
+        "percentile": 96.3,
         "confidence": 0.8,
         "factors": {
           "recognition": 92,
           "selectivity": null,
           "longevity": 99.34,
-          "community": 69.06,
+          "community": 69.57,
           "openness": 70
         },
         "algorithm": "1.2",
@@ -5911,8 +5911,8 @@
       "updated_at": "2026-04-15",
       "cp_index": {
         "score": 85.35,
-        "rank": 133,
-        "percentile": 97.73,
+        "rank": 134,
+        "percentile": 97.71,
         "confidence": 1,
         "factors": {
           "recognition": 92,
@@ -6340,7 +6340,7 @@
       "is_extended": false,
       "updated_at": "2026-09-23",
       "cp_index": {
-        "score": 78.64,
+        "score": 78.67,
         "rank": 229,
         "percentile": 96.08,
         "confidence": 1,
@@ -6348,7 +6348,7 @@
           "recognition": 72,
           "selectivity": 73.9,
           "longevity": 94.15,
-          "community": 70.84,
+          "community": 71.12,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -6374,15 +6374,15 @@
       "is_extended": false,
       "updated_at": "2026-07-05",
       "cp_index": {
-        "score": 89.8,
-        "rank": 85,
-        "percentile": 98.55,
+        "score": 89.81,
+        "rank": 83,
+        "percentile": 98.59,
         "confidence": 1,
         "factors": {
           "recognition": 88,
           "selectivity": 91.88,
           "longevity": 84.43,
-          "community": 87.36,
+          "community": 87.44,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -6608,8 +6608,8 @@
       "updated_at": "2025-12-28",
       "cp_index": {
         "score": 61.19,
-        "rank": 589,
-        "percentile": 89.88,
+        "rank": 591,
+        "percentile": 89.85,
         "confidence": 0.6,
         "factors": {
           "recognition": 92,
@@ -6872,8 +6872,8 @@
       "updated_at": "2016-04-30",
       "cp_index": {
         "score": 59.04,
-        "rank": 664,
-        "percentile": 88.59,
+        "rank": 665,
+        "percentile": 88.57,
         "confidence": 0.8,
         "factors": {
           "recognition": 68,
@@ -6905,8 +6905,8 @@
       "updated_at": "2026-10-26",
       "cp_index": {
         "score": 61.24,
-        "rank": 586,
-        "percentile": 89.93,
+        "rank": 588,
+        "percentile": 89.9,
         "confidence": 0.8,
         "factors": {
           "recognition": 68,
@@ -7005,8 +7005,8 @@
       "updated_at": "2017-07-01",
       "cp_index": {
         "score": 49.25,
-        "rank": 1979,
-        "percentile": 65.96,
+        "rank": 1980,
+        "percentile": 65.94,
         "confidence": 0.6,
         "factors": {
           "recognition": 66,
@@ -7071,8 +7071,8 @@
       "updated_at": "2026-03-29",
       "cp_index": {
         "score": 62.99,
-        "rank": 524,
-        "percentile": 91,
+        "rank": 526,
+        "percentile": 90.96,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -7204,8 +7204,8 @@
       "updated_at": "2026-09-29",
       "cp_index": {
         "score": 58.96,
-        "rank": 665,
-        "percentile": 88.57,
+        "rank": 666,
+        "percentile": 88.55,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -7238,8 +7238,8 @@
       "updated_at": "2026-07-08",
       "cp_index": {
         "score": 62.4,
-        "rank": 546,
-        "percentile": 90.62,
+        "rank": 548,
+        "percentile": 90.59,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -7499,8 +7499,8 @@
       "updated_at": "2026-04-24",
       "cp_index": {
         "score": 62.38,
-        "rank": 550,
-        "percentile": 90.55,
+        "rank": 552,
+        "percentile": 90.52,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -7632,8 +7632,8 @@
       "updated_at": "2026-03-20",
       "cp_index": {
         "score": 61.68,
-        "rank": 571,
-        "percentile": 90.19,
+        "rank": 573,
+        "percentile": 90.15,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -7926,8 +7926,8 @@
       "updated_at": "2026-09-21",
       "cp_index": {
         "score": 46.73,
-        "rank": 2576,
-        "percentile": 55.68,
+        "rank": 2577,
+        "percentile": 55.66,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -8058,8 +8058,8 @@
       "updated_at": "2026-04-15",
       "cp_index": {
         "score": 61.53,
-        "rank": 577,
-        "percentile": 90.09,
+        "rank": 579,
+        "percentile": 90.05,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -8125,7 +8125,7 @@
       "is_extended": false,
       "updated_at": "2026-11-23",
       "cp_index": {
-        "score": 80.7,
+        "score": 80.75,
         "rank": 201,
         "percentile": 96.56,
         "confidence": 1,
@@ -8133,7 +8133,7 @@
           "recognition": 78,
           "selectivity": 79.06,
           "longevity": 85.58,
-          "community": 77.24,
+          "community": 77.67,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -8158,15 +8158,15 @@
       "is_extended": false,
       "updated_at": "2026-11-10",
       "cp_index": {
-        "score": 72.95,
-        "rank": 299,
-        "percentile": 94.87,
+        "score": 72.99,
+        "rank": 298,
+        "percentile": 94.89,
         "confidence": 0.8,
         "factors": {
           "recognition": 88,
           "selectivity": null,
           "longevity": 92.47,
-          "community": 54.05,
+          "community": 54.48,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -8554,8 +8554,8 @@
       "updated_at": "2026-11-11",
       "cp_index": {
         "score": 59.95,
-        "rank": 631,
-        "percentile": 89.16,
+        "rank": 632,
+        "percentile": 89.14,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -8719,15 +8719,15 @@
       "is_extended": false,
       "updated_at": "2026-10-12",
       "cp_index": {
-        "score": 63.89,
-        "rank": 491,
-        "percentile": 91.57,
+        "score": 63.93,
+        "rank": 490,
+        "percentile": 91.58,
         "confidence": 0.8,
         "factors": {
           "recognition": 68,
           "selectivity": null,
           "longevity": 83.24,
-          "community": 51.92,
+          "community": 52.32,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -8753,8 +8753,8 @@
       "updated_at": "2026-05-26",
       "cp_index": {
         "score": 61.12,
-        "rank": 593,
-        "percentile": 89.81,
+        "rank": 595,
+        "percentile": 89.78,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -8853,8 +8853,8 @@
       "updated_at": "2022-03-05",
       "cp_index": {
         "score": 59.85,
-        "rank": 635,
-        "percentile": 89.09,
+        "rank": 636,
+        "percentile": 89.07,
         "confidence": 1,
         "factors": {
           "recognition": 78,
@@ -9004,8 +9004,8 @@
       "updated_at": "2026-03-31",
       "cp_index": {
         "score": 60.49,
-        "rank": 614,
-        "percentile": 89.45,
+        "rank": 616,
+        "percentile": 89.41,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -9136,7 +9136,7 @@
       "is_extended": false,
       "updated_at": "2026-09-25",
       "cp_index": {
-        "score": 83.24,
+        "score": 83.26,
         "rank": 162,
         "percentile": 97.23,
         "confidence": 1,
@@ -9144,7 +9144,7 @@
           "recognition": 78,
           "selectivity": 78.52,
           "longevity": 97.24,
-          "community": 80.36,
+          "community": 80.56,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -9203,8 +9203,8 @@
       "updated_at": "2026-09-13",
       "cp_index": {
         "score": 63.01,
-        "rank": 522,
-        "percentile": 91.03,
+        "rank": 523,
+        "percentile": 91.02,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -9333,7 +9333,7 @@
       "is_extended": false,
       "updated_at": "2026-04-24",
       "cp_index": {
-        "score": 79.3,
+        "score": 79.33,
         "rank": 219,
         "percentile": 96.25,
         "confidence": 1,
@@ -9341,7 +9341,7 @@
           "recognition": 78,
           "selectivity": 79.87,
           "longevity": 90.68,
-          "community": 81.43,
+          "community": 81.71,
           "openness": 65
         },
         "algorithm": "1.2",
@@ -9367,8 +9367,8 @@
       "updated_at": "2026-07-08",
       "cp_index": {
         "score": 60.44,
-        "rank": 619,
-        "percentile": 89.36,
+        "rank": 621,
+        "percentile": 89.33,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -9764,8 +9764,8 @@
       "updated_at": "2026-08-04",
       "cp_index": {
         "score": 60.45,
-        "rank": 616,
-        "percentile": 89.41,
+        "rank": 618,
+        "percentile": 89.38,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -9828,8 +9828,8 @@
       "updated_at": "2026-06-19",
       "cp_index": {
         "score": 48.73,
-        "rank": 2112,
-        "percentile": 63.67,
+        "rank": 2113,
+        "percentile": 63.65,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -9927,8 +9927,8 @@
       "updated_at": "2026-10-17",
       "cp_index": {
         "score": 52.84,
-        "rank": 1208,
-        "percentile": 79.23,
+        "rank": 1209,
+        "percentile": 79.21,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -9960,8 +9960,8 @@
       "updated_at": "2023-04-18",
       "cp_index": {
         "score": 58.25,
-        "rank": 702,
-        "percentile": 87.93,
+        "rank": 703,
+        "percentile": 87.92,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -9990,15 +9990,15 @@
       "is_extended": false,
       "updated_at": "2026-11-23",
       "cp_index": {
-        "score": 59.38,
-        "rank": 648,
-        "percentile": 88.86,
+        "score": 59.42,
+        "rank": 649,
+        "percentile": 88.85,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
           "selectivity": null,
           "longevity": 79.29,
-          "community": 21.7,
+          "community": 22.11,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -10024,8 +10024,8 @@
       "updated_at": "2026-02-01",
       "cp_index": {
         "score": 51.91,
-        "rank": 1384,
-        "percentile": 76.2,
+        "rank": 1385,
+        "percentile": 76.18,
         "confidence": 0.6,
         "factors": {
           "recognition": 72,
@@ -10124,8 +10124,8 @@
       "updated_at": "2026-02-05",
       "cp_index": {
         "score": 59.96,
-        "rank": 630,
-        "percentile": 89.17,
+        "rank": 631,
+        "percentile": 89.16,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -10190,8 +10190,8 @@
       "updated_at": "2026-07-08",
       "cp_index": {
         "score": 63.19,
-        "rank": 514,
-        "percentile": 91.17,
+        "rank": 515,
+        "percentile": 91.15,
         "confidence": 0.8,
         "factors": {
           "recognition": 92,
@@ -10223,8 +10223,8 @@
       "updated_at": "2024-03-31",
       "cp_index": {
         "score": 48.86,
-        "rank": 2082,
-        "percentile": 64.18,
+        "rank": 2084,
+        "percentile": 64.15,
         "confidence": 0.6,
         "factors": {
           "recognition": 66,
@@ -10254,8 +10254,8 @@
       "updated_at": "2021-05-22",
       "cp_index": {
         "score": 63.11,
-        "rank": 516,
-        "percentile": 91.14,
+        "rank": 517,
+        "percentile": 91.12,
         "confidence": 0.8,
         "factors": {
           "recognition": 78,
@@ -10320,8 +10320,8 @@
       "updated_at": "2026-07-06",
       "cp_index": {
         "score": 62.87,
-        "rank": 528,
-        "percentile": 90.93,
+        "rank": 529,
+        "percentile": 90.91,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -10747,8 +10747,8 @@
       "updated_at": "2026-06-19",
       "cp_index": {
         "score": 58.3,
-        "rank": 699,
-        "percentile": 87.99,
+        "rank": 700,
+        "percentile": 87.97,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -10778,8 +10778,8 @@
       "updated_at": "2026-07-08",
       "cp_index": {
         "score": 60.49,
-        "rank": 614,
-        "percentile": 89.45,
+        "rank": 616,
+        "percentile": 89.41,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -11007,8 +11007,8 @@
       "updated_at": "2026-03-31",
       "cp_index": {
         "score": 59.59,
-        "rank": 642,
-        "percentile": 88.97,
+        "rank": 643,
+        "percentile": 88.95,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -11139,8 +11139,8 @@
       "updated_at": "2026-04-24",
       "cp_index": {
         "score": 63.89,
-        "rank": 491,
-        "percentile": 91.57,
+        "rank": 492,
+        "percentile": 91.55,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -11237,7 +11237,7 @@
       "is_extended": false,
       "updated_at": "2026-06-25",
       "cp_index": {
-        "score": 63.45,
+        "score": 63.47,
         "rank": 510,
         "percentile": 91.24,
         "confidence": 0.8,
@@ -11245,7 +11245,7 @@
           "recognition": 66,
           "selectivity": null,
           "longevity": 79.29,
-          "community": 62.46,
+          "community": 62.61,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -11305,8 +11305,8 @@
       "updated_at": "2026-03-01",
       "cp_index": {
         "score": 61.08,
-        "rank": 598,
-        "percentile": 89.72,
+        "rank": 600,
+        "percentile": 89.69,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -11336,8 +11336,8 @@
       "updated_at": "2023-05-03",
       "cp_index": {
         "score": 61.02,
-        "rank": 600,
-        "percentile": 89.69,
+        "rank": 602,
+        "percentile": 89.66,
         "confidence": 0.8,
         "factors": {
           "recognition": 78,
@@ -11402,8 +11402,8 @@
       "updated_at": "2026-03-11",
       "cp_index": {
         "score": 60.1,
-        "rank": 626,
-        "percentile": 89.24,
+        "rank": 628,
+        "percentile": 89.21,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -11434,7 +11434,7 @@
       "is_extended": false,
       "updated_at": "2026-10-26",
       "cp_index": {
-        "score": 81.27,
+        "score": 81.32,
         "rank": 190,
         "percentile": 96.75,
         "confidence": 1,
@@ -11442,7 +11442,7 @@
           "recognition": 78,
           "selectivity": 79.43,
           "longevity": 89.73,
-          "community": 73.93,
+          "community": 74.36,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -11498,7 +11498,7 @@
       "is_extended": false,
       "updated_at": "2026-09-23",
       "cp_index": {
-        "score": 73.04,
+        "score": 73.05,
         "rank": 297,
         "percentile": 94.91,
         "confidence": 0.8,
@@ -11506,7 +11506,7 @@
           "recognition": 72,
           "selectivity": null,
           "longevity": 93.33,
-          "community": 86.79,
+          "community": 86.9,
           "openness": 70
         },
         "algorithm": "1.2",
@@ -11582,8 +11582,8 @@
       "updated_at": "2024-09-15",
       "cp_index": {
         "score": 62.81,
-        "rank": 531,
-        "percentile": 90.88,
+        "rank": 532,
+        "percentile": 90.86,
         "confidence": 1,
         "factors": {
           "recognition": 78,
@@ -11647,16 +11647,16 @@
       "is_extended": false,
       "updated_at": "2026-12-03",
       "cp_index": {
-        "score": 58.25,
-        "rank": 702,
-        "percentile": 87.93,
+        "score": 61.77,
+        "rank": 566,
+        "percentile": 90.28,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
           "selectivity": null,
-          "longevity": 62,
-          "community": 75.02,
-          "openness": 35
+          "longevity": 64.57,
+          "community": 75.09,
+          "openness": 55
         },
         "algorithm": "1.2",
         "method": "https://www.myhuiban.com/ranking"
@@ -11814,8 +11814,8 @@
       "updated_at": "2026-07-08",
       "cp_index": {
         "score": 63.08,
-        "rank": 517,
-        "percentile": 91.12,
+        "rank": 518,
+        "percentile": 91.1,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -11880,8 +11880,8 @@
       "updated_at": "2026-09-10",
       "cp_index": {
         "score": 90.73,
-        "rank": 70,
-        "percentile": 98.81,
+        "rank": 71,
+        "percentile": 98.8,
         "confidence": 1,
         "factors": {
           "recognition": 100,
@@ -11913,8 +11913,8 @@
       "updated_at": "2026-05-09",
       "cp_index": {
         "score": 58.38,
-        "rank": 695,
-        "percentile": 88.06,
+        "rank": 696,
+        "percentile": 88.04,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -12080,8 +12080,8 @@
       "updated_at": "2026-07-08",
       "cp_index": {
         "score": 60.92,
-        "rank": 603,
-        "percentile": 89.64,
+        "rank": 605,
+        "percentile": 89.6,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -12146,8 +12146,8 @@
       "updated_at": "2026-07-07",
       "cp_index": {
         "score": 52.23,
-        "rank": 1320,
-        "percentile": 77.3,
+        "rank": 1321,
+        "percentile": 77.28,
         "confidence": 0.6,
         "factors": {
           "recognition": 66,
@@ -12642,8 +12642,8 @@
       "updated_at": "2016-07-25",
       "cp_index": {
         "score": 58.32,
-        "rank": 698,
-        "percentile": 88,
+        "rank": 699,
+        "percentile": 87.99,
         "confidence": 0.8,
         "factors": {
           "recognition": 68,
@@ -12775,8 +12775,8 @@
       "updated_at": "2026-06-19",
       "cp_index": {
         "score": 62.99,
-        "rank": 524,
-        "percentile": 91,
+        "rank": 526,
+        "percentile": 90.96,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -12808,8 +12808,8 @@
       "updated_at": "2017-12-15",
       "cp_index": {
         "score": 62.74,
-        "rank": 533,
-        "percentile": 90.84,
+        "rank": 534,
+        "percentile": 90.83,
         "confidence": 0.8,
         "factors": {
           "recognition": 78,
