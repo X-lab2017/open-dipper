@@ -1,8 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T09:56:59.459682Z",
+  "generatedAt": "2026-12-07T13:29:23.179250Z",
   "retentionDays": 90,
   "events": [
+    {
+      "id": "cab83130675388290893",
+      "title": "Choosing a vendor-neutral AI coding harness",
+      "summary": "AI coding agents are quickly becoming part of the maintainer toolchain. For many developers, the question is no longer whether to use an agent, but which coding harness to choose. A coding harness connects an AI...",
+      "category": "research",
+      "severity": "info",
+      "occurredAt": "2026-12-07T12:30:00Z",
+      "collectedAt": "2026-12-07T13:29:22.478605Z",
+      "source": "CNCF",
+      "sourceId": "cncf",
+      "sourceUrl": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "CNCF"
+      ]
+    },
     {
       "id": "da820eb7226e050464ae",
       "title": "Apply Now: OpenSSF Winter – Spring 2027 Mentorship Opportunities",
@@ -2499,8 +2518,8 @@
       "name": "Kubernetes",
       "url": "https://api.github.com/repos/kubernetes/kubernetes/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-07T09:56:52.253012Z",
-      "lastSuccess": "2026-12-07T09:56:52.819594Z",
+      "lastAttempt": "2026-12-07T13:29:16.418961Z",
+      "lastSuccess": "2026-12-07T13:29:16.931860Z",
       "count": 7,
       "status": "ok"
     },
@@ -2509,8 +2528,8 @@
       "name": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-07T09:56:52.969742Z",
-      "lastSuccess": "2026-12-07T09:56:53.877588Z",
+      "lastAttempt": "2026-12-07T13:29:17.081969Z",
+      "lastSuccess": "2026-12-07T13:29:18.001622Z",
       "count": 10,
       "status": "ok"
     },
@@ -2519,8 +2538,8 @@
       "name": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-07T09:56:54.027724Z",
-      "lastSuccess": "2026-12-07T09:56:54.927581Z",
+      "lastAttempt": "2026-12-07T13:29:18.151777Z",
+      "lastSuccess": "2026-12-07T13:29:18.877221Z",
       "count": 10,
       "status": "ok"
     },
@@ -2529,8 +2548,8 @@
       "name": "VS Code",
       "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-07T09:56:55.077743Z",
-      "lastSuccess": "2026-12-07T09:56:55.650070Z",
+      "lastAttempt": "2026-12-07T13:29:19.027364Z",
+      "lastSuccess": "2026-12-07T13:29:19.578175Z",
       "count": 10,
       "status": "ok"
     },
@@ -2539,8 +2558,8 @@
       "name": "Rust",
       "url": "https://api.github.com/repos/rust-lang/rust/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-07T09:56:55.800187Z",
-      "lastSuccess": "2026-12-07T09:56:56.436844Z",
+      "lastAttempt": "2026-12-07T13:29:19.728315Z",
+      "lastSuccess": "2026-12-07T13:29:20.272421Z",
       "count": 10,
       "status": "ok"
     },
@@ -2549,8 +2568,8 @@
       "name": "DuckDB",
       "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-07T09:56:56.587003Z",
-      "lastSuccess": "2026-12-07T09:56:57.539935Z",
+      "lastAttempt": "2026-12-07T13:29:20.422560Z",
+      "lastSuccess": "2026-12-07T13:29:21.317307Z",
       "count": 10,
       "status": "ok"
     },
@@ -2559,8 +2578,8 @@
       "name": "OpenSSF",
       "url": "https://openssf.org/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-07T09:56:57.690090Z",
-      "lastSuccess": "2026-12-07T09:56:58.287074Z",
+      "lastAttempt": "2026-12-07T13:29:21.467449Z",
+      "lastSuccess": "2026-12-07T13:29:22.066885Z",
       "count": 10,
       "status": "ok"
     },
@@ -2569,8 +2588,8 @@
       "name": "CNCF",
       "url": "https://www.cncf.io/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-07T09:56:58.437225Z",
-      "lastSuccess": "2026-12-07T09:56:58.735312Z",
+      "lastAttempt": "2026-12-07T13:29:22.217026Z",
+      "lastSuccess": "2026-12-07T13:29:22.479068Z",
       "count": 10,
       "status": "ok"
     },
@@ -2579,8 +2598,8 @@
       "name": "OpenDipper 编辑录入",
       "url": "https://api.github.com/repos/X-lab2017/open-dipper/issues?labels=event-approved&state=open&per_page=100",
       "kind": "github-issues",
-      "lastAttempt": "2026-12-07T09:56:58.885478Z",
-      "lastSuccess": "2026-12-07T09:56:59.308996Z",
+      "lastAttempt": "2026-12-07T13:29:22.629214Z",
+      "lastSuccess": "2026-12-07T13:29:23.028399Z",
       "count": 0,
       "status": "ok"
     }
