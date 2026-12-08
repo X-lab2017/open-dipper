@@ -1,8 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T03:12:07.102371Z",
+  "generatedAt": "2026-12-08T11:55:40.364545Z",
   "retentionDays": 90,
   "events": [
+    {
+      "id": "63cc90e121952431e31d",
+      "title": "vLLM · v0.35.0",
+      "summary": "# v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701); Tencent HY4 and HY4 Flash with multimodal support, DFly speculative decoding, and ROCm MI355X enablement (#68296, #68875, #68839, #70300); Thinking Mac",
+      "category": "release",
+      "severity": "info",
+      "occurredAt": "2026-12-08T11:07:57Z",
+      "collectedAt": "2026-12-08T11:55:36.312133Z",
+      "source": "vLLM",
+      "sourceId": "release-vllm",
+      "sourceUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "repository": "vllm-project/vllm",
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "vLLM"
+      ]
+    },
     {
       "id": "f25208efb6f52d67da69",
       "title": "From Seoul: Launching K-OSSC and a Korean-Language Practitioner’s Guide to the EU CRA",
@@ -2510,25 +2529,6 @@
       "tags": [
         "VS Code"
       ]
-    },
-    {
-      "id": "448701fe99745f6407d1",
-      "title": "vLLM · v0.29.0",
-      "summary": "# v0.29.0 ## Highlights This release features 594 commits from 277 contributors (91 new)! * **Model Runner V2 is now the default for all models** (#53183), completing the rollout that began with pooling models (#48290). MRV2 also gained CUDA graph memory profiling for KV cache auto-sizing (#53306), batch-sharded sampling that cuts per-step logits memory by 1/TP (#50465), prompt embeds (#42963), `extract_hidden_states` speculation (#49811), padded",
-      "category": "release",
-      "severity": "info",
-      "occurredAt": "2026-09-09T08:54:49Z",
-      "collectedAt": "2026-10-24T23:49:18.585750Z",
-      "source": "vLLM",
-      "sourceId": "release-vllm",
-      "sourceUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.29.0",
-      "repository": "vllm-project/vllm",
-      "provenance": "automatic",
-      "location": null,
-      "reviewStatus": "source-published",
-      "tags": [
-        "vLLM"
-      ]
     }
   ],
   "sources": [
@@ -2537,8 +2537,8 @@
       "name": "Kubernetes",
       "url": "https://api.github.com/repos/kubernetes/kubernetes/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-08T03:12:00.592613Z",
-      "lastSuccess": "2026-12-08T03:12:01.055725Z",
+      "lastAttempt": "2026-12-08T11:55:34.261446Z",
+      "lastSuccess": "2026-12-08T11:55:34.634429Z",
       "count": 7,
       "status": "ok"
     },
@@ -2547,8 +2547,8 @@
       "name": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-08T03:12:01.205841Z",
-      "lastSuccess": "2026-12-08T03:12:01.897334Z",
+      "lastAttempt": "2026-12-08T11:55:34.784576Z",
+      "lastSuccess": "2026-12-08T11:55:35.449757Z",
       "count": 10,
       "status": "ok"
     },
@@ -2557,8 +2557,8 @@
       "name": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-08T03:12:02.047461Z",
-      "lastSuccess": "2026-12-08T03:12:02.659695Z",
+      "lastAttempt": "2026-12-08T11:55:35.599865Z",
+      "lastSuccess": "2026-12-08T11:55:36.320300Z",
       "count": 10,
       "status": "ok"
     },
@@ -2567,8 +2567,8 @@
       "name": "VS Code",
       "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-08T03:12:02.809818Z",
-      "lastSuccess": "2026-12-08T03:12:03.188601Z",
+      "lastAttempt": "2026-12-08T11:55:36.470458Z",
+      "lastSuccess": "2026-12-08T11:55:36.916256Z",
       "count": 10,
       "status": "ok"
     },
@@ -2577,8 +2577,8 @@
       "name": "Rust",
       "url": "https://api.github.com/repos/rust-lang/rust/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-08T03:12:03.338726Z",
-      "lastSuccess": "2026-12-08T03:12:03.789483Z",
+      "lastAttempt": "2026-12-08T11:55:37.066407Z",
+      "lastSuccess": "2026-12-08T11:55:37.514691Z",
       "count": 10,
       "status": "ok"
     },
@@ -2587,8 +2587,8 @@
       "name": "DuckDB",
       "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-08T03:12:03.939597Z",
-      "lastSuccess": "2026-12-08T03:12:04.582742Z",
+      "lastAttempt": "2026-12-08T11:55:37.664837Z",
+      "lastSuccess": "2026-12-08T11:55:38.401565Z",
       "count": 10,
       "status": "ok"
     },
@@ -2597,8 +2597,8 @@
       "name": "OpenSSF",
       "url": "https://openssf.org/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-08T03:12:04.732864Z",
-      "lastSuccess": "2026-12-08T03:12:06.067696Z",
+      "lastAttempt": "2026-12-08T11:55:38.551719Z",
+      "lastSuccess": "2026-12-08T11:55:39.419586Z",
       "count": 10,
       "status": "ok"
     },
@@ -2607,8 +2607,8 @@
       "name": "CNCF",
       "url": "https://www.cncf.io/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-08T03:12:06.217822Z",
-      "lastSuccess": "2026-12-08T03:12:06.446409Z",
+      "lastAttempt": "2026-12-08T11:55:39.569731Z",
+      "lastSuccess": "2026-12-08T11:55:39.761582Z",
       "count": 10,
       "status": "ok"
     },
@@ -2617,8 +2617,8 @@
       "name": "OpenDipper 编辑录入",
       "url": "https://api.github.com/repos/X-lab2017/open-dipper/issues?labels=event-approved&state=open&per_page=100",
       "kind": "github-issues",
-      "lastAttempt": "2026-12-08T03:12:06.596555Z",
-      "lastSuccess": "2026-12-08T03:12:06.951757Z",
+      "lastAttempt": "2026-12-08T11:55:39.911718Z",
+      "lastSuccess": "2026-12-08T11:55:40.213706Z",
       "count": 0,
       "status": "ok"
     }
