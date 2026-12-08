@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-11-29T01:42:41.733Z",
-  "startedAt": "2026-11-29T01:42:21.180Z",
+  "fetchedAt": "2026-12-08T12:59:54.269Z",
+  "startedAt": "2026-12-08T12:59:40.454Z",
   "selection": {
     "type": "fixed_curated_sample",
     "size": 20,
@@ -61,18 +61,8 @@
       "metrics": {
         "openrank": {
           "status": "ok",
-          "latestMonth": "2026-09",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-10",
-              "value": 3.72,
-              "flags": []
-            },
-            {
-              "month": "2024-11",
-              "value": 5.92,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 6.1,
@@ -182,32 +172,27 @@
               "month": "2026-09",
               "value": 1.33,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 2.56,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/X-lab2017/open-digger/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:21.190Z",
-            "sha256": "dec17f04bd66a26671bdfcc0d5363a1c4658fd1f01c088ac065e9a3197192fe3",
+            "fetchedAt": "2026-12-08T12:59:40.490Z",
+            "sha256": "034fa383a35536371252c817097f761c47c0d886c3b99417da21ce93ec2bb06d",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:15:15 GMT"
+            "lastModified": "Wed, 02 Dec 2026 15:52:32 GMT"
           }
         },
         "participants": {
           "status": "ok",
-          "latestMonth": "2026-09",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-10",
-              "value": 3,
-              "flags": []
-            },
-            {
-              "month": "2024-11",
-              "value": 12,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 7,
@@ -317,32 +302,27 @@
               "month": "2026-09",
               "value": 3,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 5,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/X-lab2017/open-digger/participants.json",
-            "fetchedAt": "2026-11-29T01:42:21.192Z",
-            "sha256": "4053017a5db6cf0e8a58262275de2f944f1a5b530629d564c6f8d8fb42da6b79",
+            "fetchedAt": "2026-12-08T12:59:40.492Z",
+            "sha256": "fde56df8471a195e783787149ca258d9d00e9a5170b5d9707eed0e2ebca163da",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:15:14 GMT"
+            "lastModified": "Wed, 02 Dec 2026 15:52:32 GMT"
           }
         },
         "activity": {
           "status": "ok",
-          "latestMonth": "2026-09",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-10",
-              "value": 6.31,
-              "flags": []
-            },
-            {
-              "month": "2024-11",
-              "value": 32.84,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 16.27,
@@ -452,47 +432,27 @@
               "month": "2026-09",
               "value": 5,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 11.73,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/X-lab2017/open-digger/activity.json",
-            "fetchedAt": "2026-11-29T01:42:21.191Z",
-            "sha256": "fdb4d29b6ca8ae8d4c77ee2b91deded2889e6afab801d0091f72174aebbc2a92",
+            "fetchedAt": "2026-12-08T12:59:40.491Z",
+            "sha256": "1d31a4922275d29997fbbf098e27a39969268a56844ce68d9c659b31db7f6ef1",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:15:15 GMT"
+            "lastModified": "Wed, 02 Dec 2026 15:52:32 GMT"
           }
         },
         "contributors": {
           "status": "ok",
-          "latestMonth": "2026-06",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-07",
-              "value": 2,
-              "flags": []
-            },
-            {
-              "month": "2024-08",
-              "value": 3,
-              "flags": []
-            },
-            {
-              "month": "2024-09",
-              "value": 2,
-              "flags": []
-            },
-            {
-              "month": "2024-10",
-              "value": 1,
-              "flags": []
-            },
-            {
-              "month": "2024-11",
-              "value": 7,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 3,
@@ -582,27 +542,27 @@
               "month": "2026-06",
               "value": 1,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/X-lab2017/open-digger/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:27.408Z",
-            "sha256": "59e47455cd2bf06e6cd42b74640cc7f6625d47d7229a34442311ab24dc817b88",
+            "fetchedAt": "2026-12-08T12:59:41.848Z",
+            "sha256": "ed821fca113468b3ce830d28b440ebb96153c7bc2f535b06c1a384cfc1ad4ff3",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:15:14 GMT"
+            "lastModified": "Wed, 02 Dec 2026 15:52:33 GMT"
           }
         },
         "stars": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 12,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 13,
@@ -687,47 +647,27 @@
               "month": "2026-10",
               "value": 2,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 2,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/X-lab2017/open-digger/stars.json",
-            "fetchedAt": "2026-11-29T01:42:27.564Z",
-            "sha256": "b2bd4d4332f6df2e49a0342b3a6606e0406de3423c94c5a8ae714f15df491443",
+            "fetchedAt": "2026-12-08T12:59:41.864Z",
+            "sha256": "d0890eafae653efcf1578ac9ce65437718699b13ab2c7624a4ec92a275626d25",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:15:14 GMT"
+            "lastModified": "Wed, 02 Dec 2026 15:52:32 GMT"
           }
         },
         "change_requests_accepted": {
           "status": "ok",
-          "latestMonth": "2026-06",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-07",
-              "value": 5,
-              "flags": []
-            },
-            {
-              "month": "2024-08",
-              "value": 10,
-              "flags": []
-            },
-            {
-              "month": "2024-09",
-              "value": 10,
-              "flags": []
-            },
-            {
-              "month": "2024-10",
-              "value": 1,
-              "flags": []
-            },
-            {
-              "month": "2024-11",
-              "value": 10,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 3,
@@ -817,16 +757,21 @@
               "month": "2026-06",
               "value": 1,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 9,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/X-lab2017/open-digger/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:27.670Z",
-            "sha256": "99efe73722c9a8c2230230884c0cece52b8647f2986cf548625e68b1757d6ade",
+            "fetchedAt": "2026-12-08T12:59:41.865Z",
+            "sha256": "a8f31ef58a01330acbc588a4626455279ac6d0b2365fcf6a3b09d24c2f20829e",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:15:14 GMT"
+            "lastModified": "Wed, 02 Dec 2026 15:52:32 GMT"
           }
         }
       },
@@ -838,13 +783,13 @@
         "key": "github:repo:288431943"
       },
       "key": "github:repo:288431943",
-      "metaUpdatedAt": "2026-11-01T14:33:31.805Z",
+      "metaUpdatedAt": "2026-12-01T21:25:00.942Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/github/X-lab2017/open-digger/meta.json",
-        "fetchedAt": "2026-11-29T01:42:21.181Z",
-        "sha256": "d2aad36b1c6dc345b25d684d953385d6a4aa3629f3d5b132d2ed2d82179f8dfe",
+        "fetchedAt": "2026-12-08T12:59:40.454Z",
+        "sha256": "711721bb04be455f65312255e38015919496f6e97936b44d1116bca86cb3ad19",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 17:15:14 GMT"
+        "lastModified": "Wed, 02 Dec 2026 15:52:32 GMT"
       },
       "metaStatus": "ok"
     },
@@ -856,13 +801,8 @@
       "metrics": {
         "openrank": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 889.75,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 897.36,
@@ -977,27 +917,27 @@
               "month": "2026-10",
               "value": 611.02,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 616.2,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/microsoft/vscode/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:27.927Z",
-            "sha256": "fcf234460c0decf95aca4e4734b5a72a0c0c3c121bc3965ffb3388d138e51a5a",
+            "fetchedAt": "2026-12-08T12:59:42.207Z",
+            "sha256": "664f266e2835494f4f8541f53eef122b7536380a828f8aa54b38ef92fc34f582",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:11:01 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:26:17 GMT"
           }
         },
         "activity": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 2651.6,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 2837.99,
@@ -1110,7 +1050,12 @@
             },
             {
               "month": "2026-10",
-              "value": 5039.47,
+              "value": 5067.84,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 3158.71,
               "flags": []
             }
           ],
@@ -1118,156 +1063,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/microsoft/vscode/activity.json",
-            "fetchedAt": "2026-11-29T01:42:28.081Z",
-            "sha256": "3eaca3a6767839921a34d8072b22a579dd90d2b48827040e46ef96e7c5309abc",
+            "fetchedAt": "2026-12-08T12:59:42.219Z",
+            "sha256": "d3bfc465584cedc488602ce3cf7ca0e7b7dc8c90a89f6df5c16e9bdedd092b03",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:11:02 GMT"
-          }
-        },
-        "participants": {
-          "status": "ok",
-          "latestMonth": "2026-10",
-          "points": [
-            {
-              "month": "2024-11",
-              "value": 1731,
-              "flags": []
-            },
-            {
-              "month": "2024-12",
-              "value": 1820,
-              "flags": []
-            },
-            {
-              "month": "2025-01",
-              "value": 1705,
-              "flags": []
-            },
-            {
-              "month": "2025-02",
-              "value": 2228,
-              "flags": []
-            },
-            {
-              "month": "2025-03",
-              "value": 2003,
-              "flags": []
-            },
-            {
-              "month": "2025-04",
-              "value": 1887,
-              "flags": []
-            },
-            {
-              "month": "2025-05",
-              "value": 1936,
-              "flags": []
-            },
-            {
-              "month": "2025-06",
-              "value": 1700,
-              "flags": []
-            },
-            {
-              "month": "2025-07",
-              "value": 3397,
-              "flags": []
-            },
-            {
-              "month": "2025-08",
-              "value": 3137,
-              "flags": []
-            },
-            {
-              "month": "2025-09",
-              "value": 2567,
-              "flags": []
-            },
-            {
-              "month": "2025-10",
-              "value": 2074,
-              "flags": []
-            },
-            {
-              "month": "2025-11",
-              "value": 2276,
-              "flags": []
-            },
-            {
-              "month": "2025-12",
-              "value": 2350,
-              "flags": []
-            },
-            {
-              "month": "2026-01",
-              "value": 2139,
-              "flags": []
-            },
-            {
-              "month": "2026-02",
-              "value": 2002,
-              "flags": []
-            },
-            {
-              "month": "2026-03",
-              "value": 1804,
-              "flags": []
-            },
-            {
-              "month": "2026-04",
-              "value": 924,
-              "flags": []
-            },
-            {
-              "month": "2026-05",
-              "value": 601,
-              "flags": []
-            },
-            {
-              "month": "2026-06",
-              "value": 194,
-              "flags": []
-            },
-            {
-              "month": "2026-07",
-              "value": 95,
-              "flags": []
-            },
-            {
-              "month": "2026-08",
-              "value": 130,
-              "flags": []
-            },
-            {
-              "month": "2026-09",
-              "value": 2197,
-              "flags": []
-            },
-            {
-              "month": "2026-10",
-              "value": 2944,
-              "flags": []
-            }
-          ],
-          "invalidMonths": [],
-          "reason": null,
-          "provenance": {
-            "url": "https://oss.open-digger.cn/github/microsoft/vscode/participants.json",
-            "fetchedAt": "2026-11-29T01:42:28.214Z",
-            "sha256": "711ebb8c44b78a6c45c3ce18da325db9f7b8627ae48b131d319cef42da3709c7",
-            "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:11:02 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:26:16 GMT"
           }
         },
         "contributors": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 44,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 54,
@@ -1382,27 +1187,162 @@
               "month": "2026-10",
               "value": 1,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/microsoft/vscode/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:28.256Z",
-            "sha256": "d87387612bf9a8de592a05c80c311b6493ad6d8e3e361023c5e933648973c7a2",
+            "fetchedAt": "2026-12-08T12:59:42.285Z",
+            "sha256": "6a1884e2473b64e700162a78a17cae174ce664d1be4f335fa47a05548ae39a57",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:11:01 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:26:17 GMT"
+          }
+        },
+        "participants": {
+          "status": "ok",
+          "latestMonth": "2026-11",
+          "points": [
+            {
+              "month": "2024-12",
+              "value": 1820,
+              "flags": []
+            },
+            {
+              "month": "2025-01",
+              "value": 1705,
+              "flags": []
+            },
+            {
+              "month": "2025-02",
+              "value": 2228,
+              "flags": []
+            },
+            {
+              "month": "2025-03",
+              "value": 2003,
+              "flags": []
+            },
+            {
+              "month": "2025-04",
+              "value": 1888,
+              "flags": []
+            },
+            {
+              "month": "2025-05",
+              "value": 1936,
+              "flags": []
+            },
+            {
+              "month": "2025-06",
+              "value": 1700,
+              "flags": []
+            },
+            {
+              "month": "2025-07",
+              "value": 3397,
+              "flags": []
+            },
+            {
+              "month": "2025-08",
+              "value": 3137,
+              "flags": []
+            },
+            {
+              "month": "2025-09",
+              "value": 2567,
+              "flags": []
+            },
+            {
+              "month": "2025-10",
+              "value": 2074,
+              "flags": []
+            },
+            {
+              "month": "2025-11",
+              "value": 2276,
+              "flags": []
+            },
+            {
+              "month": "2025-12",
+              "value": 2350,
+              "flags": []
+            },
+            {
+              "month": "2026-01",
+              "value": 2139,
+              "flags": []
+            },
+            {
+              "month": "2026-02",
+              "value": 2002,
+              "flags": []
+            },
+            {
+              "month": "2026-03",
+              "value": 1804,
+              "flags": []
+            },
+            {
+              "month": "2026-04",
+              "value": 924,
+              "flags": []
+            },
+            {
+              "month": "2026-05",
+              "value": 601,
+              "flags": []
+            },
+            {
+              "month": "2026-06",
+              "value": 194,
+              "flags": []
+            },
+            {
+              "month": "2026-07",
+              "value": 95,
+              "flags": []
+            },
+            {
+              "month": "2026-08",
+              "value": 130,
+              "flags": []
+            },
+            {
+              "month": "2026-09",
+              "value": 2197,
+              "flags": []
+            },
+            {
+              "month": "2026-10",
+              "value": 2960,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1852,
+              "flags": []
+            }
+          ],
+          "invalidMonths": [],
+          "reason": null,
+          "provenance": {
+            "url": "https://oss.open-digger.cn/github/microsoft/vscode/participants.json",
+            "fetchedAt": "2026-12-08T12:59:42.274Z",
+            "sha256": "433aaae60781a34883124803be13d71c102f5334524cf6f2ee099abbce6f4b98",
+            "httpStatus": 200,
+            "lastModified": "Wed, 02 Dec 2026 17:26:16 GMT"
           }
         },
         "stars": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 1220,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 1117,
@@ -1515,7 +1455,12 @@
             },
             {
               "month": "2026-10",
-              "value": 2327,
+              "value": 2329,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 2066,
               "flags": []
             }
           ],
@@ -1523,21 +1468,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/microsoft/vscode/stars.json",
-            "fetchedAt": "2026-11-29T01:42:28.329Z",
-            "sha256": "53d82b0cc6a5169b9e86da4bde2a9c94684d70cb816770231fb05979c5d968c9",
+            "fetchedAt": "2026-12-08T12:59:42.567Z",
+            "sha256": "e1e6de0884e440253cb93273e0387cd16c861be9076e8b193654176197103d4f",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:11:01 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:26:16 GMT"
           }
         },
         "change_requests_accepted": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 591,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 605,
@@ -1650,7 +1590,12 @@
             },
             {
               "month": "2026-10",
-              "value": 2370,
+              "value": 2391,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1337,
               "flags": []
             }
           ],
@@ -1658,10 +1603,10 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/microsoft/vscode/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:28.491Z",
-            "sha256": "cd3cb81b0420e213de1f3eb46b33afcb1cde0fc7d5ec2fa4d90d28aa8a125dd2",
+            "fetchedAt": "2026-12-08T12:59:42.572Z",
+            "sha256": "98340c629d4bc93fb9234e3371db9a1c70454222d6530817569c93611f42a4a1",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:11:01 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:26:16 GMT"
           }
         }
       },
@@ -1673,13 +1618,13 @@
         "key": "github:repo:41881900"
       },
       "key": "github:repo:41881900",
-      "metaUpdatedAt": "2026-11-01T11:37:36.557Z",
+      "metaUpdatedAt": "2026-12-01T17:47:46.757Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/github/microsoft/vscode/meta.json",
-        "fetchedAt": "2026-11-29T01:42:27.821Z",
-        "sha256": "c236714683a48c2829841ba5d0508d9f30f3d9e1437bb107d531cfc33f842bba",
+        "fetchedAt": "2026-12-08T12:59:41.943Z",
+        "sha256": "601924cbc8d4fcf745dacc48d33e40fb19e677f8add09f4a9a379ecd224087b5",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 19:11:01 GMT"
+        "lastModified": "Wed, 02 Dec 2026 17:26:16 GMT"
       },
       "metaStatus": "ok"
     },
@@ -1691,13 +1636,8 @@
       "metrics": {
         "openrank": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 544.28,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 429.36,
@@ -1812,27 +1752,27 @@
               "month": "2026-10",
               "value": 220.41,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 251.12,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/kubernetes/kubernetes/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:28.682Z",
-            "sha256": "fc962d58a33ca0b8306570e14feb899319b734b9ae2f94c4ddf9e9ffe587209e",
+            "fetchedAt": "2026-12-08T12:59:42.655Z",
+            "sha256": "417ac7213ddc8bd7a8c225719dd958eb3ea5ee23bfd32132762d13df61d2be6a",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:55:17 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:12:46 GMT"
           }
         },
         "activity": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 1324.33,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 1022.46,
@@ -1945,7 +1885,12 @@
             },
             {
               "month": "2026-10",
-              "value": 1903.92,
+              "value": 1909.2,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1383.87,
               "flags": []
             }
           ],
@@ -1953,21 +1898,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/kubernetes/kubernetes/activity.json",
-            "fetchedAt": "2026-11-29T01:42:28.737Z",
-            "sha256": "a1e7471530c1a892762db27fcab08895d2167549e8639e06a14886b03542b0c6",
+            "fetchedAt": "2026-12-08T12:59:42.916Z",
+            "sha256": "23dd1a6465c0ddb4395e7d138f613cee88e4bdf400b05d174c516053a4e856fc",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:55:17 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:12:46 GMT"
           }
         },
         "participants": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 502,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 458,
@@ -2080,7 +2020,12 @@
             },
             {
               "month": "2026-10",
-              "value": 652,
+              "value": 654,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 557,
               "flags": []
             }
           ],
@@ -2088,21 +2033,151 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/kubernetes/kubernetes/participants.json",
-            "fetchedAt": "2026-11-29T01:42:28.898Z",
-            "sha256": "f8761ee6a2363a0ee1dd09785cef855f0021fb54c5395cb93c4b4477a8b7e4f0",
+            "fetchedAt": "2026-12-08T12:59:42.924Z",
+            "sha256": "72acded62b8c999a1c3040482866a80ee6d17bbe0966ac03e6574940c605767a",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:55:17 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:12:47 GMT"
+          }
+        },
+        "stars": {
+          "status": "ok",
+          "latestMonth": "2026-11",
+          "points": [
+            {
+              "month": "2024-12",
+              "value": 735,
+              "flags": []
+            },
+            {
+              "month": "2025-01",
+              "value": 835,
+              "flags": []
+            },
+            {
+              "month": "2025-02",
+              "value": 729,
+              "flags": []
+            },
+            {
+              "month": "2025-03",
+              "value": 793,
+              "flags": []
+            },
+            {
+              "month": "2025-04",
+              "value": 727,
+              "flags": []
+            },
+            {
+              "month": "2025-05",
+              "value": 649,
+              "flags": []
+            },
+            {
+              "month": "2025-06",
+              "value": 442,
+              "flags": []
+            },
+            {
+              "month": "2025-07",
+              "value": 422,
+              "flags": []
+            },
+            {
+              "month": "2025-08",
+              "value": 399,
+              "flags": []
+            },
+            {
+              "month": "2025-09",
+              "value": 368,
+              "flags": []
+            },
+            {
+              "month": "2025-10",
+              "value": 217,
+              "flags": []
+            },
+            {
+              "month": "2025-11",
+              "value": 284,
+              "flags": []
+            },
+            {
+              "month": "2025-12",
+              "value": 318,
+              "flags": []
+            },
+            {
+              "month": "2026-01",
+              "value": 273,
+              "flags": []
+            },
+            {
+              "month": "2026-02",
+              "value": 201,
+              "flags": []
+            },
+            {
+              "month": "2026-03",
+              "value": 177,
+              "flags": []
+            },
+            {
+              "month": "2026-04",
+              "value": 126,
+              "flags": []
+            },
+            {
+              "month": "2026-05",
+              "value": 71,
+              "flags": []
+            },
+            {
+              "month": "2026-06",
+              "value": 57,
+              "flags": []
+            },
+            {
+              "month": "2026-07",
+              "value": 18,
+              "flags": []
+            },
+            {
+              "month": "2026-08",
+              "value": 11,
+              "flags": []
+            },
+            {
+              "month": "2026-09",
+              "value": 2084,
+              "flags": []
+            },
+            {
+              "month": "2026-10",
+              "value": 1464,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1469,
+              "flags": []
+            }
+          ],
+          "invalidMonths": [],
+          "reason": null,
+          "provenance": {
+            "url": "https://oss.open-digger.cn/github/kubernetes/kubernetes/stars.json",
+            "fetchedAt": "2026-12-08T12:59:43.016Z",
+            "sha256": "e423896e7b5008393b693c4910ed113f49c1b1a7f5b372850af60b1f85cc762d",
+            "httpStatus": 200,
+            "lastModified": "Wed, 02 Dec 2026 17:12:47 GMT"
           }
         },
         "contributors": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 87,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 72,
@@ -2217,162 +2292,27 @@
               "month": "2026-10",
               "value": 1,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/kubernetes/kubernetes/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:29.025Z",
-            "sha256": "f08db68aaeb5624cf1fd5cdb5920b93dc0fa5c60afa45d163b6eef152cf284d0",
+            "fetchedAt": "2026-12-08T12:59:43.010Z",
+            "sha256": "d95e96cde914845bae229a48f8e57097c9104c1037cf7d0c6f532f2e7a86967f",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:55:17 GMT"
-          }
-        },
-        "stars": {
-          "status": "ok",
-          "latestMonth": "2026-10",
-          "points": [
-            {
-              "month": "2024-11",
-              "value": 739,
-              "flags": []
-            },
-            {
-              "month": "2024-12",
-              "value": 735,
-              "flags": []
-            },
-            {
-              "month": "2025-01",
-              "value": 835,
-              "flags": []
-            },
-            {
-              "month": "2025-02",
-              "value": 729,
-              "flags": []
-            },
-            {
-              "month": "2025-03",
-              "value": 793,
-              "flags": []
-            },
-            {
-              "month": "2025-04",
-              "value": 727,
-              "flags": []
-            },
-            {
-              "month": "2025-05",
-              "value": 649,
-              "flags": []
-            },
-            {
-              "month": "2025-06",
-              "value": 442,
-              "flags": []
-            },
-            {
-              "month": "2025-07",
-              "value": 422,
-              "flags": []
-            },
-            {
-              "month": "2025-08",
-              "value": 399,
-              "flags": []
-            },
-            {
-              "month": "2025-09",
-              "value": 368,
-              "flags": []
-            },
-            {
-              "month": "2025-10",
-              "value": 217,
-              "flags": []
-            },
-            {
-              "month": "2025-11",
-              "value": 284,
-              "flags": []
-            },
-            {
-              "month": "2025-12",
-              "value": 318,
-              "flags": []
-            },
-            {
-              "month": "2026-01",
-              "value": 273,
-              "flags": []
-            },
-            {
-              "month": "2026-02",
-              "value": 201,
-              "flags": []
-            },
-            {
-              "month": "2026-03",
-              "value": 177,
-              "flags": []
-            },
-            {
-              "month": "2026-04",
-              "value": 126,
-              "flags": []
-            },
-            {
-              "month": "2026-05",
-              "value": 71,
-              "flags": []
-            },
-            {
-              "month": "2026-06",
-              "value": 57,
-              "flags": []
-            },
-            {
-              "month": "2026-07",
-              "value": 18,
-              "flags": []
-            },
-            {
-              "month": "2026-08",
-              "value": 11,
-              "flags": []
-            },
-            {
-              "month": "2026-09",
-              "value": 2084,
-              "flags": []
-            },
-            {
-              "month": "2026-10",
-              "value": 1461,
-              "flags": []
-            }
-          ],
-          "invalidMonths": [],
-          "reason": null,
-          "provenance": {
-            "url": "https://oss.open-digger.cn/github/kubernetes/kubernetes/stars.json",
-            "fetchedAt": "2026-11-29T01:42:29.093Z",
-            "sha256": "fc4a204cc78380748e6cbdaeffe58f533c0cb2ab79ab5f906599dfe6d4f6cf67",
-            "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:55:17 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:12:46 GMT"
           }
         },
         "change_requests_accepted": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 206,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 137,
@@ -2485,7 +2425,12 @@
             },
             {
               "month": "2026-10",
-              "value": 532,
+              "value": 536,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 272,
               "flags": []
             }
           ],
@@ -2493,10 +2438,10 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/kubernetes/kubernetes/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:29.143Z",
-            "sha256": "7b2ad7a71bd20f8828503da068b2dc0d3d4dc25b65a75cdf68465c12ad30e27c",
+            "fetchedAt": "2026-12-08T12:59:43.271Z",
+            "sha256": "9d577cb67ed1311f9f1a13fbfabe4276b42f49899554b9482692da4e388da041",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:55:17 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:12:46 GMT"
           }
         }
       },
@@ -2508,13 +2453,13 @@
         "key": "github:repo:20580498"
       },
       "key": "github:repo:20580498",
-      "metaUpdatedAt": "2026-11-01T10:50:07.006Z",
+      "metaUpdatedAt": "2026-12-01T16:47:01.596Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/github/kubernetes/kubernetes/meta.json",
-        "fetchedAt": "2026-11-29T01:42:28.628Z",
-        "sha256": "5d2e79e4b53378df3e87f2ef0768b4005dd298dd3189afd501680ca342eb81c3",
+        "fetchedAt": "2026-12-08T12:59:42.649Z",
+        "sha256": "9f14690ee0e2267b7cf3b4898d3fb61b00d00468f7ad81282e61621166f21574",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 18:55:17 GMT"
+        "lastModified": "Wed, 02 Dec 2026 17:12:46 GMT"
       },
       "metaStatus": "ok"
     },
@@ -2524,15 +2469,145 @@
       "category": "数据基础设施",
       "name": "apache/spark",
       "metrics": {
-        "openrank": {
+        "activity": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
             {
-              "month": "2024-11",
-              "value": 214.39,
+              "month": "2024-12",
+              "value": 497.7,
               "flags": []
             },
+            {
+              "month": "2025-01",
+              "value": 538.26,
+              "flags": []
+            },
+            {
+              "month": "2025-02",
+              "value": 454.24,
+              "flags": []
+            },
+            {
+              "month": "2025-03",
+              "value": 502.52,
+              "flags": []
+            },
+            {
+              "month": "2025-04",
+              "value": 431.9,
+              "flags": []
+            },
+            {
+              "month": "2025-05",
+              "value": 415.09,
+              "flags": []
+            },
+            {
+              "month": "2025-06",
+              "value": 350.85,
+              "flags": []
+            },
+            {
+              "month": "2025-07",
+              "value": 444.76,
+              "flags": []
+            },
+            {
+              "month": "2025-08",
+              "value": 393.81,
+              "flags": []
+            },
+            {
+              "month": "2025-09",
+              "value": 368.48,
+              "flags": []
+            },
+            {
+              "month": "2025-10",
+              "value": 255.63,
+              "flags": []
+            },
+            {
+              "month": "2025-11",
+              "value": 322.38,
+              "flags": []
+            },
+            {
+              "month": "2025-12",
+              "value": 315.19,
+              "flags": []
+            },
+            {
+              "month": "2026-01",
+              "value": 259.63,
+              "flags": []
+            },
+            {
+              "month": "2026-02",
+              "value": 244.66,
+              "flags": []
+            },
+            {
+              "month": "2026-03",
+              "value": 204.18,
+              "flags": []
+            },
+            {
+              "month": "2026-04",
+              "value": 190.11,
+              "flags": []
+            },
+            {
+              "month": "2026-05",
+              "value": 122.59,
+              "flags": []
+            },
+            {
+              "month": "2026-06",
+              "value": 54.8,
+              "flags": []
+            },
+            {
+              "month": "2026-07",
+              "value": 36.11,
+              "flags": []
+            },
+            {
+              "month": "2026-08",
+              "value": 86.9,
+              "flags": []
+            },
+            {
+              "month": "2026-09",
+              "value": 772.85,
+              "flags": []
+            },
+            {
+              "month": "2026-10",
+              "value": 1093.56,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 903.85,
+              "flags": []
+            }
+          ],
+          "invalidMonths": [],
+          "reason": null,
+          "provenance": {
+            "url": "https://oss.open-digger.cn/github/apache/spark/activity.json",
+            "fetchedAt": "2026-12-08T12:59:43.392Z",
+            "sha256": "c91d7a35b59e07ab21505144b37cf0d32d47e5368be8bfb45a0d8b24c54b5113",
+            "httpStatus": 200,
+            "lastModified": "Wed, 02 Dec 2026 16:02:04 GMT"
+          }
+        },
+        "openrank": {
+          "status": "ok",
+          "latestMonth": "2026-11",
+          "points": [
             {
               "month": "2024-12",
               "value": 221.55,
@@ -2647,162 +2722,27 @@
               "month": "2026-10",
               "value": 159.56,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 182.14,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/apache/spark/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:29.448Z",
-            "sha256": "fcede4bafb253ebb6d84d15cdfab588cf26efd59fe20b1106952f5c5fd44288b",
+            "fetchedAt": "2026-12-08T12:59:43.381Z",
+            "sha256": "b048513d6c1cd012ef18b4a2cbfe1afe482cf1b3ac76521b767a580c94743358",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:27:58 GMT"
-          }
-        },
-        "activity": {
-          "status": "ok",
-          "latestMonth": "2026-10",
-          "points": [
-            {
-              "month": "2024-11",
-              "value": 452.15,
-              "flags": []
-            },
-            {
-              "month": "2024-12",
-              "value": 497.7,
-              "flags": []
-            },
-            {
-              "month": "2025-01",
-              "value": 538.26,
-              "flags": []
-            },
-            {
-              "month": "2025-02",
-              "value": 454.24,
-              "flags": []
-            },
-            {
-              "month": "2025-03",
-              "value": 502.52,
-              "flags": []
-            },
-            {
-              "month": "2025-04",
-              "value": 431.9,
-              "flags": []
-            },
-            {
-              "month": "2025-05",
-              "value": 415.09,
-              "flags": []
-            },
-            {
-              "month": "2025-06",
-              "value": 350.85,
-              "flags": []
-            },
-            {
-              "month": "2025-07",
-              "value": 444.76,
-              "flags": []
-            },
-            {
-              "month": "2025-08",
-              "value": 393.81,
-              "flags": []
-            },
-            {
-              "month": "2025-09",
-              "value": 368.48,
-              "flags": []
-            },
-            {
-              "month": "2025-10",
-              "value": 255.63,
-              "flags": []
-            },
-            {
-              "month": "2025-11",
-              "value": 322.38,
-              "flags": []
-            },
-            {
-              "month": "2025-12",
-              "value": 315.19,
-              "flags": []
-            },
-            {
-              "month": "2026-01",
-              "value": 259.63,
-              "flags": []
-            },
-            {
-              "month": "2026-02",
-              "value": 244.66,
-              "flags": []
-            },
-            {
-              "month": "2026-03",
-              "value": 204.18,
-              "flags": []
-            },
-            {
-              "month": "2026-04",
-              "value": 190.11,
-              "flags": []
-            },
-            {
-              "month": "2026-05",
-              "value": 122.59,
-              "flags": []
-            },
-            {
-              "month": "2026-06",
-              "value": 54.8,
-              "flags": []
-            },
-            {
-              "month": "2026-07",
-              "value": 36.11,
-              "flags": []
-            },
-            {
-              "month": "2026-08",
-              "value": 86.9,
-              "flags": []
-            },
-            {
-              "month": "2026-09",
-              "value": 772.85,
-              "flags": []
-            },
-            {
-              "month": "2026-10",
-              "value": 1089.81,
-              "flags": []
-            }
-          ],
-          "invalidMonths": [],
-          "reason": null,
-          "provenance": {
-            "url": "https://oss.open-digger.cn/github/apache/spark/activity.json",
-            "fetchedAt": "2026-11-29T01:42:29.522Z",
-            "sha256": "77dde23fd0f3b5fa7e1e0ba9c5864e213acbb3105915ec0c0b3fee27dea902f3",
-            "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:27:58 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:02:03 GMT"
           }
         },
         "participants": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 126,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 157,
@@ -2905,7 +2845,7 @@
             },
             {
               "month": "2026-08",
-              "value": 48,
+              "value": 49,
               "flags": []
             },
             {
@@ -2917,16 +2857,21 @@
               "month": "2026-10",
               "value": 280,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 234,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/apache/spark/participants.json",
-            "fetchedAt": "2026-11-29T01:42:29.565Z",
-            "sha256": "d5a4dc94d43d93fae205b74169fba7aaa953df10f1c1225803241c57cf42d752",
+            "fetchedAt": "2026-12-08T12:59:43.618Z",
+            "sha256": "c79e2d3802b972e8a5531f1c78e0a3c216dfe6453c4afcbe0614204dad3e08e9",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:27:58 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:02:04 GMT"
           }
         },
         "contributors": {
@@ -2948,21 +2893,41 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/apache/spark/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:29.697Z",
+            "fetchedAt": "2026-12-08T12:59:43.662Z",
             "sha256": "a064b41ed06a8d47c461b8a7c7c200ffc30cbf83b90de0be20f0c82c3b8b9fa1",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:27:58 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:02:07 GMT"
           }
         },
-        "stars": {
+        "change_requests_accepted": {
           "status": "ok",
           "latestMonth": "2026-10",
           "points": [
             {
-              "month": "2024-11",
-              "value": 419,
+              "month": "2025-03",
+              "value": 1,
               "flags": []
             },
+            {
+              "month": "2026-10",
+              "value": 1,
+              "flags": []
+            }
+          ],
+          "invalidMonths": [],
+          "reason": null,
+          "provenance": {
+            "url": "https://oss.open-digger.cn/github/apache/spark/change_requests_accepted.json",
+            "fetchedAt": "2026-12-08T12:59:43.766Z",
+            "sha256": "a064b41ed06a8d47c461b8a7c7c200ffc30cbf83b90de0be20f0c82c3b8b9fa1",
+            "httpStatus": 200,
+            "lastModified": "Wed, 02 Dec 2026 16:02:04 GMT"
+          }
+        },
+        "stars": {
+          "status": "ok",
+          "latestMonth": "2026-11",
+          "points": [
             {
               "month": "2024-12",
               "value": 235,
@@ -3077,41 +3042,21 @@
               "month": "2026-10",
               "value": 340,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 231,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/apache/spark/stars.json",
-            "fetchedAt": "2026-11-29T01:42:29.873Z",
-            "sha256": "ebb5bca0c4c5e3bc7875ed7e4173fb3566fd1fb896a6790db9e270ae0770dd5a",
+            "fetchedAt": "2026-12-08T12:59:43.756Z",
+            "sha256": "17b9e8cf08dde46a11ee25632d16d56592ade80a57498ba7dc6ba262628c0d57",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:27:58 GMT"
-          }
-        },
-        "change_requests_accepted": {
-          "status": "ok",
-          "latestMonth": "2026-10",
-          "points": [
-            {
-              "month": "2025-03",
-              "value": 1,
-              "flags": []
-            },
-            {
-              "month": "2026-10",
-              "value": 1,
-              "flags": []
-            }
-          ],
-          "invalidMonths": [],
-          "reason": null,
-          "provenance": {
-            "url": "https://oss.open-digger.cn/github/apache/spark/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:29.950Z",
-            "sha256": "a064b41ed06a8d47c461b8a7c7c200ffc30cbf83b90de0be20f0c82c3b8b9fa1",
-            "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:27:59 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:02:04 GMT"
           }
         }
       },
@@ -3123,13 +3068,13 @@
         "key": "github:repo:17165658"
       },
       "key": "github:repo:17165658",
-      "metaUpdatedAt": "2026-11-01T10:41:36.832Z",
+      "metaUpdatedAt": "2026-12-01T16:36:55.135Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/github/apache/spark/meta.json",
-        "fetchedAt": "2026-11-29T01:42:29.304Z",
-        "sha256": "59c1f41f1b1735f76162d014ee75edbeeab117eea6cbba1fa5964775c232d7ac",
+        "fetchedAt": "2026-12-08T12:59:43.323Z",
+        "sha256": "cdc4e043ecbf97891093a2b63e9b49b640c7902af7a57baabeee3b3264000b32",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 17:27:59 GMT"
+        "lastModified": "Wed, 02 Dec 2026 16:02:04 GMT"
       },
       "metaStatus": "ok"
     },
@@ -3141,13 +3086,8 @@
       "metrics": {
         "openrank": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 139.44,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 145.93,
@@ -3262,27 +3202,27 @@
               "month": "2026-10",
               "value": 100.43,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 115.21,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/apache/superset/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:30.090Z",
-            "sha256": "7609d649d6768c2eac6bb23ecafb00839efb47169f9a54b4ec66db42b3314573",
+            "fetchedAt": "2026-12-08T12:59:44.002Z",
+            "sha256": "10ca797f9dc5111885701da3ec84467c0e9c9c70df14873b87416ed4203fd46b",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:27:59 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:02:05 GMT"
           }
         },
         "activity": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 469.41,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 514.74,
@@ -3395,7 +3335,12 @@
             },
             {
               "month": "2026-10",
-              "value": 943.8,
+              "value": 944.79,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 637.73,
               "flags": []
             }
           ],
@@ -3403,21 +3348,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/apache/superset/activity.json",
-            "fetchedAt": "2026-11-29T01:42:30.274Z",
-            "sha256": "1182e0e83c4299dfbdeeef0caf1d6e8b2f1ba99a5d1b63d8a4a576641674eaa8",
+            "fetchedAt": "2026-12-08T12:59:44.109Z",
+            "sha256": "25a70cbc98a3de8b3be06242305862b1b9871fe176eeb959fb804f183a4d1bae",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:27:59 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:02:04 GMT"
           }
         },
         "participants": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 264,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 262,
@@ -3530,7 +3470,12 @@
             },
             {
               "month": "2026-10",
-              "value": 251,
+              "value": 252,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 225,
               "flags": []
             }
           ],
@@ -3538,21 +3483,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/apache/superset/participants.json",
-            "fetchedAt": "2026-11-29T01:42:30.345Z",
-            "sha256": "39689ae6701837e411fc510d9fdaedaa8fa725ae919a1dc1dd0b05ce86e7ca7f",
+            "fetchedAt": "2026-12-08T12:59:44.140Z",
+            "sha256": "913d7ab4bdff478e41f9eb193465cdf166e0e67e82e3d2262e92f7cb80471e9a",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:27:59 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:02:04 GMT"
           }
         },
         "contributors": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 36,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 33,
@@ -3667,27 +3607,27 @@
               "month": "2026-10",
               "value": 1,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/apache/superset/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:30.367Z",
-            "sha256": "557e4ddefe9486fdeb306cf346e9d2e938542c6930258ac23837ec1f9f447444",
+            "fetchedAt": "2026-12-08T12:59:44.311Z",
+            "sha256": "93f939fc49839142d5cbf4e05fe78e495426cd126852be5e4b7f19f9bd2f3b1b",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:27:59 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:02:05 GMT"
           }
         },
         "stars": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 528,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 592,
@@ -3800,7 +3740,12 @@
             },
             {
               "month": "2026-10",
-              "value": 461,
+              "value": 462,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 292,
               "flags": []
             }
           ],
@@ -3808,21 +3753,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/apache/superset/stars.json",
-            "fetchedAt": "2026-11-29T01:42:30.508Z",
-            "sha256": "b47e307576af5ddd20def379a7857a0eef2be14d913eca5dbc3141ab25c660ac",
+            "fetchedAt": "2026-12-08T12:59:44.346Z",
+            "sha256": "79806d798e93fa18f60bcc484823722a4d4e4542a844c85043caf0d760cb6720",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:27:59 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:02:04 GMT"
           }
         },
         "change_requests_accepted": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 177,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 132,
@@ -3935,7 +3875,12 @@
             },
             {
               "month": "2026-10",
-              "value": 740,
+              "value": 744,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 328,
               "flags": []
             }
           ],
@@ -3943,10 +3888,10 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/apache/superset/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:30.701Z",
-            "sha256": "ba5098746d9e0522d95007599d795b9fe75652420a8f3ad7edf75c744a2e85bf",
+            "fetchedAt": "2026-12-08T12:59:44.491Z",
+            "sha256": "4da7e9beec7dd5d3731e7d113fbf03909d1fd6887d7ecc3fbd82bf38de449f4a",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 17:27:59 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:02:04 GMT"
           }
         }
       },
@@ -3958,13 +3903,13 @@
         "key": "github:repo:39464018"
       },
       "key": "github:repo:39464018",
-      "metaUpdatedAt": "2026-11-01T11:30:00.184Z",
+      "metaUpdatedAt": "2026-12-01T17:39:09.339Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/github/apache/superset/meta.json",
-        "fetchedAt": "2026-11-29T01:42:29.970Z",
-        "sha256": "2f0691860637fc1f91c4148817066b72ab77d04b3c71200055f843a09e93771b",
+        "fetchedAt": "2026-12-08T12:59:43.974Z",
+        "sha256": "a5cdd2517ca3d476d6e50f506f1b326ec92138ad4a9c00b7fe8f2de0ac2f9f8f",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 17:27:59 GMT"
+        "lastModified": "Wed, 02 Dec 2026 16:02:04 GMT"
       },
       "metaStatus": "ok"
     },
@@ -3976,13 +3921,8 @@
       "metrics": {
         "openrank": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 129.84,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 127.8,
@@ -4097,27 +4037,27 @@
               "month": "2026-10",
               "value": 112.93,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 120.18,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/duckdb/duckdb/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:30.773Z",
-            "sha256": "f5c4c6cd8b521508c71d9607f41f73d93b3f959e3d6478e773f4be4e305710ba",
+            "fetchedAt": "2026-12-08T12:59:44.664Z",
+            "sha256": "719431d19ee70fb37a0aa87c64c7fa4833958e813eb16aa4090caf6738932f90",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:11:45 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:37:14 GMT"
           }
         },
         "activity": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 409.43,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 394.62,
@@ -4230,7 +4170,12 @@
             },
             {
               "month": "2026-10",
-              "value": 1201.38,
+              "value": 1206.59,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 781.87,
               "flags": []
             }
           ],
@@ -4238,21 +4183,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/duckdb/duckdb/activity.json",
-            "fetchedAt": "2026-11-29T01:42:30.909Z",
-            "sha256": "9101265fb16b05c4a94c23a9c0130b8f1a813b7af70d0a732af938bfb39cbd4c",
+            "fetchedAt": "2026-12-08T12:59:44.709Z",
+            "sha256": "fb1f3eeed663fc8a81a816dc086f825e06e0e1676bba81cbedc6d0c0593b1fbd",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:11:45 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:37:14 GMT"
           }
         },
         "participants": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 188,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 161,
@@ -4365,7 +4305,12 @@
             },
             {
               "month": "2026-10",
-              "value": 434,
+              "value": 437,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 312,
               "flags": []
             }
           ],
@@ -4373,21 +4318,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/duckdb/duckdb/participants.json",
-            "fetchedAt": "2026-11-29T01:42:31.130Z",
-            "sha256": "30e4abf8148d422b1eab583257343fe0bfd6138ec189df2b3964caa2f8aa6b0c",
+            "fetchedAt": "2026-12-08T12:59:44.844Z",
+            "sha256": "1399ab66e1221537398e3ac550f56fbc68f22fdbe45977ce46f820455e18cf33",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:11:45 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:37:18 GMT"
           }
         },
         "contributors": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 36,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 33,
@@ -4502,27 +4442,27 @@
               "month": "2026-10",
               "value": 1,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/duckdb/duckdb/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:31.149Z",
-            "sha256": "a56edf1be01c89b4785b693fa518367055f7b821f6c8f0fab45858aeea46368a",
+            "fetchedAt": "2026-12-08T12:59:44.864Z",
+            "sha256": "9f6c562d7ad3ad1e570a7cb78861da3e37fda53e96c95d78f009328d3743d035",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:11:45 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:37:14 GMT"
           }
         },
         "stars": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 762,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 695,
@@ -4635,7 +4575,12 @@
             },
             {
               "month": "2026-10",
-              "value": 979,
+              "value": 983,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 568,
               "flags": []
             }
           ],
@@ -4643,21 +4588,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/duckdb/duckdb/stars.json",
-            "fetchedAt": "2026-11-29T01:42:31.193Z",
-            "sha256": "76d6678bc6b1f96b5af581604efc2a674c4bb5e4878f4fc402d408a5e20f5450",
+            "fetchedAt": "2026-12-08T12:59:45.015Z",
+            "sha256": "c45e02f2fb99aba895361463ad4682f5c82b85eb1e07355147a1fa95a5893f82",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:11:45 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:37:15 GMT"
           }
         },
         "change_requests_accepted": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 139,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 189,
@@ -4770,7 +4710,12 @@
             },
             {
               "month": "2026-10",
-              "value": 828,
+              "value": 835,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 477,
               "flags": []
             }
           ],
@@ -4778,10 +4723,10 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/duckdb/duckdb/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:31.306Z",
-            "sha256": "8b440c6e4af3c53ba3ac37acba9a48a94e4e6121f49155cd40b9a046c6c7ec92",
+            "fetchedAt": "2026-12-08T12:59:45.081Z",
+            "sha256": "3c3c4a8d0fbfef2c63df4914cb4762723ddaa54ed5add34d83f85d76486f7b8d",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:11:45 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:37:14 GMT"
           }
         }
       },
@@ -4793,13 +4738,13 @@
         "key": "github:repo:138754790"
       },
       "key": "github:repo:138754790",
-      "metaUpdatedAt": "2026-11-01T13:13:58.331Z",
+      "metaUpdatedAt": "2026-12-01T19:46:55.404Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/github/duckdb/duckdb/meta.json",
-        "fetchedAt": "2026-11-29T01:42:30.761Z",
-        "sha256": "8d0e85c43d6d9dcb36bee7e5efc753b8037929f402b853239d13c75b23f85070",
+        "fetchedAt": "2026-12-08T12:59:44.500Z",
+        "sha256": "996f703767e53c93c07900303c28e528f6fd670dfc3b79c421ef53cab616cef2",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 18:11:45 GMT"
+        "lastModified": "Wed, 02 Dec 2026 16:37:14 GMT"
       },
       "metaStatus": "ok"
     },
@@ -4811,13 +4756,8 @@
       "metrics": {
         "openrank": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 351.57,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 343.06,
@@ -4932,27 +4872,27 @@
               "month": "2026-10",
               "value": 305.14,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 357.74,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/ClickHouse/ClickHouse/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:31.560Z",
-            "sha256": "924743c8c770f27d4dad5b18162619f8b56e7c469525d94275e95656204d57e9",
+            "fetchedAt": "2026-12-08T12:59:45.286Z",
+            "sha256": "4b099f404bd96f29c4efac27db8d4c34113f4f8d202252ff3adc4986aaec8569",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 16:10:45 GMT"
+            "lastModified": "Wed, 02 Dec 2026 15:03:08 GMT"
           }
         },
         "activity": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 1068.97,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 1040.53,
@@ -5065,7 +5005,12 @@
             },
             {
               "month": "2026-10",
-              "value": 2265.22,
+              "value": 2271.37,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 2048.52,
               "flags": []
             }
           ],
@@ -5073,21 +5018,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/ClickHouse/ClickHouse/activity.json",
-            "fetchedAt": "2026-11-29T01:42:31.595Z",
-            "sha256": "effc7daf39ffadee0bc97091048a9f561f89a912ed41d688a5ae5e51edc8471e",
+            "fetchedAt": "2026-12-08T12:59:45.359Z",
+            "sha256": "e7eace9e670b041a3e4b6d76abb69855a117c7a7aba2a7d173180b271c6fbbe2",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 16:10:45 GMT"
+            "lastModified": "Wed, 02 Dec 2026 15:03:08 GMT"
           }
         },
         "participants": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 390,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 344,
@@ -5180,17 +5120,17 @@
             },
             {
               "month": "2026-06",
-              "value": 98,
+              "value": 99,
               "flags": []
             },
             {
               "month": "2026-07",
-              "value": 88,
+              "value": 90,
               "flags": []
             },
             {
               "month": "2026-08",
-              "value": 105,
+              "value": 108,
               "flags": []
             },
             {
@@ -5202,27 +5142,27 @@
               "month": "2026-10",
               "value": 567,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 531,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/ClickHouse/ClickHouse/participants.json",
-            "fetchedAt": "2026-11-29T01:42:31.711Z",
-            "sha256": "9c78f4dcf113cef659014e2350bf4870665466d047827e2a2c8effd45c5a7235",
+            "fetchedAt": "2026-12-08T12:59:45.436Z",
+            "sha256": "b0ee1df183e81ddf1244cae1c33ddef17c743353ae8b8081478ec0cc0a77dc09",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 16:10:45 GMT"
+            "lastModified": "Wed, 02 Dec 2026 15:03:08 GMT"
           }
         },
         "contributors": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 86,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 95,
@@ -5337,27 +5277,27 @@
               "month": "2026-10",
               "value": 1,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/ClickHouse/ClickHouse/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:31.940Z",
-            "sha256": "27ba6239a73971f0cc961df4ac7dd706706f889e9860466398ee2acea277b108",
+            "fetchedAt": "2026-12-08T12:59:45.553Z",
+            "sha256": "12e1557683f3985691c4cda404a071212b23b73fc8c8c85360bf3d092a9d4527",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 16:10:45 GMT"
+            "lastModified": "Wed, 02 Dec 2026 15:03:08 GMT"
           }
         },
         "stars": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 462,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 451,
@@ -5470,7 +5410,12 @@
             },
             {
               "month": "2026-10",
-              "value": 600,
+              "value": 601,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 427,
               "flags": []
             }
           ],
@@ -5478,21 +5423,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/ClickHouse/ClickHouse/stars.json",
-            "fetchedAt": "2026-11-29T01:42:31.966Z",
-            "sha256": "1eb1f8c03151d5152e2eebd7638d925f08b1be5820d39c5201ceec66609feaaa",
+            "fetchedAt": "2026-12-08T12:59:45.653Z",
+            "sha256": "0c3d2c82d3bb8b83f187f019a06e48c9aee9fc40cd997c104fc8ad2535ea34dd",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 16:10:45 GMT"
+            "lastModified": "Wed, 02 Dec 2026 15:03:08 GMT"
           }
         },
         "change_requests_accepted": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 741,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 866,
@@ -5605,7 +5545,12 @@
             },
             {
               "month": "2026-10",
-              "value": 3264,
+              "value": 3280,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 2716,
               "flags": []
             }
           ],
@@ -5613,10 +5558,10 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/ClickHouse/ClickHouse/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:32.010Z",
-            "sha256": "01bf8320bec8dd5febeb54f739674b03dcfd71c687e784246796743d0746d031",
+            "fetchedAt": "2026-12-08T12:59:45.737Z",
+            "sha256": "42b24c6f2ac994e57dbdd21313627c076c041c49f7087af29be75df886e3e482",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 16:10:45 GMT"
+            "lastModified": "Wed, 02 Dec 2026 15:03:08 GMT"
           }
         }
       },
@@ -5628,13 +5573,13 @@
         "key": "github:repo:60246359"
       },
       "key": "github:repo:60246359",
-      "metaUpdatedAt": "2026-11-01T12:10:14.152Z",
+      "metaUpdatedAt": "2026-12-01T18:27:33.541Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/github/ClickHouse/ClickHouse/meta.json",
-        "fetchedAt": "2026-11-29T01:42:31.550Z",
-        "sha256": "c1bdd3d14f6bc98ea3325ed6587311f59b7850dd8144d274e28ed56a6d693611",
+        "fetchedAt": "2026-12-08T12:59:45.218Z",
+        "sha256": "d1bc1f4a6cf1e4e72fefe0652f7a0c281089394edc8d800b8e7d6e108d429a47",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 16:10:46 GMT"
+        "lastModified": "Wed, 02 Dec 2026 15:03:08 GMT"
       },
       "metaStatus": "ok"
     },
@@ -5646,13 +5591,8 @@
       "metrics": {
         "openrank": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 1207.94,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 1167.25,
@@ -5767,27 +5707,27 @@
               "month": "2026-10",
               "value": 635.87,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 711.6,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/pytorch/pytorch/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:32.349Z",
-            "sha256": "95f1f90efe81dc4573c39866c8824b998a628624e7e276508acc5052fdf23bf3",
+            "fetchedAt": "2026-12-08T12:59:45.910Z",
+            "sha256": "2d167eb35ff3a991b052ba0136e40cefbe4f46d5e2d105022b8a36d9d0cda880",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:40:23 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:50:04 GMT"
           }
         },
         "activity": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 2563.52,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 2304.36,
@@ -5900,7 +5840,12 @@
             },
             {
               "month": "2026-10",
-              "value": 3757.01,
+              "value": 3763.06,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 3016.06,
               "flags": []
             }
           ],
@@ -5908,21 +5853,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/pytorch/pytorch/activity.json",
-            "fetchedAt": "2026-11-29T01:42:32.372Z",
-            "sha256": "406a2b7c414d05276e8abe318da80df9a69c00ace493998dc153add3bb1fb53b",
+            "fetchedAt": "2026-12-08T12:59:46.029Z",
+            "sha256": "d194aa408ccb1c1fef74f407e9e81f1ed147c4db2f291fd423f2b6ebe2312e73",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:40:23 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:50:04 GMT"
           }
         },
         "participants": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 1025,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 908,
@@ -6015,7 +5955,7 @@
             },
             {
               "month": "2026-06",
-              "value": 252,
+              "value": 253,
               "flags": []
             },
             {
@@ -6035,7 +5975,12 @@
             },
             {
               "month": "2026-10",
-              "value": 1213,
+              "value": 1215,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1087,
               "flags": []
             }
           ],
@@ -6043,21 +5988,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/pytorch/pytorch/participants.json",
-            "fetchedAt": "2026-11-29T01:42:32.425Z",
-            "sha256": "28cc06ac98dcc2fd5140f80f0588e6f7ef9c9d665f5329616fdf5ff920509551",
+            "fetchedAt": "2026-12-08T12:59:46.113Z",
+            "sha256": "7929228cdf255eabc3c630209bff033eb5cd2339515ca65480f51d9e815217f1",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:40:23 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:50:04 GMT"
           }
         },
         "contributors": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 4,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 8,
@@ -6162,27 +6102,27 @@
               "month": "2026-10",
               "value": 1,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/pytorch/pytorch/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:32.513Z",
-            "sha256": "90b2742047d9ff9c998fc8aaf9bc1a3de509dacb3e05deb02e7e67fb45cf6493",
+            "fetchedAt": "2026-12-08T12:59:46.170Z",
+            "sha256": "57503fa890570ffc814411f3f26770374c362144f14dc19879b01ceddd92a3e4",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:40:23 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:50:03 GMT"
           }
         },
         "stars": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 1152,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 904,
@@ -6295,7 +6235,12 @@
             },
             {
               "month": "2026-10",
-              "value": 2141,
+              "value": 2148,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1204,
               "flags": []
             }
           ],
@@ -6303,21 +6248,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/pytorch/pytorch/stars.json",
-            "fetchedAt": "2026-11-29T01:42:32.756Z",
-            "sha256": "fe7f383e00bfcd1b1164e2c041457f56759c74a49bf4b854329470a3a4c97d5c",
+            "fetchedAt": "2026-12-08T12:59:46.296Z",
+            "sha256": "1fba080208642f9e3fe830dba2ddc74bb142a1e7ed449dac736018776b5d8245",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:40:23 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:50:04 GMT"
           }
         },
         "change_requests_accepted": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 5,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 22,
@@ -6422,16 +6362,21 @@
               "month": "2026-10",
               "value": 56,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 3,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/pytorch/pytorch/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:32.788Z",
-            "sha256": "2287d86f29f788bb2a554514c21131b70a741928166252ec00a274d1976e3e9f",
+            "fetchedAt": "2026-12-08T12:59:46.388Z",
+            "sha256": "664eac8a7f3b20b336626163f03d74d34af8380fc3fae3c618d2dc0fbadcd29f",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:40:22 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:50:03 GMT"
           }
         }
       },
@@ -6443,13 +6388,13 @@
         "key": "github:repo:65600975"
       },
       "key": "github:repo:65600975",
-      "metaUpdatedAt": "2026-11-01T12:15:50.263Z",
+      "metaUpdatedAt": "2026-12-01T18:34:16.924Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/github/pytorch/pytorch/meta.json",
-        "fetchedAt": "2026-11-29T01:42:32.114Z",
-        "sha256": "8f5aa53803a1f6e6aeb07dc43ab29c072f3b6589c083fa48d54cbe452ec5c30f",
+        "fetchedAt": "2026-12-08T12:59:45.831Z",
+        "sha256": "882f1c50647fdb52e29876b5f6dc3df758e34bc8f815f7329c2d5ae980ebb231",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 19:40:22 GMT"
+        "lastModified": "Wed, 02 Dec 2026 17:50:03 GMT"
       },
       "metaStatus": "ok"
     },
@@ -6461,13 +6406,8 @@
       "metrics": {
         "openrank": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 456.82,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 417.56,
@@ -6582,27 +6522,27 @@
               "month": "2026-10",
               "value": 163.72,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 196.38,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/huggingface/transformers/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:32.967Z",
-            "sha256": "c11bf7ea044f58e4fb5a0ef9d04223f7d51ce478abb876babc551d95e792a583",
+            "fetchedAt": "2026-12-08T12:59:46.536Z",
+            "sha256": "e4e78214127646a4a542d74e63b5f8ffb325c290494d9a0b497b18348b4b7f24",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:37:17 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:58:27 GMT"
           }
         },
         "activity": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 1063.71,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 994.87,
@@ -6715,7 +6655,12 @@
             },
             {
               "month": "2026-10",
-              "value": 1221.74,
+              "value": 1227.29,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1187.15,
               "flags": []
             }
           ],
@@ -6723,21 +6668,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/huggingface/transformers/activity.json",
-            "fetchedAt": "2026-11-29T01:42:33.161Z",
-            "sha256": "d34bc2903c89e172f74427acf711aa7ca01d4dbb20d29fa6be80e59fd2e4664e",
+            "fetchedAt": "2026-12-08T12:59:46.649Z",
+            "sha256": "d57225062ba9cebf5cf947eb7b22fa925ca22c7515a59dea141fc8ff8551a669",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:37:17 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:58:27 GMT"
           }
         },
         "participants": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 583,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 514,
@@ -6830,7 +6770,7 @@
             },
             {
               "month": "2026-06",
-              "value": 54,
+              "value": 55,
               "flags": []
             },
             {
@@ -6850,7 +6790,12 @@
             },
             {
               "month": "2026-10",
-              "value": 474,
+              "value": 476,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 471,
               "flags": []
             }
           ],
@@ -6858,21 +6803,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/huggingface/transformers/participants.json",
-            "fetchedAt": "2026-11-29T01:42:33.231Z",
-            "sha256": "ed185683789d6bc35278cd0555dd47f3544343d2280108711049a96d9a5e740f",
+            "fetchedAt": "2026-12-08T12:59:46.805Z",
+            "sha256": "00fd7f6ff28e2b1229856da80a552342a587576f5a249a9c6a8c952060d4800e",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:37:17 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:58:29 GMT"
           }
         },
         "contributors": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 76,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 84,
@@ -6987,27 +6927,27 @@
               "month": "2026-10",
               "value": 1,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/huggingface/transformers/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:33.232Z",
-            "sha256": "37812825a81160e2aa6e3258a0586d75fffefd5d7c18e53aeb95e4db27c2889f",
+            "fetchedAt": "2026-12-08T12:59:46.831Z",
+            "sha256": "c3f6beb0358a717edc2350c5aa70e769899c1fb83c9f4e6b14055091e31fcef0",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:37:17 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:58:27 GMT"
           }
         },
         "stars": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 1526,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 1393,
@@ -7120,7 +7060,12 @@
             },
             {
               "month": "2026-10",
-              "value": 2048,
+              "value": 2050,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1386,
               "flags": []
             }
           ],
@@ -7128,21 +7073,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/huggingface/transformers/stars.json",
-            "fetchedAt": "2026-11-29T01:42:33.384Z",
-            "sha256": "a12f0ed521ae338cd200ba7e1e7428af91f4b79898b55b15521694f6e14abcfe",
+            "fetchedAt": "2026-12-08T12:59:46.889Z",
+            "sha256": "16bb454978347b88a02871cc5e754b08e539cb40df8dd357602b5b446c9def02",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:37:17 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:58:27 GMT"
           }
         },
         "change_requests_accepted": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 141,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 159,
@@ -7255,7 +7195,12 @@
             },
             {
               "month": "2026-10",
-              "value": 389,
+              "value": 392,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 287,
               "flags": []
             }
           ],
@@ -7263,10 +7208,10 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/huggingface/transformers/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:33.565Z",
-            "sha256": "a253324b79e845167a289578f4bbabbfad11b1d95a4e9af49f4c6e9ebd72546c",
+            "fetchedAt": "2026-12-08T12:59:47.010Z",
+            "sha256": "d802ce42f4e8ff14503e5cb3f3dea4ce159bcba750a91a708798de53d0ec8ed2",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:37:17 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:58:28 GMT"
           }
         }
       },
@@ -7278,13 +7223,13 @@
         "key": "github:repo:155220641"
       },
       "key": "github:repo:155220641",
-      "metaUpdatedAt": "2026-11-01T13:27:48.895Z",
+      "metaUpdatedAt": "2026-12-01T19:55:56.016Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/github/huggingface/transformers/meta.json",
-        "fetchedAt": "2026-11-29T01:42:32.843Z",
-        "sha256": "8d477f2d972e3692465df8ba78065f28f29c7bcf8f9091534a4fafd8b8469a3e",
+        "fetchedAt": "2026-12-08T12:59:46.469Z",
+        "sha256": "ef40a32c62b5c7614db97cb4da5a87189fa4cbc53fc99b9e09a6e7228ba0b4c3",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 18:37:17 GMT"
+        "lastModified": "Wed, 02 Dec 2026 16:58:27 GMT"
       },
       "metaStatus": "ok"
     },
@@ -7296,13 +7241,8 @@
       "metrics": {
         "openrank": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 542.56,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 556.45,
@@ -7417,27 +7357,27 @@
               "month": "2026-10",
               "value": 723.64,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 862.58,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/vllm-project/vllm/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:33.662Z",
-            "sha256": "94e2c7f43ef72ad6f6b32e42bda88eba34baa51ada76c567778cf0408cb59393",
+            "fetchedAt": "2026-12-08T12:59:47.182Z",
+            "sha256": "a2664634465a50da9d97c82ae4f61d08cca97d83f8b5ceaad8a1748e7dd0b789",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 20:17:34 GMT"
+            "lastModified": "Wed, 02 Dec 2026 18:21:35 GMT"
           }
         },
         "activity": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 1648.64,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 1590.57,
@@ -7550,7 +7490,12 @@
             },
             {
               "month": "2026-10",
-              "value": 6807.62,
+              "value": 6829.39,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 5595.51,
               "flags": []
             }
           ],
@@ -7558,21 +7503,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/vllm-project/vllm/activity.json",
-            "fetchedAt": "2026-11-29T01:42:33.790Z",
-            "sha256": "fd1c10ca5ad98ec3787f1da95e528ce3e93a9fd1dff4be359907d9590c9ef751",
+            "fetchedAt": "2026-12-08T12:59:47.273Z",
+            "sha256": "96e47a164f4004aa8987b89faf618912e8d31ec5e5d3c5771b50484914b8da13",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 20:17:34 GMT"
+            "lastModified": "Wed, 02 Dec 2026 18:21:35 GMT"
           }
         },
         "participants": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 904,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 865,
@@ -7630,7 +7570,7 @@
             },
             {
               "month": "2025-11",
-              "value": 1027,
+              "value": 1028,
               "flags": []
             },
             {
@@ -7660,12 +7600,12 @@
             },
             {
               "month": "2026-05",
-              "value": 608,
+              "value": 610,
               "flags": []
             },
             {
               "month": "2026-06",
-              "value": 338,
+              "value": 339,
               "flags": []
             },
             {
@@ -7675,17 +7615,22 @@
             },
             {
               "month": "2026-08",
-              "value": 279,
+              "value": 288,
               "flags": []
             },
             {
               "month": "2026-09",
-              "value": 2249,
+              "value": 2252,
               "flags": []
             },
             {
               "month": "2026-10",
-              "value": 2499,
+              "value": 2516,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 2303,
               "flags": []
             }
           ],
@@ -7693,21 +7638,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/vllm-project/vllm/participants.json",
-            "fetchedAt": "2026-11-29T01:42:33.968Z",
-            "sha256": "0d844e07e1d56c4dffef1c8597a9064548ab4ab8862b6a86476f1213c108d885",
+            "fetchedAt": "2026-12-08T12:59:47.364Z",
+            "sha256": "e19bc3c1dd0ab003830aa9bff113343964b837ac2d165cbb6de319971bc51204",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 20:17:34 GMT"
+            "lastModified": "Wed, 02 Dec 2026 18:21:35 GMT"
           }
         },
         "contributors": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 123,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 98,
@@ -7822,27 +7762,27 @@
               "month": "2026-10",
               "value": 1,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/vllm-project/vllm/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:34.034Z",
-            "sha256": "8957973dba82cbda49e09daf8e369390f79689540bf436dd8961d30f20421b6a",
+            "fetchedAt": "2026-12-08T12:59:47.499Z",
+            "sha256": "8eadbf886eb19e19b4382fffdc9cc545637f4f0bf95eed5edd599cb5b61357f8",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 20:17:34 GMT"
+            "lastModified": "Wed, 02 Dec 2026 18:21:35 GMT"
           }
         },
         "stars": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 1569,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 1812,
@@ -7955,7 +7895,12 @@
             },
             {
               "month": "2026-10",
-              "value": 3040,
+              "value": 3043,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1340,
               "flags": []
             }
           ],
@@ -7963,21 +7908,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/vllm-project/vllm/stars.json",
-            "fetchedAt": "2026-11-29T01:42:34.065Z",
-            "sha256": "3505870e31af741d7bdf363d18c78e9b1b04ead1efa142723d8719895944aa0c",
+            "fetchedAt": "2026-12-08T12:59:47.562Z",
+            "sha256": "527b73cf71e607740e4cd41a8f766b3ab1f8645be28d7a726a2efd4b5cf31c92",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 20:17:34 GMT"
+            "lastModified": "Wed, 02 Dec 2026 18:21:35 GMT"
           }
         },
         "change_requests_accepted": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 396,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 315,
@@ -8090,7 +8030,12 @@
             },
             {
               "month": "2026-10",
-              "value": 1898,
+              "value": 1909,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1302,
               "flags": []
             }
           ],
@@ -8098,10 +8043,10 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/vllm-project/vllm/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:34.191Z",
-            "sha256": "63269e84c06e995970551b8a14de87bd592d0c6ccd83959fbba36295f9fd57bc",
+            "fetchedAt": "2026-12-08T12:59:47.629Z",
+            "sha256": "70cd0a589917850a95c4c7c29d8ab6b373ba0c121fed77a86f4af5d96b58fa6e",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 20:17:34 GMT"
+            "lastModified": "Wed, 02 Dec 2026 18:21:36 GMT"
           }
         }
       },
@@ -8113,13 +8058,13 @@
         "key": "github:repo:599547518"
       },
       "key": "github:repo:599547518",
-      "metaUpdatedAt": "2026-11-01T16:09:30.575Z",
+      "metaUpdatedAt": "2026-12-01T23:17:32.197Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/github/vllm-project/vllm/meta.json",
-        "fetchedAt": "2026-11-29T01:42:33.637Z",
-        "sha256": "33f72a901cc9808023fcbee62fa39d8a2286404c9eb68ca2b71fc9db51ce017f",
+        "fetchedAt": "2026-12-08T12:59:47.159Z",
+        "sha256": "3a6500607336423eebe576ccc294587574d8857b70036547815547ad025abe7c",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 20:17:34 GMT"
+        "lastModified": "Wed, 02 Dec 2026 18:21:35 GMT"
       },
       "metaStatus": "ok"
     },
@@ -8131,13 +8076,8 @@
       "metrics": {
         "openrank": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 284.08,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 255.89,
@@ -8252,27 +8192,27 @@
               "month": "2026-10",
               "value": 64.89,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 58.3,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/langchain-ai/langchain/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:34.434Z",
-            "sha256": "b1a5b5af26d0c7878f430eb55214a5eb3c16f1520155c56eac38ff09b5a65064",
+            "fetchedAt": "2026-12-08T12:59:47.873Z",
+            "sha256": "0195d979b84228af3a17ffd9842ca1d7aa26fcba9f33804663cf0794d5b92bfd",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:56:38 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:13:53 GMT"
           }
         },
         "activity": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 886,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 760.38,
@@ -8385,7 +8325,12 @@
             },
             {
               "month": "2026-10",
-              "value": 810.26,
+              "value": 814.42,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 486.84,
               "flags": []
             }
           ],
@@ -8393,21 +8338,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/langchain-ai/langchain/activity.json",
-            "fetchedAt": "2026-11-29T01:42:34.471Z",
-            "sha256": "f36ff4767f26f41bd85c10094b036e8eb41e5327d6a1a59d6f299dd09f18e82e",
+            "fetchedAt": "2026-12-08T12:59:47.948Z",
+            "sha256": "93e8822d614d47bc7e6804723111f2c2df215da6734612f5fb187f3828a8007d",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:56:38 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:13:53 GMT"
           }
         },
         "participants": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 523,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 390,
@@ -8522,27 +8462,27 @@
               "month": "2026-10",
               "value": 391,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 254,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/langchain-ai/langchain/participants.json",
-            "fetchedAt": "2026-11-29T01:42:34.589Z",
-            "sha256": "432186811b5e4f29b195bf8af002300717ad57b8bdd7ca7d96175fb24746c3cd",
+            "fetchedAt": "2026-12-08T12:59:48.001Z",
+            "sha256": "b14009ed27550cc54985a2fcb61ccdd0ef0cd2911f6f17e0939f5839a362eea3",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:56:38 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:13:53 GMT"
           }
         },
         "contributors": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 71,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 138,
@@ -8657,27 +8597,27 @@
               "month": "2026-10",
               "value": 1,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/langchain-ai/langchain/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:34.775Z",
-            "sha256": "96143173b201b99b4005c6562a79416939f8234d030c5b23ad98fc6f1dfa38dd",
+            "fetchedAt": "2026-12-08T12:59:48.061Z",
+            "sha256": "f64463151bcc6413804ad1cc49686c2d8b33da339daf227c524821cfa06a10f1",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:56:38 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:13:53 GMT"
           }
         },
         "stars": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 1506,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 1894,
@@ -8790,7 +8730,12 @@
             },
             {
               "month": "2026-10",
-              "value": 1968,
+              "value": 1969,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1359,
               "flags": []
             }
           ],
@@ -8798,21 +8743,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/langchain-ai/langchain/stars.json",
-            "fetchedAt": "2026-11-29T01:42:34.842Z",
-            "sha256": "19aaa688b73aeb47d942552b54ba83a45d9e0a5ec315e24b66f14dbc380ca404",
+            "fetchedAt": "2026-12-08T12:59:48.253Z",
+            "sha256": "7dc68a5796ffe1a0512aa1d05705415f3aaf4183246b5ec500aa68aca97c8465",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:56:38 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:13:53 GMT"
           }
         },
         "change_requests_accepted": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 234,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 295,
@@ -8927,16 +8867,21 @@
               "month": "2026-10",
               "value": 223,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 110,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/langchain-ai/langchain/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:34.876Z",
-            "sha256": "66a47da3308bd5a55b37ffcd81364f28dc89cb7178cf3c8d160cbd490d19654e",
+            "fetchedAt": "2026-12-08T12:59:48.304Z",
+            "sha256": "632b3d1ae28d57151d7e43b8f9c9d7a170ba9bb4fbec711ff86488ca6d9f531d",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:56:38 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:13:53 GMT"
           }
         }
       },
@@ -8948,13 +8893,13 @@
         "key": "github:repo:552661142"
       },
       "key": "github:repo:552661142",
-      "metaUpdatedAt": "2026-11-01T15:52:59.463Z",
+      "metaUpdatedAt": "2026-12-01T22:57:09.846Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/github/langchain-ai/langchain/meta.json",
-        "fetchedAt": "2026-11-29T01:42:34.386Z",
-        "sha256": "fbc39b60d403a27fbf7a358faa74607c23b5f1081be8ead6beaba34c60dc85f5",
+        "fetchedAt": "2026-12-08T12:59:47.717Z",
+        "sha256": "d1ac059885a586c64f92a2e29a69ae298919f966ba7e1091f04ad240c47fc702",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 18:56:38 GMT"
+        "lastModified": "Wed, 02 Dec 2026 17:13:53 GMT"
       },
       "metaStatus": "ok"
     },
@@ -8966,13 +8911,8 @@
       "metrics": {
         "openrank": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 333.15,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 306.33,
@@ -9087,27 +9027,27 @@
               "month": "2026-10",
               "value": 105.04,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 92.22,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/ollama/ollama/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:35.184Z",
-            "sha256": "bafee9bd3e955ef64b14bb4ed054ebce50da8c5eabfca36ca1e900f3377aca25",
+            "fetchedAt": "2026-12-08T12:59:48.422Z",
+            "sha256": "813124541ec38009a351ae54069dddd05ad0976f882fd1d4b4a2e5edf53baf3a",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:26:26 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:37:51 GMT"
           }
         },
         "activity": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 1165.98,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 946.77,
@@ -9220,7 +9160,12 @@
             },
             {
               "month": "2026-10",
-              "value": 1092.12,
+              "value": 1094.08,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 733.68,
               "flags": []
             }
           ],
@@ -9228,21 +9173,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/ollama/ollama/activity.json",
-            "fetchedAt": "2026-11-29T01:42:35.255Z",
-            "sha256": "91543c0f35ba302d05480518c57fd3e443c17bb0aab8a8623c46bb7f7c34d356",
+            "fetchedAt": "2026-12-08T12:59:48.607Z",
+            "sha256": "fba279bd72bbbb0eece8969d86848dd21b16aab575be09f8dae695fd6cf4d700",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:26:26 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:37:51 GMT"
           }
         },
         "participants": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 788,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 680,
@@ -9340,7 +9280,7 @@
             },
             {
               "month": "2026-07",
-              "value": 152,
+              "value": 154,
               "flags": []
             },
             {
@@ -9350,12 +9290,17 @@
             },
             {
               "month": "2026-09",
-              "value": 509,
+              "value": 510,
               "flags": []
             },
             {
               "month": "2026-10",
               "value": 632,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 445,
               "flags": []
             }
           ],
@@ -9363,21 +9308,151 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/ollama/ollama/participants.json",
-            "fetchedAt": "2026-11-29T01:42:35.286Z",
-            "sha256": "e396fa20bbbccbe9485b8f983b0e2cbb1f114324fcbbc693162fddf6317c4e8e",
+            "fetchedAt": "2026-12-08T12:59:48.652Z",
+            "sha256": "1e5fc9d08ac93cc249ced3f6be148d859fea9a7e7ef46c428dbc1d40ac4b2ef7",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:26:26 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:37:51 GMT"
+          }
+        },
+        "stars": {
+          "status": "ok",
+          "latestMonth": "2026-11",
+          "points": [
+            {
+              "month": "2024-12",
+              "value": 4795,
+              "flags": []
+            },
+            {
+              "month": "2025-01",
+              "value": 10585,
+              "flags": []
+            },
+            {
+              "month": "2025-02",
+              "value": 13098,
+              "flags": []
+            },
+            {
+              "month": "2025-03",
+              "value": 5177,
+              "flags": []
+            },
+            {
+              "month": "2025-04",
+              "value": 3536,
+              "flags": []
+            },
+            {
+              "month": "2025-05",
+              "value": 2912,
+              "flags": []
+            },
+            {
+              "month": "2025-06",
+              "value": 1869,
+              "flags": []
+            },
+            {
+              "month": "2025-07",
+              "value": 2013,
+              "flags": []
+            },
+            {
+              "month": "2025-08",
+              "value": 2031,
+              "flags": []
+            },
+            {
+              "month": "2025-09",
+              "value": 1312,
+              "flags": []
+            },
+            {
+              "month": "2025-10",
+              "value": 742,
+              "flags": []
+            },
+            {
+              "month": "2025-11",
+              "value": 812,
+              "flags": []
+            },
+            {
+              "month": "2025-12",
+              "value": 842,
+              "flags": []
+            },
+            {
+              "month": "2026-01",
+              "value": 1062,
+              "flags": []
+            },
+            {
+              "month": "2026-02",
+              "value": 867,
+              "flags": []
+            },
+            {
+              "month": "2026-03",
+              "value": 639,
+              "flags": []
+            },
+            {
+              "month": "2026-04",
+              "value": 789,
+              "flags": []
+            },
+            {
+              "month": "2026-05",
+              "value": 257,
+              "flags": []
+            },
+            {
+              "month": "2026-06",
+              "value": 106,
+              "flags": []
+            },
+            {
+              "month": "2026-07",
+              "value": 19,
+              "flags": []
+            },
+            {
+              "month": "2026-08",
+              "value": 20,
+              "flags": []
+            },
+            {
+              "month": "2026-09",
+              "value": 2377,
+              "flags": []
+            },
+            {
+              "month": "2026-10",
+              "value": 4335,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 2630,
+              "flags": []
+            }
+          ],
+          "invalidMonths": [],
+          "reason": null,
+          "provenance": {
+            "url": "https://oss.open-digger.cn/github/ollama/ollama/stars.json",
+            "fetchedAt": "2026-12-08T12:59:48.778Z",
+            "sha256": "c228977795e2f9c7542086be7a91502d3b23646113c57d02059e03a79c7a3933",
+            "httpStatus": 200,
+            "lastModified": "Wed, 02 Dec 2026 17:37:51 GMT"
           }
         },
         "contributors": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 68,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 31,
@@ -9492,162 +9567,27 @@
               "month": "2026-10",
               "value": 1,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/ollama/ollama/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:35.388Z",
-            "sha256": "5368c4e89a702a05eb8b8cd078f0598b9194162cb3c4c4f3918a57328b5a9de8",
+            "fetchedAt": "2026-12-08T12:59:48.744Z",
+            "sha256": "32c952c69b330c5358bdcfce902999725210ac915578563e649c0fda87368891",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:26:26 GMT"
-          }
-        },
-        "stars": {
-          "status": "ok",
-          "latestMonth": "2026-10",
-          "points": [
-            {
-              "month": "2024-11",
-              "value": 4247,
-              "flags": []
-            },
-            {
-              "month": "2024-12",
-              "value": 4795,
-              "flags": []
-            },
-            {
-              "month": "2025-01",
-              "value": 10585,
-              "flags": []
-            },
-            {
-              "month": "2025-02",
-              "value": 13098,
-              "flags": []
-            },
-            {
-              "month": "2025-03",
-              "value": 5177,
-              "flags": []
-            },
-            {
-              "month": "2025-04",
-              "value": 3536,
-              "flags": []
-            },
-            {
-              "month": "2025-05",
-              "value": 2912,
-              "flags": []
-            },
-            {
-              "month": "2025-06",
-              "value": 1869,
-              "flags": []
-            },
-            {
-              "month": "2025-07",
-              "value": 2013,
-              "flags": []
-            },
-            {
-              "month": "2025-08",
-              "value": 2031,
-              "flags": []
-            },
-            {
-              "month": "2025-09",
-              "value": 1312,
-              "flags": []
-            },
-            {
-              "month": "2025-10",
-              "value": 742,
-              "flags": []
-            },
-            {
-              "month": "2025-11",
-              "value": 812,
-              "flags": []
-            },
-            {
-              "month": "2025-12",
-              "value": 842,
-              "flags": []
-            },
-            {
-              "month": "2026-01",
-              "value": 1062,
-              "flags": []
-            },
-            {
-              "month": "2026-02",
-              "value": 867,
-              "flags": []
-            },
-            {
-              "month": "2026-03",
-              "value": 639,
-              "flags": []
-            },
-            {
-              "month": "2026-04",
-              "value": 789,
-              "flags": []
-            },
-            {
-              "month": "2026-05",
-              "value": 257,
-              "flags": []
-            },
-            {
-              "month": "2026-06",
-              "value": 106,
-              "flags": []
-            },
-            {
-              "month": "2026-07",
-              "value": 19,
-              "flags": []
-            },
-            {
-              "month": "2026-08",
-              "value": 20,
-              "flags": []
-            },
-            {
-              "month": "2026-09",
-              "value": 2377,
-              "flags": []
-            },
-            {
-              "month": "2026-10",
-              "value": 4325,
-              "flags": []
-            }
-          ],
-          "invalidMonths": [],
-          "reason": null,
-          "provenance": {
-            "url": "https://oss.open-digger.cn/github/ollama/ollama/stars.json",
-            "fetchedAt": "2026-11-29T01:42:35.598Z",
-            "sha256": "2c9fb3d4d8a8e3d72737e3c1a42907f90c24eb52250484fbba133ad56a3ed74f",
-            "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:26:26 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:37:51 GMT"
           }
         },
         "change_requests_accepted": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 124,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 61,
@@ -9760,7 +9700,12 @@
             },
             {
               "month": "2026-10",
-              "value": 106,
+              "value": 107,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 34,
               "flags": []
             }
           ],
@@ -9768,10 +9713,10 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/ollama/ollama/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:35.669Z",
-            "sha256": "a18bba7a4ccdf1a8e0e7e4e80fb6fe4f08ddcd16156e318f63ad1ae27f810e67",
+            "fetchedAt": "2026-12-08T12:59:48.959Z",
+            "sha256": "77b91d4b1e048b1a6e6bb6a5b7086b9b8cedaf075faf6731cbc974f875ca38d1",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:26:26 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:37:51 GMT"
           }
         }
       },
@@ -9783,13 +9728,13 @@
         "key": "github:repo:658928958"
       },
       "key": "github:repo:658928958",
-      "metaUpdatedAt": "2026-11-01T16:23:03.560Z",
+      "metaUpdatedAt": "2026-12-01T23:33:35.294Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/github/ollama/ollama/meta.json",
-        "fetchedAt": "2026-11-29T01:42:34.997Z",
-        "sha256": "ebe7810da849e5695e4adefebff19e0f77c4e496dd36d87ffcb64629992b4bfe",
+        "fetchedAt": "2026-12-08T12:59:48.382Z",
+        "sha256": "380caa9bed850b71b78662f909825bdc8eb004d3504bca30b27991dda5590e39",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 19:26:26 GMT"
+        "lastModified": "Wed, 02 Dec 2026 17:37:52 GMT"
       },
       "metaStatus": "ok"
     },
@@ -9799,15 +9744,145 @@
       "category": "编程语言",
       "name": "rust-lang/rust",
       "metrics": {
-        "openrank": {
+        "activity": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
             {
-              "month": "2024-11",
-              "value": 634.21,
+              "month": "2024-12",
+              "value": 1774.43,
               "flags": []
             },
+            {
+              "month": "2025-01",
+              "value": 1931.65,
+              "flags": []
+            },
+            {
+              "month": "2025-02",
+              "value": 1928.34,
+              "flags": []
+            },
+            {
+              "month": "2025-03",
+              "value": 1899.79,
+              "flags": []
+            },
+            {
+              "month": "2025-04",
+              "value": 1800.15,
+              "flags": []
+            },
+            {
+              "month": "2025-05",
+              "value": 1775.8,
+              "flags": []
+            },
+            {
+              "month": "2025-06",
+              "value": 1506.46,
+              "flags": []
+            },
+            {
+              "month": "2025-07",
+              "value": 1608.72,
+              "flags": []
+            },
+            {
+              "month": "2025-08",
+              "value": 1556.13,
+              "flags": []
+            },
+            {
+              "month": "2025-09",
+              "value": 1311.43,
+              "flags": []
+            },
+            {
+              "month": "2025-10",
+              "value": 993.56,
+              "flags": []
+            },
+            {
+              "month": "2025-11",
+              "value": 1037.4,
+              "flags": []
+            },
+            {
+              "month": "2025-12",
+              "value": 1014.51,
+              "flags": []
+            },
+            {
+              "month": "2026-01",
+              "value": 1084.57,
+              "flags": []
+            },
+            {
+              "month": "2026-02",
+              "value": 859.77,
+              "flags": []
+            },
+            {
+              "month": "2026-03",
+              "value": 634.33,
+              "flags": []
+            },
+            {
+              "month": "2026-04",
+              "value": 625.03,
+              "flags": []
+            },
+            {
+              "month": "2026-05",
+              "value": 402.68,
+              "flags": []
+            },
+            {
+              "month": "2026-06",
+              "value": 193.9,
+              "flags": []
+            },
+            {
+              "month": "2026-07",
+              "value": 86.46,
+              "flags": []
+            },
+            {
+              "month": "2026-08",
+              "value": 135.78,
+              "flags": []
+            },
+            {
+              "month": "2026-09",
+              "value": 1790,
+              "flags": []
+            },
+            {
+              "month": "2026-10",
+              "value": 2133.08,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1553.51,
+              "flags": []
+            }
+          ],
+          "invalidMonths": [],
+          "reason": null,
+          "provenance": {
+            "url": "https://oss.open-digger.cn/github/rust-lang/rust/activity.json",
+            "fetchedAt": "2026-12-08T12:59:49.154Z",
+            "sha256": "c5b5d8e09d1ff5575dcf139140f7ef8f1acc044821503b18ae469524f83fb8d6",
+            "httpStatus": 200,
+            "lastModified": "Wed, 02 Dec 2026 17:57:45 GMT"
+          }
+        },
+        "openrank": {
+          "status": "ok",
+          "latestMonth": "2026-11",
+          "points": [
             {
               "month": "2024-12",
               "value": 659.92,
@@ -9922,162 +9997,27 @@
               "month": "2026-10",
               "value": 333.26,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 367.65,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/rust-lang/rust/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:35.803Z",
-            "sha256": "f67a10b142825fde3a0ef15427074178d4146b513db5094f8962fde3d34887b1",
+            "fetchedAt": "2026-12-08T12:59:49.144Z",
+            "sha256": "c6b3c0ef39e0333270123ad165372127f6c893316b469315b6e323e2a76798a3",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:49:30 GMT"
-          }
-        },
-        "activity": {
-          "status": "ok",
-          "latestMonth": "2026-10",
-          "points": [
-            {
-              "month": "2024-11",
-              "value": 1759.1,
-              "flags": []
-            },
-            {
-              "month": "2024-12",
-              "value": 1774.43,
-              "flags": []
-            },
-            {
-              "month": "2025-01",
-              "value": 1931.65,
-              "flags": []
-            },
-            {
-              "month": "2025-02",
-              "value": 1928.34,
-              "flags": []
-            },
-            {
-              "month": "2025-03",
-              "value": 1899.79,
-              "flags": []
-            },
-            {
-              "month": "2025-04",
-              "value": 1800.15,
-              "flags": []
-            },
-            {
-              "month": "2025-05",
-              "value": 1775.8,
-              "flags": []
-            },
-            {
-              "month": "2025-06",
-              "value": 1506.46,
-              "flags": []
-            },
-            {
-              "month": "2025-07",
-              "value": 1608.72,
-              "flags": []
-            },
-            {
-              "month": "2025-08",
-              "value": 1556.13,
-              "flags": []
-            },
-            {
-              "month": "2025-09",
-              "value": 1311.43,
-              "flags": []
-            },
-            {
-              "month": "2025-10",
-              "value": 993.56,
-              "flags": []
-            },
-            {
-              "month": "2025-11",
-              "value": 1037.4,
-              "flags": []
-            },
-            {
-              "month": "2025-12",
-              "value": 1014.51,
-              "flags": []
-            },
-            {
-              "month": "2026-01",
-              "value": 1084.57,
-              "flags": []
-            },
-            {
-              "month": "2026-02",
-              "value": 859.77,
-              "flags": []
-            },
-            {
-              "month": "2026-03",
-              "value": 634.33,
-              "flags": []
-            },
-            {
-              "month": "2026-04",
-              "value": 625.03,
-              "flags": []
-            },
-            {
-              "month": "2026-05",
-              "value": 402.68,
-              "flags": []
-            },
-            {
-              "month": "2026-06",
-              "value": 193.9,
-              "flags": []
-            },
-            {
-              "month": "2026-07",
-              "value": 86.46,
-              "flags": []
-            },
-            {
-              "month": "2026-08",
-              "value": 135.78,
-              "flags": []
-            },
-            {
-              "month": "2026-09",
-              "value": 1790,
-              "flags": []
-            },
-            {
-              "month": "2026-10",
-              "value": 2127.55,
-              "flags": []
-            }
-          ],
-          "invalidMonths": [],
-          "reason": null,
-          "provenance": {
-            "url": "https://oss.open-digger.cn/github/rust-lang/rust/activity.json",
-            "fetchedAt": "2026-11-29T01:42:36.003Z",
-            "sha256": "1ccdc60a4d7eaa10dd4566ff4626e2b146e74dda08f749c03ade7a47d0a19d20",
-            "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:49:30 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:57:45 GMT"
           }
         },
         "participants": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 686,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 658,
@@ -10175,12 +10115,12 @@
             },
             {
               "month": "2026-07",
-              "value": 73,
+              "value": 74,
               "flags": []
             },
             {
               "month": "2026-08",
-              "value": 100,
+              "value": 103,
               "flags": []
             },
             {
@@ -10190,7 +10130,12 @@
             },
             {
               "month": "2026-10",
-              "value": 727,
+              "value": 729,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 584,
               "flags": []
             }
           ],
@@ -10198,21 +10143,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/rust-lang/rust/participants.json",
-            "fetchedAt": "2026-11-29T01:42:36.073Z",
-            "sha256": "122202ab64c26fa2b77bbbe91c951d23f836fba3c250dc1b5211b511107112fd",
+            "fetchedAt": "2026-12-08T12:59:49.304Z",
+            "sha256": "c76a40452f45aab92d535045b5dfd58cf61684abf380946d64d1df3ecf92b558",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:49:30 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:57:45 GMT"
           }
         },
         "contributors": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 174,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 174,
@@ -10327,27 +10267,27 @@
               "month": "2026-10",
               "value": 1,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/rust-lang/rust/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:36.086Z",
-            "sha256": "ef7a976e8b655393c24496073155e1f0b7dd0346862d19f420385e22670f7ed7",
+            "fetchedAt": "2026-12-08T12:59:49.343Z",
+            "sha256": "30af1f0895dd61522a69778d07eb6d29495dea3475ea95c0a5b065563726e08c",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:49:29 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:57:45 GMT"
           }
         },
         "stars": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 1055,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 1160,
@@ -10460,7 +10400,12 @@
             },
             {
               "month": "2026-10",
-              "value": 2581,
+              "value": 2587,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1888,
               "flags": []
             }
           ],
@@ -10468,21 +10413,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/rust-lang/rust/stars.json",
-            "fetchedAt": "2026-11-29T01:42:36.206Z",
-            "sha256": "39afcd9fc8bea4f9de6996046ebbb79adc47d2e8aa40a8b7935cfef26cc56c29",
+            "fetchedAt": "2026-12-08T12:59:49.508Z",
+            "sha256": "4012d3104f82e350d0b1144796d8590ea15b31e3cd6ea11bb6cf523da8b8de8a",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:49:28 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:57:44 GMT"
           }
         },
         "change_requests_accepted": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 601,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 615,
@@ -10595,7 +10535,12 @@
             },
             {
               "month": "2026-10",
-              "value": 778,
+              "value": 785,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 579,
               "flags": []
             }
           ],
@@ -10603,10 +10548,10 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/rust-lang/rust/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:36.403Z",
-            "sha256": "4b115ed5cd9eb0a224e82d9954b24a1caee251a8202de27941dea9cfcfc807e1",
+            "fetchedAt": "2026-12-08T12:59:49.541Z",
+            "sha256": "af80437d374afef868b46008b87cd713802a6f6d1a0184087b50a3ddbde13237",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 19:49:28 GMT"
+            "lastModified": "Wed, 02 Dec 2026 17:57:45 GMT"
           }
         }
       },
@@ -10618,13 +10563,13 @@
         "key": "github:repo:724712"
       },
       "key": "github:repo:724712",
-      "metaUpdatedAt": "2026-11-01T09:27:20.212Z",
+      "metaUpdatedAt": "2026-12-01T15:10:51.427Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/github/rust-lang/rust/meta.json",
-        "fetchedAt": "2026-11-29T01:42:35.691Z",
-        "sha256": "af275bda52a108893022c0466c6066843068c3902f4cf7737ebac5afe3864429",
+        "fetchedAt": "2026-12-08T12:59:49.003Z",
+        "sha256": "691250fd54f2740464ff7e011dd991844106f747c88867a949a79560cadefe4b",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 19:49:30 GMT"
+        "lastModified": "Wed, 02 Dec 2026 17:57:44 GMT"
       },
       "metaStatus": "ok"
     },
@@ -10636,13 +10581,8 @@
       "metrics": {
         "openrank": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 360.6,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 362.32,
@@ -10757,27 +10697,27 @@
               "month": "2026-10",
               "value": 144.35,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 145.04,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/golang/go/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:36.506Z",
-            "sha256": "4fc899e14b9d10710f345bcb9e1d60919d566ed1d05bcca8ede87d31d041a664",
+            "fetchedAt": "2026-12-08T12:59:49.692Z",
+            "sha256": "4b4f53ef6a5a72cca62d6e7b7c7816497ab9a604c9ecd76a9a04654b50767d91",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:28:19 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:50:51 GMT"
           }
         },
         "activity": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 783.28,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 792.08,
@@ -10890,7 +10830,12 @@
             },
             {
               "month": "2026-10",
-              "value": 929.42,
+              "value": 931.75,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 691.7,
               "flags": []
             }
           ],
@@ -10898,46 +10843,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/golang/go/activity.json",
-            "fetchedAt": "2026-11-29T01:42:36.611Z",
-            "sha256": "6a797d5751ecf9ba4ecbe24165b7f8527cba07508cbc53bbeed0aa347b6cbed3",
+            "fetchedAt": "2026-12-08T12:59:49.874Z",
+            "sha256": "53048d9bcf5bd371e91b530dafb891522475471829b051bb258a51111da4b226",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:28:19 GMT"
-          }
-        },
-        "contributors": {
-          "status": "ok",
-          "latestMonth": "2022-08",
-          "points": [
-            {
-              "month": "2021-08",
-              "value": 1,
-              "flags": []
-            },
-            {
-              "month": "2022-08",
-              "value": 1,
-              "flags": []
-            }
-          ],
-          "invalidMonths": [],
-          "reason": null,
-          "provenance": {
-            "url": "https://oss.open-digger.cn/github/golang/go/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:36.876Z",
-            "sha256": "b0b7aefecdff314c0eda2b37d09917d2ba8f42d5b80ac7444e349654c4b75309",
-            "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:28:19 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:50:51 GMT"
           }
         },
         "participants": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 472,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 472,
@@ -10960,7 +10875,7 @@
             },
             {
               "month": "2025-04",
-              "value": 462,
+              "value": 463,
               "flags": []
             },
             {
@@ -11045,12 +10960,17 @@
             },
             {
               "month": "2026-09",
-              "value": 431,
+              "value": 432,
               "flags": []
             },
             {
               "month": "2026-10",
               "value": 511,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 395,
               "flags": []
             }
           ],
@@ -11058,21 +10978,41 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/golang/go/participants.json",
-            "fetchedAt": "2026-11-29T01:42:36.864Z",
-            "sha256": "162df4248215aa715237441e5af447ba0ec7ba904880e06f62c65e82c42dbc80",
+            "fetchedAt": "2026-12-08T12:59:49.915Z",
+            "sha256": "77e4cdd0ca1a1c6c2b574869bd034aa1153a8ae917cd0383e28793f71a6dc11b",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:28:19 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:50:52 GMT"
+          }
+        },
+        "contributors": {
+          "status": "ok",
+          "latestMonth": "2022-08",
+          "points": [
+            {
+              "month": "2021-08",
+              "value": 1,
+              "flags": []
+            },
+            {
+              "month": "2022-08",
+              "value": 1,
+              "flags": []
+            }
+          ],
+          "invalidMonths": [],
+          "reason": null,
+          "provenance": {
+            "url": "https://oss.open-digger.cn/github/golang/go/contributors.json",
+            "fetchedAt": "2026-12-08T12:59:49.997Z",
+            "sha256": "b0b7aefecdff314c0eda2b37d09917d2ba8f42d5b80ac7444e349654c4b75309",
+            "httpStatus": 200,
+            "lastModified": "Wed, 02 Dec 2026 16:50:51 GMT"
           }
         },
         "stars": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 660,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 681,
@@ -11185,7 +11125,12 @@
             },
             {
               "month": "2026-10",
-              "value": 1556,
+              "value": 1557,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1371,
               "flags": []
             }
           ],
@@ -11193,10 +11138,10 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/golang/go/stars.json",
-            "fetchedAt": "2026-11-29T01:42:36.931Z",
-            "sha256": "94b3853dc16d3faf48f6deb36a30367a64f25b7d3ba89b1939c59f45646f2560",
+            "fetchedAt": "2026-12-08T12:59:50.046Z",
+            "sha256": "07ae1d594bab1b5c9170d41a7ad89bf7d4809091d98f88bab7a221486499c1fd",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:28:19 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:50:52 GMT"
           }
         },
         "change_requests_accepted": {
@@ -11218,10 +11163,10 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/golang/go/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:37.013Z",
+            "fetchedAt": "2026-12-08T12:59:50.228Z",
             "sha256": "b0b7aefecdff314c0eda2b37d09917d2ba8f42d5b80ac7444e349654c4b75309",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:28:20 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:50:52 GMT"
           }
         }
       },
@@ -11233,13 +11178,13 @@
         "key": "github:repo:23096959"
       },
       "key": "github:repo:23096959",
-      "metaUpdatedAt": "2026-11-01T10:55:23.427Z",
+      "metaUpdatedAt": "2026-12-01T16:53:03.186Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/github/golang/go/meta.json",
-        "fetchedAt": "2026-11-29T01:42:36.488Z",
-        "sha256": "6c60f8461e238da149fd6bf0d348a0c86f83afd22db2610bf8414601d15dea69",
+        "fetchedAt": "2026-12-08T12:59:49.659Z",
+        "sha256": "e8c26084abec0e5f72a8a07917fa4c4a37ce1ac6e1a28f1789bfa423e42a30f2",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 18:28:19 GMT"
+        "lastModified": "Wed, 02 Dec 2026 16:50:53 GMT"
       },
       "metaStatus": "ok"
     },
@@ -11378,10 +11323,10 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/facebook/react/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:37.276Z",
+            "fetchedAt": "2026-12-08T12:59:50.359Z",
             "sha256": "d2fd6e7bad4cda5e4bdbfe3c901bbf524d01ef280786cef895f4fe5e0faa04b0",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:20:21 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:43:03 GMT"
           }
         },
         "activity": {
@@ -11513,10 +11458,10 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/facebook/react/activity.json",
-            "fetchedAt": "2026-11-29T01:42:37.349Z",
+            "fetchedAt": "2026-12-08T12:59:50.405Z",
             "sha256": "bbeeb09d57e56f462da134bfa58e6cf7c682a989ec6e15cafaa07aff118f956e",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:20:21 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:43:03 GMT"
           }
         },
         "participants": {
@@ -11527,10 +11472,10 @@
           "invalidMonths": [],
           "provenance": {
             "url": "https://oss.open-digger.cn/github/facebook/react/participants.json",
-            "fetchedAt": "2026-11-29T01:42:37.402Z",
+            "fetchedAt": "2026-12-08T12:59:50.563Z",
             "sha256": "50c9bb7f455ea4836816e4297dacac28c7c63bdc0e95503a5c0d4bc9b7dde44e",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:20:21 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:43:03 GMT"
           }
         },
         "contributors": {
@@ -11541,10 +11486,10 @@
           "invalidMonths": [],
           "provenance": {
             "url": "https://oss.open-digger.cn/github/facebook/react/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:37.666Z",
+            "fetchedAt": "2026-12-08T12:59:50.613Z",
             "sha256": "6f85ba9f7aec1eb91b6dc4c6a79c05ad33cf9e9a7219252ac35b57345c8d7d45",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:20:21 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:43:03 GMT"
           }
         },
         "stars": {
@@ -11555,10 +11500,10 @@
           "invalidMonths": [],
           "provenance": {
             "url": "https://oss.open-digger.cn/github/facebook/react/stars.json",
-            "fetchedAt": "2026-11-29T01:42:37.693Z",
-            "sha256": "a3bb36034d633ad66a53527972874e1be059960b612a148614b028b6a1fd568d",
+            "fetchedAt": "2026-12-08T12:59:50.738Z",
+            "sha256": "b33d552c1f9c0be1d2871bcbb9cb25554c4dc5469c719bb7b0871abffe610435",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:20:21 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:43:03 GMT"
           }
         },
         "change_requests_accepted": {
@@ -11569,10 +11514,10 @@
           "invalidMonths": [],
           "provenance": {
             "url": "https://oss.open-digger.cn/github/facebook/react/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:37.762Z",
-            "sha256": "32f4260adfe527b71eb973fe94802351271ede54d1ef17fbefa46fad41bb14c5",
+            "fetchedAt": "2026-12-08T12:59:50.831Z",
+            "sha256": "50d800192603b71a816db492d5a66cd18ee47912035b0b9ff3eeff551cd8a17c",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:20:21 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:43:04 GMT"
           }
         }
       },
@@ -11584,13 +11529,13 @@
         "key": "github:repo:10270250"
       },
       "key": "github:repo:10270250",
-      "metaUpdatedAt": "2026-11-01T10:18:58.850Z",
+      "metaUpdatedAt": "2026-12-01T16:10:12.334Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/github/facebook/react/meta.json",
-        "fetchedAt": "2026-11-29T01:42:37.275Z",
-        "sha256": "e748bb22a513da2da233408627024ce6bc8e941d5391f164f4d5cc3527075f72",
+        "fetchedAt": "2026-12-08T12:59:50.274Z",
+        "sha256": "1c357c36981755d082e2b13bdcd52b001b5daf2d12a85138e2535ea4a79f585b",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 18:20:21 GMT"
+        "lastModified": "Wed, 02 Dec 2026 16:43:03 GMT"
       },
       "metaStatus": "ok"
     },
@@ -11602,13 +11547,8 @@
       "metrics": {
         "openrank": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 128.81,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 113.46,
@@ -11723,27 +11663,27 @@
               "month": "2026-10",
               "value": 44.36,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 48.66,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/vuejs/core/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:38.071Z",
-            "sha256": "779840d48f0a29cda56f51c9bf36db4d422851e02b5bbc44ff07613e19086a80",
+            "fetchedAt": "2026-12-08T12:59:50.961Z",
+            "sha256": "9b6408e426c6e5ec6a088f4dbbeb9ad65863df9772f6527565151ee7b4da0ac7",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 20:18:09 GMT"
+            "lastModified": "Wed, 02 Dec 2026 18:22:15 GMT"
           }
         },
         "activity": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 225.55,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 167,
@@ -11856,7 +11796,12 @@
             },
             {
               "month": "2026-10",
-              "value": 273.78,
+              "value": 277.56,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 279.04,
               "flags": []
             }
           ],
@@ -11864,21 +11809,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/vuejs/core/activity.json",
-            "fetchedAt": "2026-11-29T01:42:38.089Z",
-            "sha256": "b9dd6eb1023893b20ae830be295ece2d6a32830d941175a6bd161827d47ed0b4",
+            "fetchedAt": "2026-12-08T12:59:51.102Z",
+            "sha256": "16ec2a7a5d8731f9b1053a52ede5f309605957fad6cc4d29c5db0dcc646dce72",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 20:18:09 GMT"
+            "lastModified": "Wed, 02 Dec 2026 18:22:15 GMT"
           }
         },
         "participants": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 125,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 91,
@@ -11991,7 +11931,12 @@
             },
             {
               "month": "2026-10",
-              "value": 92,
+              "value": 93,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 102,
               "flags": []
             }
           ],
@@ -11999,21 +11944,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/vuejs/core/participants.json",
-            "fetchedAt": "2026-11-29T01:42:38.154Z",
-            "sha256": "37522d42cddae07d2dcc8b9a7b3fad5d356640a188da42f0a03347f85c00bfe4",
+            "fetchedAt": "2026-12-08T12:59:51.169Z",
+            "sha256": "2ab818974837e76f367708c9f34f3357ad4806c2ea777f869910a6f4c4badb24",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 20:18:09 GMT"
+            "lastModified": "Wed, 02 Dec 2026 18:22:15 GMT"
           }
         },
         "contributors": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 7,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 5,
@@ -12128,27 +12068,27 @@
               "month": "2026-10",
               "value": 1,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/vuejs/core/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:38.178Z",
-            "sha256": "eaf62349bc58d75b8d150d4705a1ccadef9a34771b1930269c492d68cf63fa22",
+            "fetchedAt": "2026-12-08T12:59:51.239Z",
+            "sha256": "d5b3fb98151593b1022c2fd9adbb572430410b1f63a0cac4113574d33eb22098",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 20:18:09 GMT"
+            "lastModified": "Wed, 02 Dec 2026 18:22:15 GMT"
           }
         },
         "stars": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 431,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 438,
@@ -12263,27 +12203,27 @@
               "month": "2026-10",
               "value": 730,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 784,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/vuejs/core/stars.json",
-            "fetchedAt": "2026-11-29T01:42:38.500Z",
-            "sha256": "d5f431b757a1036f0d6dd3420e4c28f047b23faacaaf068a9a6fbe852ed3a7ba",
+            "fetchedAt": "2026-12-08T12:59:51.330Z",
+            "sha256": "415f211e70d1da22b5a205bf85bb6583d974cbcdb437f1e150c321ec081a638e",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 20:18:09 GMT"
+            "lastModified": "Wed, 02 Dec 2026 18:22:15 GMT"
           }
         },
         "change_requests_accepted": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 29,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 22,
@@ -12398,16 +12338,21 @@
               "month": "2026-10",
               "value": 167,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 106,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/vuejs/core/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:38.504Z",
-            "sha256": "183aced801246f92389b300a1cd12210093ec235a75a6f190d98cc3758f056dc",
+            "fetchedAt": "2026-12-08T12:59:51.460Z",
+            "sha256": "7f756efc5b0e98d913550edd62efc6d5f73bd24a55f77c09e2086b31b47db374",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 20:18:10 GMT"
+            "lastModified": "Wed, 02 Dec 2026 18:22:33 GMT"
           }
         }
       },
@@ -12419,13 +12364,13 @@
         "key": "github:repo:137078487"
       },
       "key": "github:repo:137078487",
-      "metaUpdatedAt": "2026-11-01T13:13:58.831Z",
+      "metaUpdatedAt": "2026-12-01T19:46:55.983Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/github/vuejs/core/meta.json",
-        "fetchedAt": "2026-11-29T01:42:37.789Z",
-        "sha256": "9cf446749ef97cfb597f3627e241ee85ac4640ec9386bec474e0e24fa83ff2f6",
+        "fetchedAt": "2026-12-08T12:59:50.900Z",
+        "sha256": "bc3d44e7efabd1bc71ea5a607eb4f6951742b1beed25570f9dd11a2589e622b7",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 20:18:09 GMT"
+        "lastModified": "Wed, 02 Dec 2026 18:22:15 GMT"
       },
       "metaStatus": "ok"
     },
@@ -12437,13 +12382,8 @@
       "metrics": {
         "openrank": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 520.61,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 509.1,
@@ -12558,27 +12498,27 @@
               "month": "2026-10",
               "value": 283.82,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 308.8,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/grafana/grafana/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:38.597Z",
-            "sha256": "47f47653901acd8beaecc501e200d503120bb6d13bbcead42f751b92f66aa2cf",
+            "fetchedAt": "2026-12-08T12:59:51.651Z",
+            "sha256": "c301bbb0858fe07098f208483aecf2e11894ccccc1a519c9dd530f28defdbbac",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:31:26 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:52:45 GMT"
           }
         },
         "activity": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 1596.91,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 1355.27,
@@ -12691,7 +12631,12 @@
             },
             {
               "month": "2026-10",
-              "value": 1881.34,
+              "value": 1888.1,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1469.57,
               "flags": []
             }
           ],
@@ -12699,21 +12644,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/grafana/grafana/activity.json",
-            "fetchedAt": "2026-11-29T01:42:38.904Z",
-            "sha256": "d23546e0d27e4e88777dfb67873ad7d3e2b631cb7ed72173eb729f0aee5802e4",
+            "fetchedAt": "2026-12-08T12:59:51.683Z",
+            "sha256": "4ba8a87065bd0630dfa2c536482635b326630f3c901ad25cd43ca6db001693af",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:31:26 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:52:45 GMT"
           }
         },
         "participants": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 692,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 608,
@@ -12826,7 +12766,12 @@
             },
             {
               "month": "2026-10",
-              "value": 520,
+              "value": 521,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 501,
               "flags": []
             }
           ],
@@ -12834,21 +12779,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/grafana/grafana/participants.json",
-            "fetchedAt": "2026-11-29T01:42:38.914Z",
-            "sha256": "bc8eb71f43cfe49e8849c4ba708c88914073ebcb75efd3be1a3e9a629f03b5d8",
+            "fetchedAt": "2026-12-08T12:59:51.812Z",
+            "sha256": "3da33df8f747bde7e520c9e8c4f75776ffc942f6758e556ad9542450a6e0ed9e",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:31:25 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:52:45 GMT"
           }
         },
         "contributors": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 132,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 132,
@@ -12963,27 +12903,27 @@
               "month": "2026-10",
               "value": 1,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 1,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/grafana/grafana/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:38.963Z",
-            "sha256": "8a4bd73cbe4e6a7024377f991835d5d8f9112cd8175c8c8da3d684f8a0c9d9fc",
+            "fetchedAt": "2026-12-08T12:59:51.892Z",
+            "sha256": "50390a298224a99b38b337305e23fd684fdcd00c26a77eafcc47805a1bed1cab",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:31:26 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:52:45 GMT"
           }
         },
         "stars": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 678,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 506,
@@ -13096,7 +13036,12 @@
             },
             {
               "month": "2026-10",
-              "value": 823,
+              "value": 824,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 638,
               "flags": []
             }
           ],
@@ -13104,21 +13049,16 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/grafana/grafana/stars.json",
-            "fetchedAt": "2026-11-29T01:42:39.006Z",
-            "sha256": "72b4268445f140833370870620765fb231457e267dc0c6ded1cd2e228fe10ead",
+            "fetchedAt": "2026-12-08T12:59:52.010Z",
+            "sha256": "385be62d04b369f194d5a750c0b6f2c42896e4284be9852de976c1a44222f74a",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:31:26 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:52:46 GMT"
           }
         },
         "change_requests_accepted": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
-            {
-              "month": "2024-11",
-              "value": 783,
-              "flags": []
-            },
             {
               "month": "2024-12",
               "value": 696,
@@ -13231,7 +13171,12 @@
             },
             {
               "month": "2026-10",
-              "value": 1608,
+              "value": 1634,
+              "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 928,
               "flags": []
             }
           ],
@@ -13239,10 +13184,10 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/github/grafana/grafana/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:39.320Z",
-            "sha256": "baceb7c335a2fb7b97e4593b1300a6cb1629a2701d337740a7a2b0be7e4df4ac",
+            "fetchedAt": "2026-12-08T12:59:52.038Z",
+            "sha256": "a69142fe3d10dd7be7b586ab30e324f0b3c2270402705daa67a1e19d66c7c95e",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 18:31:26 GMT"
+            "lastModified": "Wed, 02 Dec 2026 16:52:45 GMT"
           }
         }
       },
@@ -13254,13 +13199,13 @@
         "key": "github:repo:15111821"
       },
       "key": "github:repo:15111821",
-      "metaUpdatedAt": "2026-11-01T10:32:16.716Z",
+      "metaUpdatedAt": "2026-12-01T16:25:20.137Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/github/grafana/grafana/meta.json",
-        "fetchedAt": "2026-11-29T01:42:38.568Z",
-        "sha256": "0b17a0438d57d230bbce8e71f4fecc3bc0b9f052b9de5975a7c9fec2846b61b6",
+        "fetchedAt": "2026-12-08T12:59:51.529Z",
+        "sha256": "1219967fe5d3e7903a9c5b18d378afdfbdac03cd35531d8e5ba20ba47829bd05",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 18:31:26 GMT"
+        "lastModified": "Wed, 02 Dec 2026 16:52:45 GMT"
       },
       "metaStatus": "ok"
     },
@@ -13399,10 +13344,10 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/gitlab/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:39.382Z",
+            "fetchedAt": "2026-12-08T12:59:52.243Z",
             "sha256": "91993adcca8755611e070950cca299de201e7f21c083a6cafe71540969e294fa",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 15:44:04 GMT"
+            "lastModified": "Wed, 02 Dec 2026 14:39:29 GMT"
           }
         },
         "activity": {
@@ -13534,145 +13479,10 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/gitlab/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/activity.json",
-            "fetchedAt": "2026-11-29T01:42:39.412Z",
+            "fetchedAt": "2026-12-08T12:59:52.365Z",
             "sha256": "3f5f9f57bb93625a87fef3e2fe25a129faacd5a24840a71302c260f88c301162",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 15:44:04 GMT"
-          }
-        },
-        "contributors": {
-          "status": "ok",
-          "latestMonth": "2026-08",
-          "points": [
-            {
-              "month": "2024-09",
-              "value": 25,
-              "flags": []
-            },
-            {
-              "month": "2024-10",
-              "value": 28,
-              "flags": []
-            },
-            {
-              "month": "2024-11",
-              "value": 30,
-              "flags": []
-            },
-            {
-              "month": "2024-12",
-              "value": 21,
-              "flags": []
-            },
-            {
-              "month": "2025-01",
-              "value": 25,
-              "flags": []
-            },
-            {
-              "month": "2025-02",
-              "value": 28,
-              "flags": []
-            },
-            {
-              "month": "2025-03",
-              "value": 31,
-              "flags": []
-            },
-            {
-              "month": "2025-04",
-              "value": 29,
-              "flags": []
-            },
-            {
-              "month": "2025-05",
-              "value": 43,
-              "flags": []
-            },
-            {
-              "month": "2025-06",
-              "value": 41,
-              "flags": []
-            },
-            {
-              "month": "2025-07",
-              "value": 49,
-              "flags": []
-            },
-            {
-              "month": "2025-08",
-              "value": 47,
-              "flags": []
-            },
-            {
-              "month": "2025-09",
-              "value": 48,
-              "flags": []
-            },
-            {
-              "month": "2025-10",
-              "value": 45,
-              "flags": []
-            },
-            {
-              "month": "2025-11",
-              "value": 53,
-              "flags": []
-            },
-            {
-              "month": "2025-12",
-              "value": 44,
-              "flags": []
-            },
-            {
-              "month": "2026-01",
-              "value": 51,
-              "flags": []
-            },
-            {
-              "month": "2026-02",
-              "value": 48,
-              "flags": []
-            },
-            {
-              "month": "2026-03",
-              "value": 58,
-              "flags": []
-            },
-            {
-              "month": "2026-04",
-              "value": 61,
-              "flags": []
-            },
-            {
-              "month": "2026-05",
-              "value": 58,
-              "flags": []
-            },
-            {
-              "month": "2026-06",
-              "value": 57,
-              "flags": []
-            },
-            {
-              "month": "2026-07",
-              "value": 53,
-              "flags": []
-            },
-            {
-              "month": "2026-08",
-              "value": 52,
-              "flags": []
-            }
-          ],
-          "invalidMonths": [],
-          "reason": null,
-          "provenance": {
-            "url": "https://oss.open-digger.cn/gitlab/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:39.726Z",
-            "sha256": "ac6cd2df0eb352f728b2ce5bf24a629ba224804e55bb3161e3caaebecf88c201",
-            "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 15:44:04 GMT"
+            "lastModified": "Wed, 02 Dec 2026 14:39:29 GMT"
           }
         },
         "participants": {
@@ -13804,10 +13614,145 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/gitlab/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/participants.json",
-            "fetchedAt": "2026-11-29T01:42:39.726Z",
+            "fetchedAt": "2026-12-08T12:59:52.400Z",
             "sha256": "f15b9310f97ccc6ffa5a52a4ba875c20b4dc05b14bcf04518fb0a2512c46b62c",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 15:44:04 GMT"
+            "lastModified": "Wed, 02 Dec 2026 14:39:29 GMT"
+          }
+        },
+        "contributors": {
+          "status": "ok",
+          "latestMonth": "2026-08",
+          "points": [
+            {
+              "month": "2024-09",
+              "value": 25,
+              "flags": []
+            },
+            {
+              "month": "2024-10",
+              "value": 28,
+              "flags": []
+            },
+            {
+              "month": "2024-11",
+              "value": 30,
+              "flags": []
+            },
+            {
+              "month": "2024-12",
+              "value": 21,
+              "flags": []
+            },
+            {
+              "month": "2025-01",
+              "value": 25,
+              "flags": []
+            },
+            {
+              "month": "2025-02",
+              "value": 28,
+              "flags": []
+            },
+            {
+              "month": "2025-03",
+              "value": 31,
+              "flags": []
+            },
+            {
+              "month": "2025-04",
+              "value": 29,
+              "flags": []
+            },
+            {
+              "month": "2025-05",
+              "value": 43,
+              "flags": []
+            },
+            {
+              "month": "2025-06",
+              "value": 41,
+              "flags": []
+            },
+            {
+              "month": "2025-07",
+              "value": 49,
+              "flags": []
+            },
+            {
+              "month": "2025-08",
+              "value": 47,
+              "flags": []
+            },
+            {
+              "month": "2025-09",
+              "value": 48,
+              "flags": []
+            },
+            {
+              "month": "2025-10",
+              "value": 45,
+              "flags": []
+            },
+            {
+              "month": "2025-11",
+              "value": 53,
+              "flags": []
+            },
+            {
+              "month": "2025-12",
+              "value": 44,
+              "flags": []
+            },
+            {
+              "month": "2026-01",
+              "value": 51,
+              "flags": []
+            },
+            {
+              "month": "2026-02",
+              "value": 48,
+              "flags": []
+            },
+            {
+              "month": "2026-03",
+              "value": 58,
+              "flags": []
+            },
+            {
+              "month": "2026-04",
+              "value": 61,
+              "flags": []
+            },
+            {
+              "month": "2026-05",
+              "value": 58,
+              "flags": []
+            },
+            {
+              "month": "2026-06",
+              "value": 57,
+              "flags": []
+            },
+            {
+              "month": "2026-07",
+              "value": 53,
+              "flags": []
+            },
+            {
+              "month": "2026-08",
+              "value": 52,
+              "flags": []
+            }
+          ],
+          "invalidMonths": [],
+          "reason": null,
+          "provenance": {
+            "url": "https://oss.open-digger.cn/gitlab/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/contributors.json",
+            "fetchedAt": "2026-12-08T12:59:52.529Z",
+            "sha256": "ac6cd2df0eb352f728b2ce5bf24a629ba224804e55bb3161e3caaebecf88c201",
+            "httpStatus": 200,
+            "lastModified": "Wed, 02 Dec 2026 14:39:29 GMT"
           }
         },
         "stars": {
@@ -13817,7 +13762,7 @@
           "points": [],
           "provenance": {
             "url": "https://oss.open-digger.cn/gitlab/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/stars.json",
-            "fetchedAt": "2026-11-29T01:42:39.795Z",
+            "fetchedAt": "2026-12-08T12:59:52.598Z",
             "sha256": null,
             "httpStatus": 404
           },
@@ -13952,10 +13897,10 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/gitlab/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:39.820Z",
+            "fetchedAt": "2026-12-08T12:59:52.750Z",
             "sha256": "0dd1cc52a7b8b907f77052f63212149ca94b7bacfa9fef86c8e5d31f9c6e949e",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 15:44:04 GMT"
+            "lastModified": "Wed, 02 Dec 2026 14:39:29 GMT"
           }
         }
       },
@@ -13967,13 +13912,13 @@
         "key": "gitlab:repo:39903947"
       },
       "key": "gitlab:repo:39903947",
-      "metaUpdatedAt": "2026-11-01T11:29:26.133Z",
+      "metaUpdatedAt": "2026-12-01T17:38:30.704Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/gitlab/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/meta.json",
-        "fetchedAt": "2026-11-29T01:42:39.326Z",
-        "sha256": "68ba5718461c19f2780fd8828001661cbca0df93cd1f8d10483944b78cafc22f",
+        "fetchedAt": "2026-12-08T12:59:52.193Z",
+        "sha256": "976efb951d9568fe98b44b9a7dd1f3555cdf7db2292246b384f8e9028b823ac1",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 15:44:05 GMT"
+        "lastModified": "Wed, 02 Dec 2026 14:39:29 GMT"
       },
       "metaStatus": "ok"
     },
@@ -14077,7 +14022,7 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/gitee/openharmony/arkui_ace_engine/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:40.156Z",
+            "fetchedAt": "2026-12-08T12:59:52.877Z",
             "sha256": "4818c1d2b3bac35598226a74d913ef78316943af161269363d9a84bb3da8dc28",
             "httpStatus": 200,
             "lastModified": "Fri, 03 Apr 2026 00:40:11 GMT"
@@ -14177,7 +14122,7 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/gitee/openharmony/arkui_ace_engine/activity.json",
-            "fetchedAt": "2026-11-29T01:42:40.190Z",
+            "fetchedAt": "2026-12-08T12:59:52.957Z",
             "sha256": "3b88bb823479537ca38c680c58a1bff18de644200012727621a3431266817620",
             "httpStatus": 200,
             "lastModified": "Fri, 03 Apr 2026 00:40:11 GMT"
@@ -14277,7 +14222,7 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/gitee/openharmony/arkui_ace_engine/participants.json",
-            "fetchedAt": "2026-11-29T01:42:40.219Z",
+            "fetchedAt": "2026-12-08T12:59:53.094Z",
             "sha256": "fdb3e2d58355cb251969c23064595451094b59108c9ee038d380e2fef46ed676",
             "httpStatus": 200,
             "lastModified": "Fri, 03 Apr 2026 00:40:11 GMT"
@@ -14372,7 +14317,7 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/gitee/openharmony/arkui_ace_engine/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:40.513Z",
+            "fetchedAt": "2026-12-08T12:59:53.102Z",
             "sha256": "c3c3aa5e3c0aa002063fc249f820eeab1303afb8e1934374bae647c066f54dbc",
             "httpStatus": 200,
             "lastModified": "Fri, 03 Apr 2026 00:40:11 GMT"
@@ -14482,7 +14427,7 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/gitee/openharmony/arkui_ace_engine/stars.json",
-            "fetchedAt": "2026-11-29T01:42:40.554Z",
+            "fetchedAt": "2026-12-08T12:59:53.255Z",
             "sha256": "240af447ca7ea19ff7ce416df3c3360813ae748f7e731c5f7658e3464db1b4a6",
             "httpStatus": 200,
             "lastModified": "Fri, 03 Apr 2026 00:40:11 GMT"
@@ -14577,7 +14522,7 @@
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/gitee/openharmony/arkui_ace_engine/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:40.579Z",
+            "fetchedAt": "2026-12-08T12:59:53.293Z",
             "sha256": "f7f5fad5720c40d118bdc233a5f0d68a41508bb3a5a6e397c5e209f05afde879",
             "httpStatus": 200,
             "lastModified": "Fri, 03 Apr 2026 00:40:11 GMT"
@@ -14595,7 +14540,7 @@
       "metaUpdatedAt": "2026-04-02T16:49:28.628Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/gitee/openharmony/arkui_ace_engine/meta.json",
-        "fetchedAt": "2026-11-29T01:42:40.125Z",
+        "fetchedAt": "2026-12-08T12:59:52.755Z",
         "sha256": "eb33b57cf989cb27edb11f5caa5dcdf76bf7730316267aa43d38d9d93aef994d",
         "httpStatus": 200,
         "lastModified": "Fri, 03 Apr 2026 00:40:11 GMT"
@@ -14610,7 +14555,7 @@
       "metrics": {
         "openrank": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
             {
               "month": "2024-12",
@@ -14716,21 +14661,26 @@
               "month": "2026-10",
               "value": 917.23,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 924.59,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/atomgit/openharmony/docs/openrank.json",
-            "fetchedAt": "2026-11-29T01:42:40.903Z",
-            "sha256": "cbd43db7823f4912edd14c15f0f4a577254736a7da814278cda9a44a78369d52",
+            "fetchedAt": "2026-12-08T12:59:53.445Z",
+            "sha256": "09d159fdaf3e8b842f486e8840d8161f42c1b9004ccd07ee0127a0c405c7025b",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 15:51:05 GMT"
+            "lastModified": "Wed, 02 Dec 2026 14:43:11 GMT"
           }
         },
         "activity": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
             {
               "month": "2024-12",
@@ -14836,21 +14786,26 @@
               "month": "2026-10",
               "value": 3932.93,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 4397.11,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/atomgit/openharmony/docs/activity.json",
-            "fetchedAt": "2026-11-29T01:42:40.944Z",
-            "sha256": "22e7ee9b464db9ffe8824ff086a2f69eb24989bbcf53eb0017fc278df51d6587",
+            "fetchedAt": "2026-12-08T12:59:53.592Z",
+            "sha256": "f7e14cfbfa5ce810e7fc22ab5a091ea9aa5bf48589eeb650523bbe09d3c1ea33",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 15:51:05 GMT"
+            "lastModified": "Wed, 02 Dec 2026 14:43:11 GMT"
           }
         },
         "participants": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
             {
               "month": "2024-12",
@@ -14956,21 +14911,26 @@
               "month": "2026-10",
               "value": 705,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 745,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/atomgit/openharmony/docs/participants.json",
-            "fetchedAt": "2026-11-29T01:42:40.975Z",
-            "sha256": "152277a4146ebaf91efacb984efe87c7cd1a66b95533eadac8cbe8392e86b735",
+            "fetchedAt": "2026-12-08T12:59:53.633Z",
+            "sha256": "af2b902ba966fb1c7cb29a5dbc0491e17ea85ce69886cc3e5ed9b6058c2d9027",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 15:51:05 GMT"
+            "lastModified": "Wed, 02 Dec 2026 14:43:11 GMT"
           }
         },
         "contributors": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
             {
               "month": "2025-07",
@@ -15051,21 +15011,26 @@
               "month": "2026-10",
               "value": 476,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 513,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/atomgit/openharmony/docs/contributors.json",
-            "fetchedAt": "2026-11-29T01:42:40.996Z",
-            "sha256": "e3cd14640a58baa7ec0828c091ea3a074943892c18c9b0db5b35556f063b9edc",
+            "fetchedAt": "2026-12-08T12:59:53.780Z",
+            "sha256": "bdabe463122cdeb141882c9ba66be587d5b043f326439048b603d695361b5c67",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 15:51:05 GMT"
+            "lastModified": "Wed, 02 Dec 2026 14:43:11 GMT"
           }
         },
         "stars": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
             {
               "month": "2025-04",
@@ -15151,21 +15116,26 @@
               "month": "2026-10",
               "value": 73,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 52,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/atomgit/openharmony/docs/stars.json",
-            "fetchedAt": "2026-11-29T01:42:41.297Z",
-            "sha256": "634654cd181df04c040b701282fa470797c5e424bac5761b938f72514405a7e0",
+            "fetchedAt": "2026-12-08T12:59:53.795Z",
+            "sha256": "6c9dc29d73a0da6c3cc17b6a723dfc7d0dcd3135f670de461e9f630d319a2f4f",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 15:51:05 GMT"
+            "lastModified": "Wed, 02 Dec 2026 14:43:11 GMT"
           }
         },
         "change_requests_accepted": {
           "status": "ok",
-          "latestMonth": "2026-10",
+          "latestMonth": "2026-11",
           "points": [
             {
               "month": "2025-07",
@@ -15246,16 +15216,21 @@
               "month": "2026-10",
               "value": 2405,
               "flags": []
+            },
+            {
+              "month": "2026-11",
+              "value": 2731,
+              "flags": []
             }
           ],
           "invalidMonths": [],
           "reason": null,
           "provenance": {
             "url": "https://oss.open-digger.cn/atomgit/openharmony/docs/change_requests_accepted.json",
-            "fetchedAt": "2026-11-29T01:42:41.344Z",
-            "sha256": "b0ddf0656119016636156078abe737e772f0919ef1f9c12c7e6afb6bc54407a4",
+            "fetchedAt": "2026-12-08T12:59:53.930Z",
+            "sha256": "8716c6cc0ec5541c5f594092ce87d1c3879bad2e47272933ba479b36ac6542c3",
             "httpStatus": 200,
-            "lastModified": "Mon, 02 Nov 2026 15:51:05 GMT"
+            "lastModified": "Wed, 02 Dec 2026 14:43:11 GMT"
           }
         }
       },
@@ -15267,13 +15242,13 @@
         "key": "atomgit:repo:4372488"
       },
       "key": "atomgit:repo:4372488",
-      "metaUpdatedAt": "2026-11-01T09:44:20.941Z",
+      "metaUpdatedAt": "2026-12-01T15:31:26.608Z",
       "metaProvenance": {
         "url": "https://oss.open-digger.cn/atomgit/openharmony/docs/meta.json",
-        "fetchedAt": "2026-11-29T01:42:40.609Z",
-        "sha256": "929faac4f1817c44aee9c36d50615945740556abe2040843ab4136b3c95308fd",
+        "fetchedAt": "2026-12-08T12:59:53.432Z",
+        "sha256": "465b342cb7342a598471209565924559cc537b2d9db7c48d80b80a982e3dc161",
         "httpStatus": 200,
-        "lastModified": "Mon, 02 Nov 2026 15:51:05 GMT"
+        "lastModified": "Wed, 02 Dec 2026 14:43:11 GMT"
       },
       "metaStatus": "ok"
     }
