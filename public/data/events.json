@@ -1,8 +1,84 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T14:28:43.073420Z",
+  "generatedAt": "2026-12-09T00:59:33.471515Z",
   "retentionDays": 90,
   "events": [
+    {
+      "id": "b50f60052b4ac78ed7b4",
+      "title": "Kubernetes · v1.35.12",
+      "summary": "See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-announce). Additional binary downloads are linked in the [CHANGELOG](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.35.md). See the [CHANGELOG](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.35.md) for more details.",
+      "category": "release",
+      "severity": "info",
+      "occurredAt": "2026-12-09T00:35:58Z",
+      "collectedAt": "2026-12-09T00:59:29.077798Z",
+      "source": "Kubernetes",
+      "sourceId": "release-kubernetes",
+      "sourceUrl": "https://github.com/kubernetes/kubernetes/releases/tag/v1.35.12",
+      "repository": "kubernetes/kubernetes",
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "Kubernetes"
+      ]
+    },
+    {
+      "id": "6af9f59bd38e88de91f9",
+      "title": "Kubernetes · v1.36.8",
+      "summary": "See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-announce). Additional binary downloads are linked in the [CHANGELOG](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.36.md). See the [CHANGELOG](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.36.md) for more details.",
+      "category": "release",
+      "severity": "info",
+      "occurredAt": "2026-12-09T00:35:03Z",
+      "collectedAt": "2026-12-09T00:59:29.077773Z",
+      "source": "Kubernetes",
+      "sourceId": "release-kubernetes",
+      "sourceUrl": "https://github.com/kubernetes/kubernetes/releases/tag/v1.36.8",
+      "repository": "kubernetes/kubernetes",
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "Kubernetes"
+      ]
+    },
+    {
+      "id": "6db4abf9ee821284c29e",
+      "title": "Kubernetes · v1.37.4",
+      "summary": "See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-announce). Additional binary downloads are linked in the [CHANGELOG](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.37.md). See the [CHANGELOG](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.37.md) for more details.",
+      "category": "release",
+      "severity": "info",
+      "occurredAt": "2026-12-09T00:34:31Z",
+      "collectedAt": "2026-12-09T00:59:29.077721Z",
+      "source": "Kubernetes",
+      "sourceId": "release-kubernetes",
+      "sourceUrl": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.4",
+      "repository": "kubernetes/kubernetes",
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "Kubernetes"
+      ]
+    },
+    {
+      "id": "5a1c73bedd871c36f9a9",
+      "title": "VS Code · 1.149.1",
+      "summary": "https://code.visualstudio.com/updates/v1_149",
+      "category": "release",
+      "severity": "info",
+      "occurredAt": "2026-12-08T18:25:41Z",
+      "collectedAt": "2026-12-09T00:59:30.655621Z",
+      "source": "VS Code",
+      "sourceId": "release-vscode",
+      "sourceUrl": "https://github.com/microsoft/vscode/releases/tag/1.149.1",
+      "repository": "microsoft/vscode",
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "VS Code"
+      ]
+    },
     {
       "id": "02aae49c2af3b550d9b8",
       "title": "Is your language runtime part of the app or part of the platform?",
@@ -2556,8 +2632,8 @@
       "name": "Kubernetes",
       "url": "https://api.github.com/repos/kubernetes/kubernetes/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-08T14:28:36.840682Z",
-      "lastSuccess": "2026-12-08T14:28:37.311747Z",
+      "lastAttempt": "2026-12-09T00:59:28.794871Z",
+      "lastSuccess": "2026-12-09T00:59:29.077890Z",
       "count": 7,
       "status": "ok"
     },
@@ -2566,8 +2642,8 @@
       "name": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-08T14:28:37.461846Z",
-      "lastSuccess": "2026-12-08T14:28:38.149563Z",
+      "lastAttempt": "2026-12-09T00:59:29.228006Z",
+      "lastSuccess": "2026-12-09T00:59:29.658705Z",
       "count": 10,
       "status": "ok"
     },
@@ -2576,8 +2652,8 @@
       "name": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-08T14:28:38.299668Z",
-      "lastSuccess": "2026-12-08T14:28:38.941884Z",
+      "lastAttempt": "2026-12-09T00:59:29.808845Z",
+      "lastSuccess": "2026-12-09T00:59:30.233275Z",
       "count": 10,
       "status": "ok"
     },
@@ -2586,8 +2662,8 @@
       "name": "VS Code",
       "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-08T14:28:39.092004Z",
-      "lastSuccess": "2026-12-08T14:28:39.629060Z",
+      "lastAttempt": "2026-12-09T00:59:30.383406Z",
+      "lastSuccess": "2026-12-09T00:59:30.655775Z",
       "count": 10,
       "status": "ok"
     },
@@ -2596,8 +2672,8 @@
       "name": "Rust",
       "url": "https://api.github.com/repos/rust-lang/rust/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-08T14:28:39.779149Z",
-      "lastSuccess": "2026-12-08T14:28:40.283364Z",
+      "lastAttempt": "2026-12-09T00:59:30.805977Z",
+      "lastSuccess": "2026-12-09T00:59:31.176575Z",
       "count": 10,
       "status": "ok"
     },
@@ -2606,8 +2682,8 @@
       "name": "DuckDB",
       "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-08T14:28:40.433490Z",
-      "lastSuccess": "2026-12-08T14:28:41.205448Z",
+      "lastAttempt": "2026-12-09T00:59:31.326757Z",
+      "lastSuccess": "2026-12-09T00:59:31.814252Z",
       "count": 10,
       "status": "ok"
     },
@@ -2616,8 +2692,8 @@
       "name": "OpenSSF",
       "url": "https://openssf.org/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-08T14:28:41.355569Z",
-      "lastSuccess": "2026-12-08T14:28:42.042393Z",
+      "lastAttempt": "2026-12-09T00:59:31.964435Z",
+      "lastSuccess": "2026-12-09T00:59:32.575561Z",
       "count": 10,
       "status": "ok"
     },
@@ -2626,8 +2702,8 @@
       "name": "CNCF",
       "url": "https://www.cncf.io/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-08T14:28:42.192518Z",
-      "lastSuccess": "2026-12-08T14:28:42.403574Z",
+      "lastAttempt": "2026-12-09T00:59:32.725724Z",
+      "lastSuccess": "2026-12-09T00:59:32.931820Z",
       "count": 10,
       "status": "ok"
     },
@@ -2636,8 +2712,8 @@
       "name": "OpenDipper 编辑录入",
       "url": "https://api.github.com/repos/X-lab2017/open-dipper/issues?labels=event-approved&state=open&per_page=100",
       "kind": "github-issues",
-      "lastAttempt": "2026-12-08T14:28:42.553677Z",
-      "lastSuccess": "2026-12-08T14:28:42.922869Z",
+      "lastAttempt": "2026-12-09T00:59:33.082021Z",
+      "lastSuccess": "2026-12-09T00:59:33.320774Z",
       "count": 0,
       "status": "ok"
     }
