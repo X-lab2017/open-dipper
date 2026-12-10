@@ -1,8 +1,46 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T04:10:04.841475Z",
+  "generatedAt": "2026-12-10T15:27:59.781253Z",
   "retentionDays": 90,
   "events": [
+    {
+      "id": "04f66c60fb8159b6715d",
+      "title": "More than fake nodes: Who uses KWOK and how",
+      "summary": "It started with a poster At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, Dibyo Mukherjee, Lead Software Engineer at Adobe, presented a poster on November 11: Snapshot, Replay, Verify: A KWOK CI Pattern...",
+      "category": "research",
+      "severity": "info",
+      "occurredAt": "2026-12-10T14:00:00Z",
+      "collectedAt": "2026-12-10T15:27:59.164436Z",
+      "source": "CNCF",
+      "sourceId": "cncf",
+      "sourceUrl": "https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "CNCF"
+      ]
+    },
+    {
+      "id": "cb3216750057be9da91d",
+      "title": "Federated anchors: Simplifying Linkerd multicluster trust and certificate rotation",
+      "summary": "Trust is the beating heart of Linkerd. OK, fine, we can be a little less dramatic about that. But one of the most important things that Linkerd does is set things up to allow microservices to...",
+      "category": "research",
+      "severity": "info",
+      "occurredAt": "2026-12-10T12:00:00Z",
+      "collectedAt": "2026-12-10T15:27:59.164473Z",
+      "source": "CNCF",
+      "sourceId": "cncf",
+      "sourceUrl": "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "CNCF"
+      ]
+    },
     {
       "id": "151d37440eee56417b81",
       "title": "Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines",
@@ -2708,8 +2746,8 @@
       "name": "Kubernetes",
       "url": "https://api.github.com/repos/kubernetes/kubernetes/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-10T04:09:58.058362Z",
-      "lastSuccess": "2026-12-10T04:09:58.575399Z",
+      "lastAttempt": "2026-12-10T15:27:54.297599Z",
+      "lastSuccess": "2026-12-10T15:27:54.703737Z",
       "count": 6,
       "status": "ok"
     },
@@ -2718,8 +2756,8 @@
       "name": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-10T04:09:58.725531Z",
-      "lastSuccess": "2026-12-10T04:09:59.691896Z",
+      "lastAttempt": "2026-12-10T15:27:54.853839Z",
+      "lastSuccess": "2026-12-10T15:27:55.442827Z",
       "count": 10,
       "status": "ok"
     },
@@ -2728,8 +2766,8 @@
       "name": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-10T04:09:59.842023Z",
-      "lastSuccess": "2026-12-10T04:10:00.656934Z",
+      "lastAttempt": "2026-12-10T15:27:55.592982Z",
+      "lastSuccess": "2026-12-10T15:27:56.118864Z",
       "count": 10,
       "status": "ok"
     },
@@ -2738,8 +2776,8 @@
       "name": "VS Code",
       "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-10T04:10:00.807046Z",
-      "lastSuccess": "2026-12-10T04:10:01.275877Z",
+      "lastAttempt": "2026-12-10T15:27:56.268988Z",
+      "lastSuccess": "2026-12-10T15:27:56.717192Z",
       "count": 10,
       "status": "ok"
     },
@@ -2748,8 +2786,8 @@
       "name": "Rust",
       "url": "https://api.github.com/repos/rust-lang/rust/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-10T04:10:01.426013Z",
-      "lastSuccess": "2026-12-10T04:10:02.003684Z",
+      "lastAttempt": "2026-12-10T15:27:56.867338Z",
+      "lastSuccess": "2026-12-10T15:27:57.227903Z",
       "count": 10,
       "status": "ok"
     },
@@ -2758,8 +2796,8 @@
       "name": "DuckDB",
       "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-10T04:10:02.153824Z",
-      "lastSuccess": "2026-12-10T04:10:03.143400Z",
+      "lastAttempt": "2026-12-10T15:27:57.378006Z",
+      "lastSuccess": "2026-12-10T15:27:58.062091Z",
       "count": 10,
       "status": "ok"
     },
@@ -2768,8 +2806,8 @@
       "name": "OpenSSF",
       "url": "https://openssf.org/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-10T04:10:03.293534Z",
-      "lastSuccess": "2026-12-10T04:10:03.886347Z",
+      "lastAttempt": "2026-12-10T15:27:58.212194Z",
+      "lastSuccess": "2026-12-10T15:27:58.911008Z",
       "count": 10,
       "status": "ok"
     },
@@ -2778,8 +2816,8 @@
       "name": "CNCF",
       "url": "https://www.cncf.io/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-10T04:10:04.036474Z",
-      "lastSuccess": "2026-12-10T04:10:04.202684Z",
+      "lastAttempt": "2026-12-10T15:27:59.061115Z",
+      "lastSuccess": "2026-12-10T15:27:59.164697Z",
       "count": 10,
       "status": "ok"
     },
@@ -2788,8 +2826,8 @@
       "name": "OpenDipper 编辑录入",
       "url": "https://api.github.com/repos/X-lab2017/open-dipper/issues?labels=event-approved&state=open&per_page=100",
       "kind": "github-issues",
-      "lastAttempt": "2026-12-10T04:10:04.352811Z",
-      "lastSuccess": "2026-12-10T04:10:04.690692Z",
+      "lastAttempt": "2026-12-10T15:27:59.314817Z",
+      "lastSuccess": "2026-12-10T15:27:59.630749Z",
       "count": 0,
       "status": "ok"
     }
