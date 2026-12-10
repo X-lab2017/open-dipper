@@ -1,8 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T15:27:59.781253Z",
+  "generatedAt": "2026-12-10T19:43:44.136070Z",
   "retentionDays": 90,
   "events": [
+    {
+      "id": "5689a7bb0948ec8dcdf8",
+      "title": "Case Study: CloudNativePG Strengthens Security with OSPS Baseline and Gemara",
+      "summary": "Through the Spring 2026 Security Slam, CloudNativePG used the OSPS Baseline, Security Insights, and Gemara to organize its security documentation, complete a public self-assessment, and automate recurring Baseline checks.",
+      "category": "security",
+      "severity": "info",
+      "occurredAt": "2026-12-10T18:26:12Z",
+      "collectedAt": "2026-12-10T19:43:43.206642Z",
+      "source": "OpenSSF",
+      "sourceId": "openssf",
+      "sourceUrl": "https://openssf.org/blog/2026/12/10/case-study-cloudnativepg-strengthens-security-with-osps-baseline-and-gemara/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "OpenSSF"
+      ]
+    },
     {
       "id": "04f66c60fb8159b6715d",
       "title": "More than fake nodes: Who uses KWOK and how",
@@ -2746,8 +2765,8 @@
       "name": "Kubernetes",
       "url": "https://api.github.com/repos/kubernetes/kubernetes/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-10T15:27:54.297599Z",
-      "lastSuccess": "2026-12-10T15:27:54.703737Z",
+      "lastAttempt": "2026-12-10T19:43:38.270315Z",
+      "lastSuccess": "2026-12-10T19:43:38.673702Z",
       "count": 6,
       "status": "ok"
     },
@@ -2756,8 +2775,8 @@
       "name": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-10T15:27:54.853839Z",
-      "lastSuccess": "2026-12-10T15:27:55.442827Z",
+      "lastAttempt": "2026-12-10T19:43:38.823865Z",
+      "lastSuccess": "2026-12-10T19:43:39.731803Z",
       "count": 10,
       "status": "ok"
     },
@@ -2766,8 +2785,8 @@
       "name": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-10T15:27:55.592982Z",
-      "lastSuccess": "2026-12-10T15:27:56.118864Z",
+      "lastAttempt": "2026-12-10T19:43:39.881952Z",
+      "lastSuccess": "2026-12-10T19:43:40.428791Z",
       "count": 10,
       "status": "ok"
     },
@@ -2776,8 +2795,8 @@
       "name": "VS Code",
       "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-10T15:27:56.268988Z",
-      "lastSuccess": "2026-12-10T15:27:56.717192Z",
+      "lastAttempt": "2026-12-10T19:43:40.578946Z",
+      "lastSuccess": "2026-12-10T19:43:40.984416Z",
       "count": 10,
       "status": "ok"
     },
@@ -2786,8 +2805,8 @@
       "name": "Rust",
       "url": "https://api.github.com/repos/rust-lang/rust/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-10T15:27:56.867338Z",
-      "lastSuccess": "2026-12-10T15:27:57.227903Z",
+      "lastAttempt": "2026-12-10T19:43:41.134556Z",
+      "lastSuccess": "2026-12-10T19:43:41.528984Z",
       "count": 10,
       "status": "ok"
     },
@@ -2796,8 +2815,8 @@
       "name": "DuckDB",
       "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-10T15:27:57.378006Z",
-      "lastSuccess": "2026-12-10T15:27:58.062091Z",
+      "lastAttempt": "2026-12-10T19:43:41.679115Z",
+      "lastSuccess": "2026-12-10T19:43:42.379266Z",
       "count": 10,
       "status": "ok"
     },
@@ -2806,8 +2825,8 @@
       "name": "OpenSSF",
       "url": "https://openssf.org/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-10T15:27:58.212194Z",
-      "lastSuccess": "2026-12-10T15:27:58.911008Z",
+      "lastAttempt": "2026-12-10T19:43:42.529421Z",
+      "lastSuccess": "2026-12-10T19:43:43.206963Z",
       "count": 10,
       "status": "ok"
     },
@@ -2816,8 +2835,8 @@
       "name": "CNCF",
       "url": "https://www.cncf.io/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-10T15:27:59.061115Z",
-      "lastSuccess": "2026-12-10T15:27:59.164697Z",
+      "lastAttempt": "2026-12-10T19:43:43.357129Z",
+      "lastSuccess": "2026-12-10T19:43:43.465266Z",
       "count": 10,
       "status": "ok"
     },
@@ -2826,8 +2845,8 @@
       "name": "OpenDipper 编辑录入",
       "url": "https://api.github.com/repos/X-lab2017/open-dipper/issues?labels=event-approved&state=open&per_page=100",
       "kind": "github-issues",
-      "lastAttempt": "2026-12-10T15:27:59.314817Z",
-      "lastSuccess": "2026-12-10T15:27:59.630749Z",
+      "lastAttempt": "2026-12-10T19:43:43.615438Z",
+      "lastSuccess": "2026-12-10T19:43:43.985336Z",
       "count": 0,
       "status": "ok"
     }
