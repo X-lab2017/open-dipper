@@ -1,8 +1,84 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T11:28:28.729691Z",
+  "generatedAt": "2026-12-15T20:25:52.993963Z",
   "retentionDays": 90,
   "events": [
+    {
+      "id": "3de26ce7eafb523c2987",
+      "title": "What’s on the agenda in Barcelona? The KubeCon + CloudNativeCon Europe 2027 schedule is live",
+      "summary": "What happens when AI agents become another workload that platform teams need to manage? How do we balance the growing demand for compute with the realities of infrastructure costs? And how do we maintain trust and...",
+      "category": "research",
+      "severity": "info",
+      "occurredAt": "2026-12-15T16:27:28Z",
+      "collectedAt": "2026-12-15T20:25:52.393411Z",
+      "source": "CNCF",
+      "sourceId": "cncf",
+      "sourceUrl": "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "CNCF"
+      ]
+    },
+    {
+      "id": "ff0bf8bc51fc8d441f6b",
+      "title": "What’s in the SOSS? Podcast #79 – S3E31 2026 Year End Wrap Up: The Guest Who Changed Your Mind",
+      "summary": "In the Season 3 finale of What's in the SOSS?, CRob, Sally Cooper, and Yesenia Yser look back at the guest moments that changed their minds, from AI-powered vulnerability finding and model signing to the EU Cyber Resilience Act, the OSPS Baseline, and mentorship, and share their 2027 guest wish lists.",
+      "category": "security",
+      "severity": "info",
+      "occurredAt": "2026-12-15T15:02:34Z",
+      "collectedAt": "2026-12-15T20:25:52.131195Z",
+      "source": "OpenSSF",
+      "sourceId": "openssf",
+      "sourceUrl": "https://openssf.org/podcast/2026/12/15/whats-in-the-soss-podcast-79-s3e31-2026-year-end-wrap-up-the-guest-who-changed-your-mind/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "OpenSSF"
+      ]
+    },
+    {
+      "id": "a860d66ac699a64c7e0a",
+      "title": "VS Code · 1.151",
+      "summary": "https://code.visualstudio.com/updates/v1_151",
+      "category": "release",
+      "severity": "info",
+      "occurredAt": "2026-12-15T13:29:50Z",
+      "collectedAt": "2026-12-15T20:25:49.716326Z",
+      "source": "VS Code",
+      "sourceId": "release-vscode",
+      "sourceUrl": "https://github.com/microsoft/vscode/releases/tag/1.151.0",
+      "repository": "microsoft/vscode",
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "VS Code"
+      ]
+    },
+    {
+      "id": "2fb353cda89378fb2a18",
+      "title": "The platform must account for what its agents do",
+      "summary": "Implementing the Safe Operating Model with cloud native technologies In our previous article, The boundary problem in agentic AI is a platform problem, we established that bounded autonomy is a property of the platform an agent...",
+      "category": "research",
+      "severity": "info",
+      "occurredAt": "2026-12-15T12:30:00Z",
+      "collectedAt": "2026-12-15T20:25:52.393450Z",
+      "source": "CNCF",
+      "sourceId": "cncf",
+      "sourceUrl": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "CNCF"
+      ]
+    },
     {
       "id": "16c3b3277d73ef08ae2a",
       "title": "What carries over from NGINX to Gateway API, and what comes next",
@@ -2822,8 +2898,8 @@
       "name": "Kubernetes",
       "url": "https://api.github.com/repos/kubernetes/kubernetes/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-15T11:28:23.122099Z",
-      "lastSuccess": "2026-12-15T11:28:23.494704Z",
+      "lastAttempt": "2026-12-15T20:25:47.647361Z",
+      "lastSuccess": "2026-12-15T20:25:47.993986Z",
       "count": 6,
       "status": "ok"
     },
@@ -2832,8 +2908,8 @@
       "name": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-15T11:28:23.644865Z",
-      "lastSuccess": "2026-12-15T11:28:24.291591Z",
+      "lastAttempt": "2026-12-15T20:25:48.144118Z",
+      "lastSuccess": "2026-12-15T20:25:48.737121Z",
       "count": 10,
       "status": "ok"
     },
@@ -2842,8 +2918,8 @@
       "name": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-15T11:28:24.441703Z",
-      "lastSuccess": "2026-12-15T11:28:25.025722Z",
+      "lastAttempt": "2026-12-15T20:25:48.887252Z",
+      "lastSuccess": "2026-12-15T20:25:49.268378Z",
       "count": 10,
       "status": "ok"
     },
@@ -2852,8 +2928,8 @@
       "name": "VS Code",
       "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-15T11:28:25.175858Z",
-      "lastSuccess": "2026-12-15T11:28:25.625066Z",
+      "lastAttempt": "2026-12-15T20:25:49.418527Z",
+      "lastSuccess": "2026-12-15T20:25:49.716459Z",
       "count": 10,
       "status": "ok"
     },
@@ -2862,8 +2938,8 @@
       "name": "Rust",
       "url": "https://api.github.com/repos/rust-lang/rust/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-15T11:28:25.775194Z",
-      "lastSuccess": "2026-12-15T11:28:26.196327Z",
+      "lastAttempt": "2026-12-15T20:25:49.866613Z",
+      "lastSuccess": "2026-12-15T20:25:50.188232Z",
       "count": 10,
       "status": "ok"
     },
@@ -2872,8 +2948,8 @@
       "name": "DuckDB",
       "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-15T11:28:26.346575Z",
-      "lastSuccess": "2026-12-15T11:28:26.928418Z",
+      "lastAttempt": "2026-12-15T20:25:50.338368Z",
+      "lastSuccess": "2026-12-15T20:25:50.815730Z",
       "count": 10,
       "status": "ok"
     },
@@ -2882,8 +2958,8 @@
       "name": "OpenSSF",
       "url": "https://openssf.org/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-15T11:28:27.078546Z",
-      "lastSuccess": "2026-12-15T11:28:27.721567Z",
+      "lastAttempt": "2026-12-15T20:25:50.965910Z",
+      "lastSuccess": "2026-12-15T20:25:52.131481Z",
       "count": 10,
       "status": "ok"
     },
@@ -2892,8 +2968,8 @@
       "name": "CNCF",
       "url": "https://www.cncf.io/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-15T11:28:27.871685Z",
-      "lastSuccess": "2026-12-15T11:28:28.074075Z",
+      "lastAttempt": "2026-12-15T20:25:52.281618Z",
+      "lastSuccess": "2026-12-15T20:25:52.393676Z",
       "count": 10,
       "status": "ok"
     },
@@ -2902,8 +2978,8 @@
       "name": "OpenDipper 编辑录入",
       "url": "https://api.github.com/repos/X-lab2017/open-dipper/issues?labels=event-approved&state=open&per_page=100",
       "kind": "github-issues",
-      "lastAttempt": "2026-12-15T11:28:28.224212Z",
-      "lastSuccess": "2026-12-15T11:28:28.578944Z",
+      "lastAttempt": "2026-12-15T20:25:52.543816Z",
+      "lastSuccess": "2026-12-15T20:25:52.843197Z",
       "count": 0,
       "status": "ok"
     }
