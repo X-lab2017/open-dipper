@@ -1,8 +1,46 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T15:50:10.166095Z",
+  "generatedAt": "2026-12-15T11:28:28.729691Z",
   "retentionDays": 90,
   "events": [
+    {
+      "id": "16c3b3277d73ef08ae2a",
+      "title": "What carries over from NGINX to Gateway API, and what comes next",
+      "summary": "For many Kubernetes teams, NGINX has been the front door for years. Usually, it got there through an Ingress controller. Now Kubernetes teams are exploring transitioning from the Ingress API to Gateway API, per CNCF’s recommendation,...",
+      "category": "research",
+      "severity": "info",
+      "occurredAt": "2026-12-14T21:54:37Z",
+      "collectedAt": "2026-12-15T11:28:28.073751Z",
+      "source": "CNCF",
+      "sourceId": "cncf",
+      "sourceUrl": "https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "CNCF"
+      ]
+    },
+    {
+      "id": "a3a615ccd47a1bc676e9",
+      "title": "Tech Talk Recap: How Upstream Contribution Minimizes Technical Debt and Streamlines CRA Reporting",
+      "summary": "In a recent OpenSSF Tech Talk moderated by Adrienn Lawson (Lead Quantitative Researcher, Linux Foundation Research), open source leaders from Ericsson (Jan Melen, General Manager of Ericsson Software Technology in Finland, and Kashif Khan, Principal Open Source Architect) and ActiveState (Moris Chen, VP of Customer Success) broke down why maintaining private forks creates unsustainable technical debt, and how shifting to an \"upstream-first\" model",
+      "category": "security",
+      "severity": "info",
+      "occurredAt": "2026-12-14T16:15:15Z",
+      "collectedAt": "2026-12-15T11:28:27.721204Z",
+      "source": "OpenSSF",
+      "sourceId": "openssf",
+      "sourceUrl": "https://openssf.org/blog/2026/12/14/tech-talk-recap-how-upstream-contribution-minimizes-technical-debt-and-streamlines-cra-reporting/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "OpenSSF"
+      ]
+    },
     {
       "id": "7efc0a43fbb88b1d2a6e",
       "title": "Prompt injection evals: Six models, one boundary, nothing left the company",
@@ -2776,25 +2814,6 @@
       "tags": [
         "vLLM"
       ]
-    },
-    {
-      "id": "c1036bbcbba51b57db11",
-      "title": "VS Code · 1.138.0",
-      "summary": "https://code.visualstudio.com/updates/v1_138",
-      "category": "release",
-      "severity": "info",
-      "occurredAt": "2026-09-16T07:14:47Z",
-      "collectedAt": "2026-10-24T23:49:24.480506Z",
-      "source": "VS Code",
-      "sourceId": "release-vscode",
-      "sourceUrl": "https://github.com/microsoft/vscode/releases/tag/1.138.0",
-      "repository": "microsoft/vscode",
-      "provenance": "automatic",
-      "location": null,
-      "reviewStatus": "source-published",
-      "tags": [
-        "VS Code"
-      ]
     }
   ],
   "sources": [
@@ -2803,8 +2822,8 @@
       "name": "Kubernetes",
       "url": "https://api.github.com/repos/kubernetes/kubernetes/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-14T15:50:02.439502Z",
-      "lastSuccess": "2026-12-14T15:50:03.046462Z",
+      "lastAttempt": "2026-12-15T11:28:23.122099Z",
+      "lastSuccess": "2026-12-15T11:28:23.494704Z",
       "count": 6,
       "status": "ok"
     },
@@ -2813,8 +2832,8 @@
       "name": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-14T15:50:03.196565Z",
-      "lastSuccess": "2026-12-14T15:50:04.061720Z",
+      "lastAttempt": "2026-12-15T11:28:23.644865Z",
+      "lastSuccess": "2026-12-15T11:28:24.291591Z",
       "count": 10,
       "status": "ok"
     },
@@ -2823,8 +2842,8 @@
       "name": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-14T15:50:04.211827Z",
-      "lastSuccess": "2026-12-14T15:50:05.026110Z",
+      "lastAttempt": "2026-12-15T11:28:24.441703Z",
+      "lastSuccess": "2026-12-15T11:28:25.025722Z",
       "count": 10,
       "status": "ok"
     },
@@ -2833,8 +2852,8 @@
       "name": "VS Code",
       "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-14T15:50:05.176229Z",
-      "lastSuccess": "2026-12-14T15:50:05.748999Z",
+      "lastAttempt": "2026-12-15T11:28:25.175858Z",
+      "lastSuccess": "2026-12-15T11:28:25.625066Z",
       "count": 10,
       "status": "ok"
     },
@@ -2843,8 +2862,8 @@
       "name": "Rust",
       "url": "https://api.github.com/repos/rust-lang/rust/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-14T15:50:05.899097Z",
-      "lastSuccess": "2026-12-14T15:50:06.471773Z",
+      "lastAttempt": "2026-12-15T11:28:25.775194Z",
+      "lastSuccess": "2026-12-15T11:28:26.196327Z",
       "count": 10,
       "status": "ok"
     },
@@ -2853,8 +2872,8 @@
       "name": "DuckDB",
       "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-14T15:50:06.621870Z",
-      "lastSuccess": "2026-12-14T15:50:07.451948Z",
+      "lastAttempt": "2026-12-15T11:28:26.346575Z",
+      "lastSuccess": "2026-12-15T11:28:26.928418Z",
       "count": 10,
       "status": "ok"
     },
@@ -2863,8 +2882,8 @@
       "name": "OpenSSF",
       "url": "https://openssf.org/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-14T15:50:07.602044Z",
-      "lastSuccess": "2026-12-14T15:50:08.294787Z",
+      "lastAttempt": "2026-12-15T11:28:27.078546Z",
+      "lastSuccess": "2026-12-15T11:28:27.721567Z",
       "count": 10,
       "status": "ok"
     },
@@ -2873,8 +2892,8 @@
       "name": "CNCF",
       "url": "https://www.cncf.io/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-14T15:50:08.444908Z",
-      "lastSuccess": "2026-12-14T15:50:08.744323Z",
+      "lastAttempt": "2026-12-15T11:28:27.871685Z",
+      "lastSuccess": "2026-12-15T11:28:28.074075Z",
       "count": 10,
       "status": "ok"
     },
@@ -2883,8 +2902,8 @@
       "name": "OpenDipper 编辑录入",
       "url": "https://api.github.com/repos/X-lab2017/open-dipper/issues?labels=event-approved&state=open&per_page=100",
       "kind": "github-issues",
-      "lastAttempt": "2026-12-14T15:50:08.894456Z",
-      "lastSuccess": "2026-12-14T15:50:10.015473Z",
+      "lastAttempt": "2026-12-15T11:28:28.224212Z",
+      "lastSuccess": "2026-12-15T11:28:28.578944Z",
       "count": 0,
       "status": "ok"
     }
