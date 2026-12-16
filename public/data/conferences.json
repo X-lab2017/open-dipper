@@ -5,8 +5,8 @@
       "id": "ccf",
       "name": "Conference Partner",
       "url": "https://www.myhuiban.com/conferences/ccf",
-      "sourceUpdatedAt": "2026-12-14T23:17:27+00:00",
-      "capturedAt": "2026-12-15",
+      "sourceUpdatedAt": "2026-12-16T01:29:28+00:00",
+      "capturedAt": "2026-12-16",
       "count": 392
     },
     {
@@ -30,10 +30,10 @@
       "count": 264
     }
   ],
-  "sourceUpdatedAt": "2026-12-14T23:17:27+00:00",
-  "capturedAt": "2026-12-15",
-  "sourceCommit": "c6fabe6db2552186279a367b31d3368f48810391",
-  "sourceSha256": "09426ff96f21220120c034d51ee0d2c9a47e237d705c85ffede4879c7b8a2b28",
+  "sourceUpdatedAt": "2026-12-16T01:29:28+00:00",
+  "capturedAt": "2026-12-16",
+  "sourceCommit": "938f1e2c65e5a4f4e50e0bb4e5fcdeb7498606d4",
+  "sourceSha256": "44e06de961e8748891b56f1cc5a5a5c650fc136809ac321b3b0864da8ba9ede9",
   "geographySource": "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_populated_places_simple.geojson",
   "rankSource": "https://www.ccf.org.cn/Academic_Evaluation/By_category/",
   "rankVerification": "Third-party labels; not independently reconciled against the full CCF seventh edition.",
@@ -175,19 +175,19 @@
       "rank": "A",
       "kind": "academic",
       "topic": "security",
-      "startsAt": "2026-11-15",
-      "submissionDate": "2026-04-22",
-      "notificationDate": "2026-07-17",
-      "location": "The Hague, The Netherlands",
-      "countryCode": "NLD",
+      "startsAt": "2027-10-11",
+      "submissionDate": "2027-04-12",
+      "notificationDate": "2027-07-14",
+      "location": "Atlanta, Georgia, USA",
+      "countryCode": "USA",
       "point": {
-        "city": "The Hague",
-        "longitude": 4.269961,
-        "latitude": 52.080037,
-        "naturalEarthId": 1159149457
+        "city": "Atlanta",
+        "longitude": -84.367642,
+        "latitude": 33.739457,
+        "naturalEarthId": 1159151489
       },
       "url": "https://www.myhuiban.com/conference/290",
-      "updatedAt": "2025-12-18",
+      "updatedAt": "2026-12-15",
       "extended": false,
       "source": "Conference Partner (myhuiban.com)",
       "sourceKey": "ccf"
@@ -782,11 +782,16 @@
       "startsAt": "2027-10-18",
       "submissionDate": "2026-08-26",
       "notificationDate": "2026-11-19",
-      "location": "to be updated",
-      "countryCode": null,
-      "point": null,
+      "location": "Athens, Greece",
+      "countryCode": "GRC",
+      "point": {
+        "city": "Athens",
+        "longitude": 23.731375,
+        "latitude": 37.985272,
+        "naturalEarthId": 1159151545
+      },
       "url": "https://www.myhuiban.com/conference/104",
-      "updatedAt": "2026-08-04",
+      "updatedAt": "2026-12-15",
       "extended": false,
       "source": "Conference Partner (myhuiban.com)",
       "sourceKey": "ccf"

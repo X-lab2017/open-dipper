@@ -1,8 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T05:14:47.892291Z",
+  "generatedAt": "2026-12-16T12:33:13.069576Z",
   "retentionDays": 90,
   "events": [
+    {
+      "id": "4496f7b477484b5dc364",
+      "title": "The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem",
+      "summary": "KubeCon + CloudNativeCon North America 2026 in Salt Lake City marked an important milestone for the CNCF Neurodiversity community: one year of building connections, raising awareness, sharing experiences, and working towards a more inclusive cloud native...",
+      "category": "research",
+      "severity": "info",
+      "occurredAt": "2026-12-16T12:30:00Z",
+      "collectedAt": "2026-12-16T12:33:12.483448Z",
+      "source": "CNCF",
+      "sourceId": "cncf",
+      "sourceUrl": "https://www.cncf.io/blog/2026/12/16/the-neuroinclusive-social-contract-one-year-of-neurodiversity-in-the-cloud-native-ecosystem/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "CNCF"
+      ]
+    },
     {
       "id": "a8629c82aa869e4acf17",
       "title": "Why upstream-downstream collaboration is critical for the CRA to succeed | Tech Talk",
@@ -2917,8 +2936,8 @@
       "name": "Kubernetes",
       "url": "https://api.github.com/repos/kubernetes/kubernetes/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-16T05:14:42.696956Z",
-      "lastSuccess": "2026-12-16T05:14:43.034633Z",
+      "lastAttempt": "2026-12-16T12:33:06.872424Z",
+      "lastSuccess": "2026-12-16T12:33:07.255611Z",
       "count": 6,
       "status": "ok"
     },
@@ -2927,8 +2946,8 @@
       "name": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-16T05:14:43.184751Z",
-      "lastSuccess": "2026-12-16T05:14:43.708715Z",
+      "lastAttempt": "2026-12-16T12:33:07.405748Z",
+      "lastSuccess": "2026-12-16T12:33:08.124302Z",
       "count": 10,
       "status": "ok"
     },
@@ -2937,8 +2956,8 @@
       "name": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-16T05:14:43.858860Z",
-      "lastSuccess": "2026-12-16T05:14:44.317465Z",
+      "lastAttempt": "2026-12-16T12:33:08.274449Z",
+      "lastSuccess": "2026-12-16T12:33:08.941660Z",
       "count": 10,
       "status": "ok"
     },
@@ -2947,8 +2966,8 @@
       "name": "VS Code",
       "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-16T05:14:44.467598Z",
-      "lastSuccess": "2026-12-16T05:14:44.839449Z",
+      "lastAttempt": "2026-12-16T12:33:09.091781Z",
+      "lastSuccess": "2026-12-16T12:33:09.460405Z",
       "count": 10,
       "status": "ok"
     },
@@ -2957,8 +2976,8 @@
       "name": "Rust",
       "url": "https://api.github.com/repos/rust-lang/rust/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-16T05:14:44.989583Z",
-      "lastSuccess": "2026-12-16T05:14:45.335841Z",
+      "lastAttempt": "2026-12-16T12:33:09.610519Z",
+      "lastSuccess": "2026-12-16T12:33:10.061550Z",
       "count": 10,
       "status": "ok"
     },
@@ -2967,8 +2986,8 @@
       "name": "DuckDB",
       "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-16T05:14:45.486018Z",
-      "lastSuccess": "2026-12-16T05:14:46.064159Z",
+      "lastAttempt": "2026-12-16T12:33:10.211667Z",
+      "lastSuccess": "2026-12-16T12:33:10.891393Z",
       "count": 10,
       "status": "ok"
     },
@@ -2977,8 +2996,8 @@
       "name": "OpenSSF",
       "url": "https://openssf.org/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-16T05:14:46.214288Z",
-      "lastSuccess": "2026-12-16T05:14:46.933142Z",
+      "lastAttempt": "2026-12-16T12:33:11.041513Z",
+      "lastSuccess": "2026-12-16T12:33:11.990144Z",
       "count": 10,
       "status": "ok"
     },
@@ -2987,8 +3006,8 @@
       "name": "CNCF",
       "url": "https://www.cncf.io/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-16T05:14:47.083340Z",
-      "lastSuccess": "2026-12-16T05:14:47.244097Z",
+      "lastAttempt": "2026-12-16T12:33:12.140264Z",
+      "lastSuccess": "2026-12-16T12:33:12.483657Z",
       "count": 10,
       "status": "ok"
     },
@@ -2997,8 +3016,8 @@
       "name": "OpenDipper 编辑录入",
       "url": "https://api.github.com/repos/X-lab2017/open-dipper/issues?labels=event-approved&state=open&per_page=100",
       "kind": "github-issues",
-      "lastAttempt": "2026-12-16T05:14:47.394219Z",
-      "lastSuccess": "2026-12-16T05:14:47.741590Z",
+      "lastAttempt": "2026-12-16T12:33:12.633776Z",
+      "lastSuccess": "2026-12-16T12:33:12.918971Z",
       "count": 0,
       "status": "ok"
     }
