@@ -1,8 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T10:02:49.955380Z",
+  "generatedAt": "2026-12-17T16:36:46.260843Z",
   "retentionDays": 90,
   "events": [
+    {
+      "id": "495942f6b4934034baf7",
+      "title": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
+      "summary": "Key takeaways Spring Boot’s spring-boot-starter-opentelemetry and the OpenTelemetry community’s opentelemetry-spring-boot-starter configure different instrumentation paths, so choose one before copying dependencies or properties. Use Micrometer Observation for application operations in a Spring-managed observability setup, and use the...",
+      "category": "research",
+      "severity": "info",
+      "occurredAt": "2026-12-17T12:30:00Z",
+      "collectedAt": "2026-12-17T16:36:45.630291Z",
+      "source": "CNCF",
+      "sourceId": "cncf",
+      "sourceUrl": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "CNCF"
+      ]
+    },
     {
       "id": "14525ed60f9306ad1689",
       "title": "Kubernetes · v1.38.0",
@@ -2955,8 +2974,8 @@
       "name": "Kubernetes",
       "url": "https://api.github.com/repos/kubernetes/kubernetes/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-17T10:02:43.987561Z",
-      "lastSuccess": "2026-12-17T10:02:44.443646Z",
+      "lastAttempt": "2026-12-17T16:36:41.751725Z",
+      "lastSuccess": "2026-12-17T16:36:42.108838Z",
       "count": 7,
       "status": "ok"
     },
@@ -2965,8 +2984,8 @@
       "name": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-17T10:02:44.593797Z",
-      "lastSuccess": "2026-12-17T10:02:45.315459Z",
+      "lastAttempt": "2026-12-17T16:36:42.258938Z",
+      "lastSuccess": "2026-12-17T16:36:42.813851Z",
       "count": 10,
       "status": "ok"
     },
@@ -2975,8 +2994,8 @@
       "name": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-17T10:02:45.465600Z",
-      "lastSuccess": "2026-12-17T10:02:46.207846Z",
+      "lastAttempt": "2026-12-17T16:36:42.963951Z",
+      "lastSuccess": "2026-12-17T16:36:43.459053Z",
       "count": 10,
       "status": "ok"
     },
@@ -2985,8 +3004,8 @@
       "name": "VS Code",
       "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-17T10:02:46.357968Z",
-      "lastSuccess": "2026-12-17T10:02:46.802013Z",
+      "lastAttempt": "2026-12-17T16:36:43.609167Z",
+      "lastSuccess": "2026-12-17T16:36:43.899398Z",
       "count": 10,
       "status": "ok"
     },
@@ -2995,8 +3014,8 @@
       "name": "Rust",
       "url": "https://api.github.com/repos/rust-lang/rust/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-17T10:02:46.952181Z",
-      "lastSuccess": "2026-12-17T10:02:47.474306Z",
+      "lastAttempt": "2026-12-17T16:36:44.049501Z",
+      "lastSuccess": "2026-12-17T16:36:44.442046Z",
       "count": 10,
       "status": "ok"
     },
@@ -3005,8 +3024,8 @@
       "name": "DuckDB",
       "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-17T10:02:47.624448Z",
-      "lastSuccess": "2026-12-17T10:02:48.411963Z",
+      "lastAttempt": "2026-12-17T16:36:44.592144Z",
+      "lastSuccess": "2026-12-17T16:36:44.994492Z",
       "count": 10,
       "status": "ok"
     },
@@ -3015,8 +3034,8 @@
       "name": "OpenSSF",
       "url": "https://openssf.org/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-17T10:02:48.562107Z",
-      "lastSuccess": "2026-12-17T10:02:48.817938Z",
+      "lastAttempt": "2026-12-17T16:36:45.144603Z",
+      "lastSuccess": "2026-12-17T16:36:45.281694Z",
       "count": 10,
       "status": "ok"
     },
@@ -3025,8 +3044,8 @@
       "name": "CNCF",
       "url": "https://www.cncf.io/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-17T10:02:48.968087Z",
-      "lastSuccess": "2026-12-17T10:02:49.330021Z",
+      "lastAttempt": "2026-12-17T16:36:45.431820Z",
+      "lastSuccess": "2026-12-17T16:36:45.630511Z",
       "count": 10,
       "status": "ok"
     },
@@ -3035,8 +3054,8 @@
       "name": "OpenDipper 编辑录入",
       "url": "https://api.github.com/repos/X-lab2017/open-dipper/issues?labels=event-approved&state=open&per_page=100",
       "kind": "github-issues",
-      "lastAttempt": "2026-12-17T10:02:49.480189Z",
-      "lastSuccess": "2026-12-17T10:02:49.804468Z",
+      "lastAttempt": "2026-12-17T16:36:45.780625Z",
+      "lastSuccess": "2026-12-17T16:36:46.110232Z",
       "count": 0,
       "status": "ok"
     }
