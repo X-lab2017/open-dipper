@@ -1,8 +1,46 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T08:56:22.867083Z",
+  "generatedAt": "2026-12-21T18:58:51.297812Z",
   "retentionDays": 90,
   "events": [
+    {
+      "id": "3ba625743c011d3dcb07",
+      "title": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
+      "summary": "Platform teams know how to run stateless microservices and long-lived stateful databases on Kubernetes. Autonomous AI agents behave like neither. An AI agent, whether a coding assistant, a research workflow, or a stateful Model Context Protocol...",
+      "category": "research",
+      "severity": "info",
+      "occurredAt": "2026-12-21T17:59:47Z",
+      "collectedAt": "2026-12-21T18:58:50.689316Z",
+      "source": "CNCF",
+      "sourceId": "cncf",
+      "sourceUrl": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "CNCF"
+      ]
+    },
+    {
+      "id": "5e7285b024ab2c9467b8",
+      "title": "Fluid-Sinapis: Intelligent cloud native cache management",
+      "summary": "Fluid is a cloud-native, distributed elastic cache acceleration framework. It caches data from remote storage into the local Kubernetes cluster and provides unified orchestration and management of cache resources, improving applications’ data access performance. As Fluid...",
+      "category": "research",
+      "severity": "info",
+      "occurredAt": "2026-12-21T12:00:00Z",
+      "collectedAt": "2026-12-21T18:58:50.689366Z",
+      "source": "CNCF",
+      "sourceId": "cncf",
+      "sourceUrl": "https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "CNCF"
+      ]
+    },
     {
       "id": "38ebb17387b95dc0ad96",
       "title": "VS Code · 1.151.1",
@@ -3012,8 +3050,8 @@
       "name": "Kubernetes",
       "url": "https://api.github.com/repos/kubernetes/kubernetes/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-21T08:56:18.601558Z",
-      "lastSuccess": "2026-12-21T08:56:18.895933Z",
+      "lastAttempt": "2026-12-21T18:58:44.925983Z",
+      "lastSuccess": "2026-12-21T18:58:45.338840Z",
       "count": 7,
       "status": "ok"
     },
@@ -3022,8 +3060,8 @@
       "name": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-21T08:56:19.046079Z",
-      "lastSuccess": "2026-12-21T08:56:19.573648Z",
+      "lastAttempt": "2026-12-21T18:58:45.488950Z",
+      "lastSuccess": "2026-12-21T18:58:46.304556Z",
       "count": 10,
       "status": "ok"
     },
@@ -3032,8 +3070,8 @@
       "name": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-21T08:56:19.723797Z",
-      "lastSuccess": "2026-12-21T08:56:20.120113Z",
+      "lastAttempt": "2026-12-21T18:58:46.454669Z",
+      "lastSuccess": "2026-12-21T18:58:47.291927Z",
       "count": 10,
       "status": "ok"
     },
@@ -3042,8 +3080,8 @@
       "name": "VS Code",
       "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-21T08:56:20.270257Z",
-      "lastSuccess": "2026-12-21T08:56:20.569596Z",
+      "lastAttempt": "2026-12-21T18:58:47.442067Z",
+      "lastSuccess": "2026-12-21T18:58:47.897473Z",
       "count": 10,
       "status": "ok"
     },
@@ -3052,8 +3090,8 @@
       "name": "Rust",
       "url": "https://api.github.com/repos/rust-lang/rust/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-21T08:56:20.719739Z",
-      "lastSuccess": "2026-12-21T08:56:21.090930Z",
+      "lastAttempt": "2026-12-21T18:58:48.047615Z",
+      "lastSuccess": "2026-12-21T18:58:48.478311Z",
       "count": 10,
       "status": "ok"
     },
@@ -3062,8 +3100,8 @@
       "name": "DuckDB",
       "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-21T08:56:21.241081Z",
-      "lastSuccess": "2026-12-21T08:56:21.724193Z",
+      "lastAttempt": "2026-12-21T18:58:48.628435Z",
+      "lastSuccess": "2026-12-21T18:58:49.358517Z",
       "count": 10,
       "status": "ok"
     },
@@ -3072,8 +3110,8 @@
       "name": "OpenSSF",
       "url": "https://openssf.org/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-21T08:56:21.874357Z",
-      "lastSuccess": "2026-12-21T08:56:21.991202Z",
+      "lastAttempt": "2026-12-21T18:58:49.508632Z",
+      "lastSuccess": "2026-12-21T18:58:50.331534Z",
       "count": 10,
       "status": "ok"
     },
@@ -3082,8 +3120,8 @@
       "name": "CNCF",
       "url": "https://www.cncf.io/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-21T08:56:22.141317Z",
-      "lastSuccess": "2026-12-21T08:56:22.271467Z",
+      "lastAttempt": "2026-12-21T18:58:50.481657Z",
+      "lastSuccess": "2026-12-21T18:58:50.689555Z",
       "count": 10,
       "status": "ok"
     },
@@ -3092,8 +3130,8 @@
       "name": "OpenDipper 编辑录入",
       "url": "https://api.github.com/repos/X-lab2017/open-dipper/issues?labels=event-approved&state=open&per_page=100",
       "kind": "github-issues",
-      "lastAttempt": "2026-12-21T08:56:22.421605Z",
-      "lastSuccess": "2026-12-21T08:56:22.716022Z",
+      "lastAttempt": "2026-12-21T18:58:50.839673Z",
+      "lastSuccess": "2026-12-21T18:58:51.147142Z",
       "count": 0,
       "status": "ok"
     }
