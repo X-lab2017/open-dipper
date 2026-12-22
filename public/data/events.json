@@ -1,8 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T07:58:45.147534Z",
+  "generatedAt": "2026-12-22T15:53:59.913151Z",
   "retentionDays": 90,
   "events": [
+    {
+      "id": "2a432754e0f4ece6adfb",
+      "title": "KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City",
+      "summary": "Team tracks to Salt Lake City KubeCon + CloudNativeCon North America 2026 brought the community back to Salt Lake City. It was my first trip to North America, and after a 15-hour flight, I joined my...",
+      "category": "research",
+      "severity": "info",
+      "occurredAt": "2026-12-22T12:00:00Z",
+      "collectedAt": "2026-12-22T15:53:59.186680Z",
+      "source": "CNCF",
+      "sourceId": "cncf",
+      "sourceUrl": "https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "CNCF"
+      ]
+    },
     {
       "id": "499ef5aa3bca21c8a023",
       "title": "CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3",
@@ -3042,25 +3061,6 @@
       "tags": [
         "Kubernetes"
       ]
-    },
-    {
-      "id": "38fca20518f215563645",
-      "title": "VS Code · 1.139.0",
-      "summary": "https://code.visualstudio.com/updates/v1_139",
-      "category": "release",
-      "severity": "info",
-      "occurredAt": "2026-09-23T10:32:34Z",
-      "collectedAt": "2026-10-24T23:49:24.480494Z",
-      "source": "VS Code",
-      "sourceId": "release-vscode",
-      "sourceUrl": "https://github.com/microsoft/vscode/releases/tag/1.139.0",
-      "repository": "microsoft/vscode",
-      "provenance": "automatic",
-      "location": null,
-      "reviewStatus": "source-published",
-      "tags": [
-        "VS Code"
-      ]
     }
   ],
   "sources": [
@@ -3069,8 +3069,8 @@
       "name": "Kubernetes",
       "url": "https://api.github.com/repos/kubernetes/kubernetes/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-22T07:58:40.680385Z",
-      "lastSuccess": "2026-12-22T07:58:41.008755Z",
+      "lastAttempt": "2026-12-22T15:53:52.764036Z",
+      "lastSuccess": "2026-12-22T15:53:53.257834Z",
       "count": 7,
       "status": "ok"
     },
@@ -3079,8 +3079,8 @@
       "name": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-22T07:58:41.159014Z",
-      "lastSuccess": "2026-12-22T07:58:41.623601Z",
+      "lastAttempt": "2026-12-22T15:53:53.407965Z",
+      "lastSuccess": "2026-12-22T15:53:54.337646Z",
       "count": 10,
       "status": "ok"
     },
@@ -3089,8 +3089,8 @@
       "name": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-22T07:58:41.773725Z",
-      "lastSuccess": "2026-12-22T07:58:42.169273Z",
+      "lastAttempt": "2026-12-22T15:53:54.487776Z",
+      "lastSuccess": "2026-12-22T15:53:55.306415Z",
       "count": 10,
       "status": "ok"
     },
@@ -3099,8 +3099,8 @@
       "name": "VS Code",
       "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-22T07:58:42.319559Z",
-      "lastSuccess": "2026-12-22T07:58:42.627162Z",
+      "lastAttempt": "2026-12-22T15:53:55.456554Z",
+      "lastSuccess": "2026-12-22T15:53:56.002535Z",
       "count": 10,
       "status": "ok"
     },
@@ -3109,8 +3109,8 @@
       "name": "Rust",
       "url": "https://api.github.com/repos/rust-lang/rust/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-22T07:58:42.777297Z",
-      "lastSuccess": "2026-12-22T07:58:43.094164Z",
+      "lastAttempt": "2026-12-22T15:53:56.152662Z",
+      "lastSuccess": "2026-12-22T15:53:56.679360Z",
       "count": 10,
       "status": "ok"
     },
@@ -3119,8 +3119,8 @@
       "name": "DuckDB",
       "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-22T07:58:43.244305Z",
-      "lastSuccess": "2026-12-22T07:58:43.775224Z",
+      "lastAttempt": "2026-12-22T15:53:56.829472Z",
+      "lastSuccess": "2026-12-22T15:53:57.722014Z",
       "count": 10,
       "status": "ok"
     },
@@ -3129,8 +3129,8 @@
       "name": "OpenSSF",
       "url": "https://openssf.org/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-22T07:58:43.925356Z",
-      "lastSuccess": "2026-12-22T07:58:44.166923Z",
+      "lastAttempt": "2026-12-22T15:53:57.872148Z",
+      "lastSuccess": "2026-12-22T15:53:58.860762Z",
       "count": 10,
       "status": "ok"
     },
@@ -3139,8 +3139,8 @@
       "name": "CNCF",
       "url": "https://www.cncf.io/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-22T07:58:44.317093Z",
-      "lastSuccess": "2026-12-22T07:58:44.520622Z",
+      "lastAttempt": "2026-12-22T15:53:59.010902Z",
+      "lastSuccess": "2026-12-22T15:53:59.186962Z",
       "count": 10,
       "status": "ok"
     },
@@ -3149,8 +3149,8 @@
       "name": "OpenDipper 编辑录入",
       "url": "https://api.github.com/repos/X-lab2017/open-dipper/issues?labels=event-approved&state=open&per_page=100",
       "kind": "github-issues",
-      "lastAttempt": "2026-12-22T07:58:44.670785Z",
-      "lastSuccess": "2026-12-22T07:58:44.996717Z",
+      "lastAttempt": "2026-12-22T15:53:59.337094Z",
+      "lastSuccess": "2026-12-22T15:53:59.762374Z",
       "count": 0,
       "status": "ok"
     }
