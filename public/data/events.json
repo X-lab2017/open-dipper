@@ -1,8 +1,65 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T09:01:47.516656Z",
+  "generatedAt": "2026-12-25T16:36:40.451665Z",
   "retentionDays": 90,
   "events": [
+    {
+      "id": "334762da0b5e5c951056",
+      "title": "When can you retire a signing algorithm?",
+      "summary": "A path to cryptoagility with SPIRE If you maintain a software library, you probably know when you last shipped a security fix. It’s usually harder to say when the last application that depends on your library...",
+      "category": "research",
+      "severity": "info",
+      "occurredAt": "2026-12-25T12:30:00Z",
+      "collectedAt": "2026-12-25T16:36:39.752125Z",
+      "source": "CNCF",
+      "sourceId": "cncf",
+      "sourceUrl": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "CNCF"
+      ]
+    },
+    {
+      "id": "acbef71b64d3d4d3ffbe",
+      "title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
+      "summary": "A request comes in over HTTP, a service publishes a message to Kafka, and another service picks it up. Both services create spans and nothing logs an error. But the consumer’s spans are in a different...",
+      "category": "research",
+      "severity": "info",
+      "occurredAt": "2026-12-25T12:00:00Z",
+      "collectedAt": "2026-12-25T16:36:39.752162Z",
+      "source": "CNCF",
+      "sourceId": "cncf",
+      "sourceUrl": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "CNCF"
+      ]
+    },
+    {
+      "id": "c65fdced01abb5267a56",
+      "title": "vLLM · v0.36.0",
+      "summary": "# v0.36.0 ## Highlights This release features 1,055 commits from 427 contributors (107 new)! * **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes (#71659, #71866, #60650, #74366); Amazon-FMR Ergo on NVIDIA and AMD MI350X/MI355X with Hopper Humming MXFP4xBlockFP8, fused QK-norm/RoPE/KV-insert, and specialized decode (#71117, #71232, #72370, #72928, #72980, #73069); Molmo3 m",
+      "category": "release",
+      "severity": "info",
+      "occurredAt": "2026-12-25T10:21:27Z",
+      "collectedAt": "2026-12-25T16:36:36.399765Z",
+      "source": "vLLM",
+      "sourceId": "release-vllm",
+      "sourceUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "repository": "vllm-project/vllm",
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "vLLM"
+      ]
+    },
     {
       "id": "d317a8121b37ff4eb98a",
       "title": "How to build your own DBaaS",
@@ -3050,8 +3107,8 @@
       "name": "Kubernetes",
       "url": "https://api.github.com/repos/kubernetes/kubernetes/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-25T09:01:42.555136Z",
-      "lastSuccess": "2026-12-25T09:01:42.867003Z",
+      "lastAttempt": "2026-12-25T16:36:34.291712Z",
+      "lastSuccess": "2026-12-25T16:36:34.733638Z",
       "count": 7,
       "status": "ok"
     },
@@ -3060,8 +3117,8 @@
       "name": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-25T09:01:43.017121Z",
-      "lastSuccess": "2026-12-25T09:01:43.583931Z",
+      "lastAttempt": "2026-12-25T16:36:34.883727Z",
+      "lastSuccess": "2026-12-25T16:36:35.576974Z",
       "count": 10,
       "status": "ok"
     },
@@ -3070,8 +3127,8 @@
       "name": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-25T09:01:43.734050Z",
-      "lastSuccess": "2026-12-25T09:01:44.283383Z",
+      "lastAttempt": "2026-12-25T16:36:35.727077Z",
+      "lastSuccess": "2026-12-25T16:36:36.404478Z",
       "count": 10,
       "status": "ok"
     },
@@ -3080,8 +3137,8 @@
       "name": "VS Code",
       "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-25T09:01:44.433601Z",
-      "lastSuccess": "2026-12-25T09:01:44.758917Z",
+      "lastAttempt": "2026-12-25T16:36:36.554569Z",
+      "lastSuccess": "2026-12-25T16:36:36.996674Z",
       "count": 10,
       "status": "ok"
     },
@@ -3090,8 +3147,8 @@
       "name": "Rust",
       "url": "https://api.github.com/repos/rust-lang/rust/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-25T09:01:44.909047Z",
-      "lastSuccess": "2026-12-25T09:01:45.249000Z",
+      "lastAttempt": "2026-12-25T16:36:37.146770Z",
+      "lastSuccess": "2026-12-25T16:36:37.595955Z",
       "count": 10,
       "status": "ok"
     },
@@ -3100,8 +3157,8 @@
       "name": "DuckDB",
       "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-25T09:01:45.399097Z",
-      "lastSuccess": "2026-12-25T09:01:45.982110Z",
+      "lastAttempt": "2026-12-25T16:36:37.746046Z",
+      "lastSuccess": "2026-12-25T16:36:38.434161Z",
       "count": 10,
       "status": "ok"
     },
@@ -3110,8 +3167,8 @@
       "name": "OpenSSF",
       "url": "https://openssf.org/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-25T09:01:46.132289Z",
-      "lastSuccess": "2026-12-25T09:01:46.632445Z",
+      "lastAttempt": "2026-12-25T16:36:38.584255Z",
+      "lastSuccess": "2026-12-25T16:36:39.284041Z",
       "count": 10,
       "status": "ok"
     },
@@ -3120,8 +3177,8 @@
       "name": "CNCF",
       "url": "https://www.cncf.io/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-25T09:01:46.782562Z",
-      "lastSuccess": "2026-12-25T09:01:46.884859Z",
+      "lastAttempt": "2026-12-25T16:36:39.434129Z",
+      "lastSuccess": "2026-12-25T16:36:39.752326Z",
       "count": 10,
       "status": "ok"
     },
@@ -3130,8 +3187,8 @@
       "name": "OpenDipper 编辑录入",
       "url": "https://api.github.com/repos/X-lab2017/open-dipper/issues?labels=event-approved&state=open&per_page=100",
       "kind": "github-issues",
-      "lastAttempt": "2026-12-25T09:01:47.034971Z",
-      "lastSuccess": "2026-12-25T09:01:47.366069Z",
+      "lastAttempt": "2026-12-25T16:36:39.902413Z",
+      "lastSuccess": "2026-12-25T16:36:40.301141Z",
       "count": 0,
       "status": "ok"
     }
