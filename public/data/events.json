@@ -1,8 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:03:17.769576Z",
+  "generatedAt": "2026-12-29T23:40:23.023233Z",
   "retentionDays": 90,
   "events": [
+    {
+      "id": "593d10ebc4dc4cee352c",
+      "title": "OpenSSF Newsletter – December 2026",
+      "summary": "As the year wraps up, here's what's new in the OpenSSF community: mentorship applications are closed and notifications are coming, SLSA tooling is changing, and CloudNativePG shares a new case study. We also wrap Season 3 of \"What's in the SOSS?\"",
+      "category": "security",
+      "severity": "info",
+      "occurredAt": "2026-12-29T23:31:44Z",
+      "collectedAt": "2026-12-29T23:40:21.989693Z",
+      "source": "OpenSSF",
+      "sourceId": "openssf",
+      "sourceUrl": "https://openssf.org/newsletter/2026/12/29/openssf-newsletter-december-2026/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "OpenSSF"
+      ]
+    },
     {
       "id": "7848a05ce4d7635bd3e5",
       "title": "Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails",
@@ -3042,44 +3061,6 @@
       "tags": [
         "Rust"
       ]
-    },
-    {
-      "id": "6237ddde2e4ee96dae44",
-      "title": "VS Code · 1.140.0",
-      "summary": "https://code.visualstudio.com/updates/v1_140",
-      "category": "release",
-      "severity": "info",
-      "occurredAt": "2026-09-30T22:00:22Z",
-      "collectedAt": "2026-10-24T23:49:24.480474Z",
-      "source": "VS Code",
-      "sourceId": "release-vscode",
-      "sourceUrl": "https://github.com/microsoft/vscode/releases/tag/1.140.0",
-      "repository": "microsoft/vscode",
-      "provenance": "automatic",
-      "location": null,
-      "reviewStatus": "source-published",
-      "tags": [
-        "VS Code"
-      ]
-    },
-    {
-      "id": "d29e2fefa09f26e7f29c",
-      "title": "PyTorch · PyTorch 2.14.1 Release",
-      "summary": "This release is meant to fix the following regressions and silent correctness issues: ## Silent correctness fixes - Fix incorrect `torch.linalg.lstsq` solutions on MPS for complex batched underdetermined systems ([#196113](https://github.com/pytorch/pytorch/issues/196113)), fixed by [#196128](https://github.com/pytorch/pytorch/pull/196128) - Fix non-orthogonal `U` and inaccurate small singular values from `torch.linalg.svd` on MPS for rank-defici",
-      "category": "release",
-      "severity": "info",
-      "occurredAt": "2026-09-30T19:14:48Z",
-      "collectedAt": "2026-10-24T23:49:12.526905Z",
-      "source": "PyTorch",
-      "sourceId": "release-pytorch",
-      "sourceUrl": "https://github.com/pytorch/pytorch/releases/tag/v2.14.1",
-      "repository": "pytorch/pytorch",
-      "provenance": "automatic",
-      "location": null,
-      "reviewStatus": "source-published",
-      "tags": [
-        "PyTorch"
-      ]
     }
   ],
   "sources": [
@@ -3088,8 +3069,8 @@
       "name": "Kubernetes",
       "url": "https://api.github.com/repos/kubernetes/kubernetes/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-29T18:03:12.047396Z",
-      "lastSuccess": "2026-12-29T18:03:12.317246Z",
+      "lastAttempt": "2026-12-29T23:40:17.826860Z",
+      "lastSuccess": "2026-12-29T23:40:18.129066Z",
       "count": 7,
       "status": "ok"
     },
@@ -3098,8 +3079,8 @@
       "name": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-29T18:03:12.467372Z",
-      "lastSuccess": "2026-12-29T18:03:13.495448Z",
+      "lastAttempt": "2026-12-29T23:40:18.279187Z",
+      "lastSuccess": "2026-12-29T23:40:18.765281Z",
       "count": 10,
       "status": "ok"
     },
@@ -3108,8 +3089,8 @@
       "name": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-29T18:03:13.645565Z",
-      "lastSuccess": "2026-12-29T18:03:14.208854Z",
+      "lastAttempt": "2026-12-29T23:40:18.915405Z",
+      "lastSuccess": "2026-12-29T23:40:19.598082Z",
       "count": 10,
       "status": "ok"
     },
@@ -3118,8 +3099,8 @@
       "name": "VS Code",
       "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-29T18:03:14.358945Z",
-      "lastSuccess": "2026-12-29T18:03:14.683356Z",
+      "lastAttempt": "2026-12-29T23:40:19.748206Z",
+      "lastSuccess": "2026-12-29T23:40:20.033262Z",
       "count": 10,
       "status": "ok"
     },
@@ -3128,8 +3109,8 @@
       "name": "Rust",
       "url": "https://api.github.com/repos/rust-lang/rust/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-29T18:03:14.833500Z",
-      "lastSuccess": "2026-12-29T18:03:15.221308Z",
+      "lastAttempt": "2026-12-29T23:40:20.183387Z",
+      "lastSuccess": "2026-12-29T23:40:20.541314Z",
       "count": 10,
       "status": "ok"
     },
@@ -3138,8 +3119,8 @@
       "name": "DuckDB",
       "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-29T18:03:15.371429Z",
-      "lastSuccess": "2026-12-29T18:03:15.906695Z",
+      "lastAttempt": "2026-12-29T23:40:20.691432Z",
+      "lastSuccess": "2026-12-29T23:40:21.133102Z",
       "count": 10,
       "status": "ok"
     },
@@ -3148,8 +3129,8 @@
       "name": "OpenSSF",
       "url": "https://openssf.org/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-29T18:03:16.056835Z",
-      "lastSuccess": "2026-12-29T18:03:16.776595Z",
+      "lastAttempt": "2026-12-29T23:40:21.283232Z",
+      "lastSuccess": "2026-12-29T23:40:21.990170Z",
       "count": 10,
       "status": "ok"
     },
@@ -3158,8 +3139,8 @@
       "name": "CNCF",
       "url": "https://www.cncf.io/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-29T18:03:16.926722Z",
-      "lastSuccess": "2026-12-29T18:03:17.164461Z",
+      "lastAttempt": "2026-12-29T23:40:22.140309Z",
+      "lastSuccess": "2026-12-29T23:40:22.441590Z",
       "count": 10,
       "status": "ok"
     },
@@ -3168,8 +3149,8 @@
       "name": "OpenDipper 编辑录入",
       "url": "https://api.github.com/repos/X-lab2017/open-dipper/issues?labels=event-approved&state=open&per_page=100",
       "kind": "github-issues",
-      "lastAttempt": "2026-12-29T18:03:17.314583Z",
-      "lastSuccess": "2026-12-29T18:03:17.618546Z",
+      "lastAttempt": "2026-12-29T23:40:22.591716Z",
+      "lastSuccess": "2026-12-29T23:40:22.872238Z",
       "count": 0,
       "status": "ok"
     }
