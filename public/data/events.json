@@ -1,8 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T08:20:36.165532Z",
+  "generatedAt": "2026-12-29T02:25:05.493318Z",
   "retentionDays": 90,
   "events": [
+    {
+      "id": "b42654aba75cc2f6eccf",
+      "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API",
+      "summary": "Platform teams run AI models on shared Kubernetes clusters. With the Gateway API Inference Extension, a team routes traffic to a model the same way it routes traffic to any other backend: an HTTPRoute points at...",
+      "category": "research",
+      "severity": "info",
+      "occurredAt": "2026-12-28T12:00:00Z",
+      "collectedAt": "2026-12-29T02:25:04.867243Z",
+      "source": "CNCF",
+      "sourceId": "cncf",
+      "sourceUrl": "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/",
+      "repository": null,
+      "provenance": "automatic",
+      "location": null,
+      "reviewStatus": "source-published",
+      "tags": [
+        "CNCF"
+      ]
+    },
     {
       "id": "334762da0b5e5c951056",
       "title": "When can you retire a signing algorithm?",
@@ -3061,25 +3080,6 @@
       "tags": [
         "OpenSSF"
       ]
-    },
-    {
-      "id": "42b3e2fbc430310f3ffe",
-      "title": "What’s in the SOSS? Podcast #74 – S3E26 Building the Agentic Future with Angie Jones",
-      "summary": "Discover the future of AI agents with Angie Jones, VP of Developer Experience at the Agentic AI Foundation. Learn about open source standards, MCP, and secure agentic engineering on the OpenSSF podcast.",
-      "category": "security",
-      "severity": "info",
-      "occurredAt": "2026-09-29T14:13:09Z",
-      "collectedAt": "2026-10-24T23:49:43.185707Z",
-      "source": "OpenSSF",
-      "sourceId": "openssf",
-      "sourceUrl": "https://openssf.org/podcast/2026/09/29/whats-in-the-soss-podcast-74-s3e26-building-the-agentic-future-with-angie-jones/",
-      "repository": null,
-      "provenance": "automatic",
-      "location": null,
-      "reviewStatus": "source-published",
-      "tags": [
-        "OpenSSF"
-      ]
     }
   ],
   "sources": [
@@ -3088,8 +3088,8 @@
       "name": "Kubernetes",
       "url": "https://api.github.com/repos/kubernetes/kubernetes/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-28T08:20:30.944338Z",
-      "lastSuccess": "2026-12-28T08:20:31.263915Z",
+      "lastAttempt": "2026-12-29T02:24:59.978391Z",
+      "lastSuccess": "2026-12-29T02:25:00.310766Z",
       "count": 7,
       "status": "ok"
     },
@@ -3098,8 +3098,8 @@
       "name": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-28T08:20:31.414051Z",
-      "lastSuccess": "2026-12-28T08:20:32.086999Z",
+      "lastAttempt": "2026-12-29T02:25:00.460888Z",
+      "lastSuccess": "2026-12-29T02:25:01.046166Z",
       "count": 10,
       "status": "ok"
     },
@@ -3108,8 +3108,8 @@
       "name": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-28T08:20:32.237148Z",
-      "lastSuccess": "2026-12-28T08:20:32.771929Z",
+      "lastAttempt": "2026-12-29T02:25:01.196293Z",
+      "lastSuccess": "2026-12-29T02:25:01.719580Z",
       "count": 10,
       "status": "ok"
     },
@@ -3118,8 +3118,8 @@
       "name": "VS Code",
       "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-28T08:20:32.922094Z",
-      "lastSuccess": "2026-12-28T08:20:33.248789Z",
+      "lastAttempt": "2026-12-29T02:25:01.869708Z",
+      "lastSuccess": "2026-12-29T02:25:02.236176Z",
       "count": 10,
       "status": "ok"
     },
@@ -3128,8 +3128,8 @@
       "name": "Rust",
       "url": "https://api.github.com/repos/rust-lang/rust/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-28T08:20:33.398939Z",
-      "lastSuccess": "2026-12-28T08:20:33.792854Z",
+      "lastAttempt": "2026-12-29T02:25:02.386306Z",
+      "lastSuccess": "2026-12-29T02:25:02.786740Z",
       "count": 10,
       "status": "ok"
     },
@@ -3138,8 +3138,8 @@
       "name": "DuckDB",
       "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=10",
       "kind": "github-releases",
-      "lastAttempt": "2026-12-28T08:20:33.942974Z",
-      "lastSuccess": "2026-12-28T08:20:34.663047Z",
+      "lastAttempt": "2026-12-29T02:25:02.936890Z",
+      "lastSuccess": "2026-12-29T02:25:03.576636Z",
       "count": 10,
       "status": "ok"
     },
@@ -3148,8 +3148,8 @@
       "name": "OpenSSF",
       "url": "https://openssf.org/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-28T08:20:34.813182Z",
-      "lastSuccess": "2026-12-28T08:20:35.086440Z",
+      "lastAttempt": "2026-12-29T02:25:03.726787Z",
+      "lastSuccess": "2026-12-29T02:25:04.509542Z",
       "count": 10,
       "status": "ok"
     },
@@ -3158,8 +3158,8 @@
       "name": "CNCF",
       "url": "https://www.cncf.io/feed/",
       "kind": "rss",
-      "lastAttempt": "2026-12-28T08:20:35.236734Z",
-      "lastSuccess": "2026-12-28T08:20:35.496834Z",
+      "lastAttempt": "2026-12-29T02:25:04.659669Z",
+      "lastSuccess": "2026-12-29T02:25:04.867522Z",
       "count": 10,
       "status": "ok"
     },
@@ -3168,8 +3168,8 @@
       "name": "OpenDipper 编辑录入",
       "url": "https://api.github.com/repos/X-lab2017/open-dipper/issues?labels=event-approved&state=open&per_page=100",
       "kind": "github-issues",
-      "lastAttempt": "2026-12-28T08:20:35.646956Z",
-      "lastSuccess": "2026-12-28T08:20:36.014689Z",
+      "lastAttempt": "2026-12-29T02:25:05.017653Z",
+      "lastSuccess": "2026-12-29T02:25:05.342551Z",
       "count": 0,
       "status": "ok"
     }
